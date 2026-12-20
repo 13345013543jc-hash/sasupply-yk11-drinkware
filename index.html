@@ -1562,7 +1562,7 @@
   </main>
 
   <!-- Compact Floating Mobile Cover Spec Pill (Shown Only on Portrait Mobile at p < 0.18) -->
-  <button type="button" id="mobile-cover-pill" onclick="jumpToProgress(0.30)" data-i18n="mCoverPill">YK-11 · 420k/mo · LFGB / FDA / CPSIA · Scroll ↓</button>
+  <button type="button" id="mobile-cover-pill" onclick="goToChapter(1)" data-i18n="mCoverPill">YK-11 · 420k/mo · LFGB / FDA / CPSIA · Scroll ↓</button>
 
   <!-- Chapter Copy Pockets -->
   <div id="copy-overlay">
@@ -1606,7 +1606,7 @@
 
   <!-- Always-Visible Top Header (p = 0) -->
   <header id="corner-chrome">
-    <button type="button" class="corner-wordmark" onclick="jumpToProgress(0)">
+    <button type="button" class="corner-wordmark" onclick="goToChapter(0)">
       <span class="brand-full" data-i18n="cornerBrand">SASUPPLY · YK-11 | 360° Vacuum Drinkware OEM</span>
       <span class="brand-short" data-i18n="cornerBrandShort">SASUPPLY · YK-11</span>
     </button>
@@ -1627,20 +1627,20 @@
 
   <!-- Mobile Top 5-Segment Progress Strip -->
   <nav id="mobile-progress-bar" aria-label="Mobile Scene Progress">
-    <button type="button" class="mprog-seg active" onclick="jumpToProgress(0.00)" aria-label="Cover"></button>
-    <button type="button" class="mprog-seg" onclick="jumpToProgress(0.30)" aria-label="Thermal Performance"></button>
-    <button type="button" class="mprog-seg" onclick="jumpToProgress(0.52)" aria-label="Showroom Lines"></button>
-    <button type="button" class="mprog-seg" onclick="jumpToProgress(0.74)" aria-label="QC Screening"></button>
-    <button type="button" class="mprog-seg" onclick="jumpToProgress(0.96)" aria-label="JZ-13 Hub"></button>
+    <button type="button" class="mprog-seg active" onclick="goToChapter(0)" aria-label="Cover"></button>
+    <button type="button" class="mprog-seg" onclick="goToChapter(1)" aria-label="Thermal Performance"></button>
+    <button type="button" class="mprog-seg" onclick="goToChapter(2)" aria-label="Showroom Lines"></button>
+    <button type="button" class="mprog-seg" onclick="goToChapter(3)" aria-label="QC Screening"></button>
+    <button type="button" class="mprog-seg" onclick="goToChapter(4)" aria-label="JZ-13 Hub"></button>
   </nav>
 
   <!-- Desktop Right-Edge Progress Dots -->
   <nav id="chapter-rail" aria-label="Scene Progress">
-    <button type="button" class="rail-dot active" onclick="jumpToProgress(0.00)" aria-label="Cover"></button>
-    <button type="button" class="rail-dot" onclick="jumpToProgress(0.30)" aria-label="Thermal Performance"></button>
-    <button type="button" class="rail-dot" onclick="jumpToProgress(0.52)" aria-label="Showroom Lines"></button>
-    <button type="button" class="rail-dot" onclick="jumpToProgress(0.74)" aria-label="QC Screening"></button>
-    <button type="button" class="rail-dot" onclick="jumpToProgress(0.96)" aria-label="JZ-13 Hub"></button>
+    <button type="button" class="rail-dot active" onclick="goToChapter(0)" aria-label="Cover"></button>
+    <button type="button" class="rail-dot" onclick="goToChapter(1)" aria-label="Thermal Performance"></button>
+    <button type="button" class="rail-dot" onclick="goToChapter(2)" aria-label="Showroom Lines"></button>
+    <button type="button" class="rail-dot" onclick="goToChapter(3)" aria-label="QC Screening"></button>
+    <button type="button" class="rail-dot" onclick="goToChapter(4)" aria-label="JZ-13 Hub"></button>
   </nav>
 
   <!-- Mobile Floating Bottom Frosted Thumb Dock -->
@@ -1726,7 +1726,7 @@
         <div id="cview-craft" class="is-hidden">
           <div class="craft-grid">
             <article class="craft-card">
-              <img src="assets/cards/card-k1.webp" alt="40oz Amalfi lemon and coral poppy wildflower tumblers showing raised 3D UV relief, handles and boots" />
+              <img loading="lazy" src="assets/cards/card-k1.webp" alt="40oz Amalfi lemon and coral poppy wildflower tumblers showing raised 3D UV relief, handles and boots" />
               <div class="craft-card-body">
                 <h4 data-i18n="craft1Title">40oz Exterior: 360° 3D UV Relief &amp; Comfort Handles</h4>
                 <p data-i18n="craft1Text">Seamless rotary 3D UV embossed ink creates crisp raised botanical petals and citrus textures over bead-blasted powder coat, matched with flush-welded soft-grip handles, clear Tritan lids, and 3D daisy straw dust caps.</p>
@@ -1734,7 +1734,7 @@
               </div>
             </article>
             <article class="craft-card">
-              <img src="assets/cards/card-d1.webp" alt="Macro close-up of 40oz Delft blue floral tumbler swivel ice lid, ergonomic handle and lemon tumbler silicone boot" />
+              <img loading="lazy" src="assets/cards/card-d1.webp" alt="Macro close-up of 40oz Delft blue floral tumbler swivel ice lid, ergonomic handle and lemon tumbler silicone boot" />
               <div class="craft-card-body">
                 <h4 data-i18n="craft2Title">40oz Macro: Swivel Ice Lid, Collar &amp; Ø75mm Boot</h4>
                 <p data-i18n="craft2Text">Crystal-clear 3-position swivel Tritan lid seals splash-tight with color-matched silicone tabs over a brushed SUS304 collar. Tapered Ø75mm lower body seats securely inside standard vehicle cup holders with a snug silicone bumper boot.</p>
@@ -1742,7 +1742,7 @@
               </div>
             </article>
             <article class="craft-card">
-              <img src="assets/cards/card-k2.webp" alt="40oz turquoise tumbler engineering teardown with copper-plated vacuum inner cylinder, Tritan lid, silicone O-ring and mint boot" />
+              <img loading="lazy" src="assets/cards/card-k2.webp" alt="40oz turquoise tumbler engineering teardown with copper-plated vacuum inner cylinder, Tritan lid, silicone O-ring and mint boot" />
               <div class="craft-card-body">
                 <h4 data-i18n="craft3Title">40oz Core: Copper-Lined SUS316L Vacuum Architecture</h4>
                 <p data-i18n="craft3Text">Radiant rose-copper plating inside the evacuated chamber reflects heat transfer, keeping iced water chilled up to 36 hours and hot beverages warm for 12 hours. Thick platinum-silicone O-rings deliver leak-resistant threading.</p>
@@ -1750,7 +1750,7 @@
               </div>
             </article>
             <article class="craft-card">
-              <img src="assets/cards/card-k3.webp" alt="Open 5-ply kraft export carton with corrugated egg-crate dividers, frosted PE sleeves, gift tube and CMF swatch fan" />
+              <img loading="lazy" src="assets/cards/card-k3.webp" alt="Open 5-ply kraft export carton with corrugated egg-crate dividers, frosted PE sleeves, gift tube and CMF swatch fan" />
               <div class="craft-card-body">
                 <h4 data-i18n="craft4Title">Export Packaging: Egg-Crate Dividers &amp; Gift Tubes</h4>
                 <p data-i18n="craft4Text">Each printed tumbler slips into a clean frosted PE protective sleeve inside precision die-cut corrugated egg-crate dividers to prevent handle scuffs in ocean transit. Optional matte paperboard gift tubes supplied by our QD-07 plant.</p>
@@ -1891,7 +1891,7 @@
       <div class="dlg-body">
         <div class="comp-grid">
           <div class="comp-box">
-            <img src="assets/cards/card-workshop.webp" alt="YK-11 bright stainless steel drinkware QC line with powered-on infrared thermal monitor" style="width:100%;aspect-ratio:16/9;object-fit:cover;border-radius:10px;margin-bottom:14px;display:block;" />
+            <img loading="lazy" src="assets/cards/card-workshop.webp" alt="YK-11 bright stainless steel drinkware QC line with powered-on infrared thermal monitor" style="width:100%;aspect-ratio:16/9;object-fit:cover;border-radius:10px;margin-bottom:14px;display:block;" />
             <h4 data-i18n="qcTitle">30 / 40 / 30 Milestone Buyer-Protection Settlement</h4>
             <p style="font-size:13px;color:var(--ink-body);line-height:1.58;" data-i18n="qcDesc">Every printed drinkware run clears infrared thermal vacuum checks, 360° seam inspection, and XRF 0ppm lead screening before packing into 5-ply unprinted export cartons for JZ-13 loading.</p>
             <div class="ms-grid tabular">
@@ -2360,11 +2360,109 @@
     function rangeProgress(p, a, b) { return b <= a ? 0 : clamp01((p - a) / (b - a)); }
     function smoothstep(t) { return t * t * (3 - 2 * t); }
 
-    function jumpToProgress(pTarget) {
+    var CHAPTER_STOPS = [0.00, 0.31, 0.53, 0.745, 0.96];
+    var chapterAnimRaf = null;
+    var isAnimatingChapter = false;
+    var wheelAccum = 0;
+    var wheelResetTimer = null;
+    var wheelCooldownUntil = 0;
+    var touchActive = false;
+    var touchStartP = 0;
+    var lastNativeP = 0;
+    var lastScrollDir = 1;
+    var scrollIdleTimer = null;
+
+    function getMaxScroll() {
       var track = document.getElementById("scroll-track");
-      if (!track) return;
-      var maxScroll = Math.max(1, track.offsetHeight - window.innerHeight);
-      window.scrollTo({ top: clamp01(pTarget) * maxScroll, behavior: prefersReducedMotion ? "auto" : "smooth" });
+      return track ? Math.max(1, track.offsetHeight - window.innerHeight) : 1;
+    }
+
+    function nearestChapterIndex(p) {
+      var best = 0;
+      var bestDist = Math.abs(p - CHAPTER_STOPS[0]);
+      for (var i = 1; i < CHAPTER_STOPS.length; i++) {
+        var d = Math.abs(p - CHAPTER_STOPS[i]);
+        if (d < bestDist) { bestDist = d; best = i; }
+      }
+      return best;
+    }
+
+    function easeInOutCubic(t) {
+      return t < 0.5 ? 4 * t * t * t : 1 - Math.pow(-2 * t + 2, 3) / 2;
+    }
+
+    function cancelChapterAnim() {
+      if (chapterAnimRaf !== null) {
+        cancelAnimationFrame(chapterAnimRaf);
+        chapterAnimRaf = null;
+      }
+      isAnimatingChapter = false;
+    }
+
+    function animateToChapter(idx, customMs) {
+      var clampedIdx = Math.max(0, Math.min(CHAPTER_STOPS.length - 1, idx));
+      var destP = CHAPTER_STOPS[clampedIdx];
+      if (qaScreenshotMode || qaFixedP !== null) return;
+      cancelChapterAnim();
+      var startP = smoothP;
+      var delta = destP - startP;
+      var maxScroll = getMaxScroll();
+      if (prefersReducedMotion || Math.abs(delta) < 0.001) {
+        smoothP = destP;
+        targetP = destP;
+        window.scrollTo(0, destP * maxScroll);
+        applyParallaxFrame(destP, 0, 0);
+        wheelCooldownUntil = performance.now() + 180;
+        return;
+      }
+      var dur = customMs || Math.max(920, Math.min(1260, Math.round(Math.abs(delta) * 4800)));
+      var tStart = performance.now();
+      isAnimatingChapter = true;
+
+      function step(now) {
+        if (!isAnimatingChapter) return;
+        var u = clamp01((now - tStart) / dur);
+        var e = easeInOutCubic(u);
+        var curP = startP + delta * e;
+        smoothP = curP;
+        targetP = curP;
+        lastNativeP = curP;
+        window.scrollTo(0, curP * maxScroll);
+        applyParallaxFrame(curP, smoothPtrX, smoothPtrY);
+        if (u < 1) {
+          chapterAnimRaf = requestAnimationFrame(step);
+        } else {
+          smoothP = destP;
+          targetP = destP;
+          lastNativeP = destP;
+          window.scrollTo(0, destP * maxScroll);
+          applyParallaxFrame(destP, smoothPtrX, smoothPtrY);
+          chapterAnimRaf = null;
+          isAnimatingChapter = false;
+          wheelAccum = 0;
+          wheelCooldownUntil = performance.now() + 220;
+        }
+      }
+      chapterAnimRaf = requestAnimationFrame(step);
+    }
+
+    function goToChapter(idx) {
+      var targetIdx = Math.max(0, Math.min(CHAPTER_STOPS.length - 1, idx));
+      animateToChapter(targetIdx);
+    }
+
+    function stepChapter(dir) {
+      var curIdx = nearestChapterIndex(smoothP);
+      var nextIdx = Math.max(0, Math.min(CHAPTER_STOPS.length - 1, curIdx + (dir > 0 ? 1 : -1)));
+      if (nextIdx === curIdx && Math.abs(smoothP - CHAPTER_STOPS[curIdx]) < 0.01) {
+        wheelCooldownUntil = performance.now() + 180;
+        return;
+      }
+      animateToChapter(nextIdx);
+    }
+
+    function jumpToProgress(pTarget) {
+      goToChapter(nearestChapterIndex(clamp01(pTarget)));
     }
 
     function readScrollP() {
@@ -2472,66 +2570,73 @@
       }
 
       var motionScale = prefersReducedMotion ? 0 : 1;
+      var fmt = function (v) { return (px === 0 && py === 0) ? Math.round(v) : Number(v.toFixed(1)); };
+      var settleAt = function (restP, span) { return Math.min(1, Math.abs(p - restP) / span) * motionScale; };
 
       if (showS1) {
         var t1 = rangeProgress(p, 0.0, 0.23) * motionScale;
+        var s1Scale = (1.0 + 0.014 * t1).toFixed(4);
         document.getElementById("img-s1-scene").style.transform =
-          "translate3d(" + (-px * 5).toFixed(1) + "px, " + (t1 * 12 - py * 3).toFixed(1) + "px, 0) scale(" + (1.01 + t1 * 0.015).toFixed(4) + ")";
+          "translate3d(" + fmt(-px * 5) + "px, " + fmt(t1 * 12 - py * 3) + "px, 0) scale(" + s1Scale + ")";
         var titleEl = document.getElementById("cover-title-layer");
-        var titleFade = clamp01(1 - rangeProgress(p, 0.02, 0.14));
+        var titleFade = clamp01(1 - rangeProgress(p, 0.03, 0.145));
         titleEl.style.opacity = titleFade.toFixed(3);
-        titleEl.style.transform = "translate3d(" + (px * 3).toFixed(1) + "px, " + (-t1 * 48 + py * 2).toFixed(1) + "px, 0)";
+        titleEl.style.transform = "translate3d(" + fmt(px * 3) + "px, " + fmt(-t1 * 48 + py * 2) + "px, 0)";
         document.getElementById("img-s1-mid").style.transform =
-          "translate3d(" + (px * 12).toFixed(1) + "px, " + (t1 * 20 + py * 5).toFixed(1) + "px, 0) scale(" + (1.00 + t1 * 0.024).toFixed(4) + ")";
+          "translate3d(" + fmt(px * 12) + "px, " + fmt(t1 * 20 + py * 5) + "px, 0) scale(" + (1.0 + 0.018 * t1).toFixed(4) + ")";
         document.getElementById("img-s1-near").style.transform =
-          "translate3d(" + (px * 22).toFixed(1) + "px, " + (-t1 * 34 + py * 10).toFixed(1) + "px, 0) scale(" + (1.01 + t1 * 0.032).toFixed(4) + ")";
+          "translate3d(" + fmt(px * 22) + "px, " + fmt(-t1 * 34 + py * 10) + "px, 0) scale(" + (1.0 + 0.022 * t1).toFixed(4) + ")";
       }
 
       if (showS2) {
-        var t2 = rangeProgress(p, 0.18, 0.43) * motionScale;
+        var d2 = (p - 0.31) * motionScale;
+        var m2 = settleAt(0.31, 0.12);
         document.getElementById("img-s2-scene").style.transform =
-          "translate3d(" + ((0.5 - t2) * 14 - px * 5).toFixed(1) + "px, " + (-py * 3).toFixed(1) + "px, 0) scale(1.02)";
+          "translate3d(" + fmt(-d2 * 56 - px * 5) + "px, " + fmt(-py * 3) + "px, 0) scale(" + (1.0 + 0.016 * m2).toFixed(4) + ")";
         document.getElementById("img-s2-mid").style.transform =
-          "translate3d(" + (t2 * 20 + px * 12).toFixed(1) + "px, " + (t2 * 12 + py * 5).toFixed(1) + "px, 0) scale(" + (1.00 + t2 * 0.02).toFixed(4) + ")";
+          "translate3d(" + fmt(d2 * 80 + px * 12) + "px, " + fmt(d2 * 44 + py * 5) + "px, 0) scale(" + (1.0 + 0.014 * m2).toFixed(4) + ")";
         document.getElementById("img-s2-near").style.transform =
-          "translate3d(" + (-t2 * 38 + px * 21).toFixed(1) + "px, " + (py * 8).toFixed(1) + "px, 0) scale(" + (1.01 + t2 * 0.028).toFixed(4) + ")";
+          "translate3d(" + fmt(-d2 * 130 + px * 21) + "px, " + fmt(py * 8) + "px, 0) scale(" + (1.0 + 0.018 * m2).toFixed(4) + ")";
       }
 
       if (showS3) {
-        var t3 = rangeProgress(p, 0.42, 0.66) * motionScale;
+        var d3 = (p - 0.53) * motionScale;
+        var m3 = settleAt(0.53, 0.11);
         document.getElementById("img-s3-scene").style.transform =
-          "translate3d(" + (-px * 5).toFixed(1) + "px, " + ((0.5 - t3) * 12 - py * 3).toFixed(1) + "px, 0) scale(1.02)";
+          "translate3d(" + fmt(-px * 5) + "px, " + fmt(-d3 * 48 - py * 3) + "px, 0) scale(" + (1.0 + 0.016 * m3).toFixed(4) + ")";
         document.getElementById("img-s3-mid").style.transform =
-          "translate3d(" + (t3 * 18 + px * 12).toFixed(1) + "px, " + (t3 * 12 + py * 5).toFixed(1) + "px, 0) scale(" + (1.00 + t3 * 0.02).toFixed(4) + ")";
+          "translate3d(" + fmt(d3 * 72 + px * 12) + "px, " + fmt(d3 * 44 + py * 5) + "px, 0) scale(" + (1.0 + 0.014 * m3).toFixed(4) + ")";
         document.getElementById("img-s3-near").style.transform =
-          "translate3d(" + (t3 * 16 + px * 22).toFixed(1) + "px, " + (-t3 * 28 + py * 10).toFixed(1) + "px, 0) scale(" + (1.01 + t3 * 0.028).toFixed(4) + ")";
+          "translate3d(" + fmt(d3 * 64 + px * 22) + "px, " + fmt(-d3 * 96 + py * 10) + "px, 0) scale(" + (1.0 + 0.018 * m3).toFixed(4) + ")";
       }
 
       if (showS4) {
-        var t4 = rangeProgress(p, 0.62, 0.86) * motionScale;
+        var d4 = (p - 0.745) * motionScale;
+        var m4 = settleAt(0.745, 0.11);
         document.getElementById("img-s4-scene").style.transform =
-          "translate3d(" + ((t4 - 0.5) * 12 - px * 5).toFixed(1) + "px, " + (-py * 3).toFixed(1) + "px, 0) scale(1.02)";
+          "translate3d(" + fmt(d4 * 52 - px * 5) + "px, " + fmt(-py * 3) + "px, 0) scale(" + (1.0 + 0.016 * m4).toFixed(4) + ")";
         document.getElementById("img-s4-mid").style.transform =
-          "translate3d(" + (-t4 * 22 + px * 12).toFixed(1) + "px, " + (t4 * 12 + py * 5).toFixed(1) + "px, 0) scale(" + (1.00 + t4 * 0.02).toFixed(4) + ")";
+          "translate3d(" + fmt(-d4 * 84 + px * 12) + "px, " + fmt(d4 * 44 + py * 5) + "px, 0) scale(" + (1.0 + 0.014 * m4).toFixed(4) + ")";
         document.getElementById("img-s4-near").style.transform =
-          "translate3d(" + (t4 * 30 + px * 20).toFixed(1) + "px, " + (py * 8).toFixed(1) + "px, 0) scale(" + (1.01 + t4 * 0.025).toFixed(4) + ")";
+          "translate3d(" + fmt(d4 * 110 + px * 20) + "px, " + fmt(py * 8) + "px, 0) scale(" + (1.0 + 0.018 * m4).toFixed(4) + ")";
       }
 
       if (showS5) {
-        var t5 = rangeProgress(p, 0.85, 1.0) * motionScale;
+        var t5 = rangeProgress(p, 0.855, 0.96) * motionScale;
+        var m5 = settleAt(0.96, 0.11);
         document.getElementById("img-s5-scene").style.transform =
-          "translate3d(" + (-px * 4).toFixed(1) + "px, " + (-py * 3).toFixed(1) + "px, 0) scale(1.015)";
+          "translate3d(" + fmt(-px * 4) + "px, " + fmt(-py * 3) + "px, 0) scale(" + (1.0 + 0.012 * m5).toFixed(4) + ")";
         document.getElementById("img-s5-near").style.transform =
-          "translate3d(" + ((1 - t5) * 12 + px * 7).toFixed(1) + "px, " + ((1 - t5) * 8 + py * 3).toFixed(1) + "px, 0) scale(1.01)";
+          "translate3d(" + fmt((1 - t5) * 12 + px * 7) + "px, " + fmt((1 - t5) * 8 + py * 3) + "px, 0) scale(" + (1.0 + 0.01 * m5).toFixed(4) + ")";
         document.getElementById("img-s5-mid").style.transform =
-          "translate3d(" + ((1 - t5) * 20 + px * 11).toFixed(1) + "px, " + ((1 - t5) * 14 + py * 5).toFixed(1) + "px, 0) scale(1.012)";
+          "translate3d(" + fmt((1 - t5) * 20 + px * 11) + "px, " + fmt((1 - t5) * 14 + py * 5) + "px, 0) scale(" + (1.0 + 0.01 * m5).toFixed(4) + ")";
       }
 
       /* Floating Mobile Cover Pill Envelope */
       var mPill = document.getElementById("mobile-cover-pill");
       if (mPill) {
         if (mobPort) {
-          var pop = p < 0.12 ? 1 : clamp01(1 - rangeProgress(p, 0.12, 0.18));
+          var pop = p < 0.03 ? 1 : clamp01(1 - rangeProgress(p, 0.03, 0.145));
           mPill.style.visibility = pop > 0.02 ? "visible" : "hidden";
           mPill.style.opacity = pop.toFixed(3);
           mPill.style.pointerEvents = pop > 0.45 ? "auto" : "none";
@@ -2542,12 +2647,12 @@
         }
       }
 
-      updateBeatState("beat-2", p, 0.235, 0.26, 0.365, 0.39);
-      updateBeatState("beat-3", p, 0.455, 0.48, 0.585, 0.61);
-      updateBeatState("beat-4", p, 0.675, 0.70, 0.795, 0.82);
-      updateBeatState("beat-5", p, 0.885, 0.91, 1.01, 1.05);
+      updateBeatState("beat-2", p, 0.245, 0.298, 0.355, 0.385);
+      updateBeatState("beat-3", p, 0.465, 0.518, 0.575, 0.605);
+      updateBeatState("beat-4", p, 0.685, 0.733, 0.785, 0.815);
+      updateBeatState("beat-5", p, 0.895, 0.948, 1.01, 1.05);
 
-      var activeIdx = p < 0.21 ? 0 : (p < 0.43 ? 1 : (p < 0.65 ? 2 : (p < 0.86 ? 3 : 4)));
+      var activeIdx = nearestChapterIndex(p);
       var dots = document.querySelectorAll("#chapter-rail .rail-dot");
       for (var d = 0; d < dots.length; d++) dots[d].classList.toggle("active", d === activeIdx);
       var mSegs = document.querySelectorAll("#mobile-progress-bar .mprog-seg");
@@ -2557,10 +2662,11 @@
     function updateBeatState(id, p, inStart, inFull, outStart, outEnd) {
       var el = document.getElementById(id);
       if (!el) return;
-      var op = 0;
-      if (p >= inStart && p < inFull) op = rangeProgress(p, inStart, inFull);
-      else if (p >= inFull && p <= outStart) op = 1;
-      else if (p > outStart && p < outEnd) op = 1 - rangeProgress(p, outStart, outEnd);
+      var rawOp = 0;
+      if (p >= inStart && p < inFull) rawOp = rangeProgress(p, inStart, inFull);
+      else if (p >= inFull && p <= outStart) rawOp = 1;
+      else if (p > outStart && p < outEnd) rawOp = 1 - rangeProgress(p, outStart, outEnd);
+      var op = smoothstep(rawOp);
 
       if (op <= 0.01) {
         el.style.visibility = "hidden";
@@ -2569,25 +2675,27 @@
       } else {
         el.style.visibility = "visible";
         el.style.opacity = op.toFixed(3);
-        var lift = prefersReducedMotion ? 0 : ((1 - op) * 14);
-        el.style.transform = "translate3d(0, " + lift.toFixed(1) + "px, 0)";
+        var lift = prefersReducedMotion ? 0 : ((1 - op) * 18);
+        el.style.transform = "translate3d(0, " + (op > 0.99 ? 0 : Math.round(lift)) + "px, 0)";
         el.classList.toggle("is-interactive", op > 0.45);
       }
     }
 
     function tickLoop() {
-      targetP = readScrollP();
-      if (qaScreenshotMode || prefersReducedMotion || qaFixedP !== null) {
-        smoothP = targetP;
-        smoothPtrX = 0;
-        smoothPtrY = 0;
-      } else {
-        smoothP += (targetP - smoothP) * 0.14;
-        if (Math.abs(targetP - smoothP) < 0.00015) smoothP = targetP;
-        smoothPtrX += (pointerX - smoothPtrX) * 0.09;
-        smoothPtrY += (pointerY - smoothPtrY) * 0.09;
+      if (!isAnimatingChapter) {
+        targetP = readScrollP();
+        if (qaScreenshotMode || prefersReducedMotion || qaFixedP !== null) {
+          smoothP = targetP;
+          smoothPtrX = 0;
+          smoothPtrY = 0;
+        } else {
+          smoothP += (targetP - smoothP) * 0.22;
+          if (Math.abs(targetP - smoothP) < 0.0002) smoothP = targetP;
+          smoothPtrX += (pointerX - smoothPtrX) * 0.09;
+          smoothPtrY += (pointerY - smoothPtrY) * 0.09;
+        }
+        applyParallaxFrame(smoothP, smoothPtrX, smoothPtrY);
       }
-      applyParallaxFrame(smoothP, smoothPtrX, smoothPtrY);
       if (!qaScreenshotMode) requestAnimationFrame(tickLoop);
     }
 
@@ -2595,12 +2703,18 @@
       var dlg = document.getElementById(id);
       if (!dlg) return;
       try { if (!dlg.open) dlg.showModal(); } catch (e) { dlg.setAttribute("open", ""); }
+      document.documentElement.style.overflow = "hidden";
+      document.body.style.overflow = "hidden";
     }
 
     function closeDialog(id) {
       var dlg = document.getElementById(id);
       if (!dlg) return;
       try { if (dlg.open) dlg.close(); else dlg.removeAttribute("open"); } catch (e) { dlg.removeAttribute("open"); }
+      if (!document.querySelector("dialog[open]")) {
+        document.documentElement.style.overflow = "";
+        document.body.style.overflow = "";
+      }
     }
 
     function openCatalogDialog(tab, catFilter) {
@@ -2675,7 +2789,7 @@
         var tabs = isZh ? c.tabsZh : c.tabsEn;
         var rows = (isZh ? c.panelsZh : c.panelsEn)[tIdx];
         html += '<article class="prod-card">';
-        html += '  <div class="prod-img-box"><img src="' + c.img + '" alt="' + (isZh ? c.titleZh : c.titleEn) + '" />';
+        html += '  <div class="prod-img-box"><img loading="lazy" src="' + c.img + '" alt="' + (isZh ? c.titleZh : c.titleEn) + '" />';
         html += '    <div class="prod-badges tabular"><span class="p-badge-dark">' + c.sku + '</span><span class="p-badge-light">' + (isZh ? c.packZh : c.packEn) + '</span></div>';
         html += '  </div>';
         html += '  <div class="prod-body">';
@@ -3004,6 +3118,100 @@
       }
     }
 
+    function scheduleScrollIdleSnap() {
+      if (qaScreenshotMode || qaFixedP !== null || isAnimatingChapter || touchActive) return;
+      if (scrollIdleTimer) clearTimeout(scrollIdleTimer);
+      var mobPort = isPortraitMobile();
+      scrollIdleTimer = setTimeout(function () {
+        if (isAnimatingChapter || touchActive || document.querySelector("dialog[open]")) return;
+        var p = readScrollP();
+        if (mobPort) {
+          /* Smart Magnetic Assist on Mobile: finish transition + text reveal cleanly when nearing next/prev stop */
+          var a = 0;
+          for (var i = 0; i < CHAPTER_STOPS.length - 1; i++) {
+            if (p >= CHAPTER_STOPS[i]) a = i;
+          }
+          var b = Math.min(CHAPTER_STOPS.length - 1, a + 1);
+          var lo = CHAPTER_STOPS[a];
+          var hi = CHAPTER_STOPS[b];
+          if (Math.abs(p - lo) < 0.008 || Math.abs(p - hi) < 0.008) return;
+          var targetIdx = a;
+          if (lastScrollDir > 0 && (p >= lo + 0.055 || (p - touchStartP) > 0.04)) targetIdx = b;
+          else if (lastScrollDir < 0 && (p <= hi - 0.055 || (touchStartP - p) > 0.04)) targetIdx = a;
+          else targetIdx = Math.abs(p - lo) <= Math.abs(p - hi) ? a : b;
+          var durM = Math.max(520, Math.min(880, Math.round(Math.abs(CHAPTER_STOPS[targetIdx] - p) * 3400)));
+          animateToChapter(targetIdx, durM);
+        } else {
+          /* Desktop scrollbar-drag safety net */
+          var nearest = nearestChapterIndex(p);
+          if (Math.abs(p - CHAPTER_STOPS[nearest]) > 0.015) {
+            var durD = Math.max(520, Math.min(880, Math.round(Math.abs(CHAPTER_STOPS[nearest] - p) * 3400)));
+            animateToChapter(nearest, durD);
+          }
+        }
+      }, mobPort ? 140 : 260);
+    }
+
+    function onDesktopWheel(e) {
+      if (qaScreenshotMode || qaFixedP !== null || isPortraitMobile()) return;
+      if (document.querySelector("dialog[open]")) return;
+      e.preventDefault();
+      var now = performance.now();
+      if (isAnimatingChapter || now < wheelCooldownUntil) {
+        wheelAccum = 0;
+        return;
+      }
+      var dy = e.deltaY;
+      if (e.deltaMode === 1) dy *= 32;
+      else if (e.deltaMode === 2) dy *= window.innerHeight;
+      wheelAccum += dy;
+      if (wheelResetTimer) clearTimeout(wheelResetTimer);
+      wheelResetTimer = setTimeout(function () { wheelAccum = 0; }, 160);
+      if (Math.abs(wheelAccum) >= 28) {
+        var dir = wheelAccum > 0 ? 1 : -1;
+        wheelAccum = 0;
+        stepChapter(dir);
+      }
+    }
+
+    function onKeyNav(e) {
+      if (qaScreenshotMode || qaFixedP !== null) return;
+      if (document.querySelector("dialog[open]")) return;
+      var tag = (document.activeElement && document.activeElement.tagName) ? document.activeElement.tagName.toLowerCase() : "";
+      if (tag === "input" || tag === "textarea" || tag === "select") return;
+      if (e.key === "ArrowDown" || e.key === "PageDown" || (e.key === " " && !e.shiftKey)) {
+        e.preventDefault(); stepChapter(1);
+      } else if (e.key === "ArrowUp" || e.key === "PageUp" || (e.key === " " && e.shiftKey)) {
+        e.preventDefault(); stepChapter(-1);
+      } else if (e.key === "Home") {
+        e.preventDefault(); goToChapter(0);
+      } else if (e.key === "End") {
+        e.preventDefault(); goToChapter(CHAPTER_STOPS.length - 1);
+      }
+    }
+
+    window.addEventListener("wheel", onDesktopWheel, { passive: false });
+    window.addEventListener("keydown", onKeyNav);
+    window.addEventListener("touchstart", function () {
+      touchActive = true;
+      touchStartP = readScrollP();
+      cancelChapterAnim();
+      if (scrollIdleTimer) clearTimeout(scrollIdleTimer);
+    }, { passive: true });
+    window.addEventListener("touchend", function () {
+      touchActive = false;
+      scheduleScrollIdleSnap();
+    }, { passive: true });
+    window.addEventListener("scroll", function () {
+      if (isAnimatingChapter || qaScreenshotMode || qaFixedP !== null) return;
+      var cur = readScrollP();
+      if (Math.abs(cur - lastNativeP) > 0.0005) {
+        lastScrollDir = cur > lastNativeP ? 1 : -1;
+        lastNativeP = cur;
+      }
+      if (!touchActive) scheduleScrollIdleSnap();
+    }, { passive: true });
+
     window.addEventListener("resize", function () { fitStage169(); applyParallaxFrame(readScrollP(), 0, 0); });
 
     if (hasFinePointer) {
@@ -3023,6 +3231,12 @@
       var dlgs = document.querySelectorAll("dialog.b2b-dialog");
       for (var i = 0; i < dlgs.length; i++) {
         dlgs[i].addEventListener("click", function (ev) { if (ev.target === this) closeDialog(this.id); });
+        dlgs[i].addEventListener("close", function () {
+          if (!document.querySelector("dialog[open]")) {
+            document.documentElement.style.overflow = "";
+            document.body.style.overflow = "";
+          }
+        });
       }
 
       targetP = readScrollP();
