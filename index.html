@@ -48,7 +48,7 @@
   }
   </script>
 
-  <script>(function(){var L=false,ID='G-E3W0KF3RV5';function load(){if(L)return;L=true;var s=document.createElement('script');s.async=true;s.src='https://www.googletagmanager.com/gtag/js?id='+ID;document.head.appendChild(s);window.dataLayer=window.dataLayer||[];window.gtag=function(){window.dataLayer.push(arguments)};gtag('js',new Date());gtag('config',ID,{send_page_view:true});}['pointerdown','keydown','scroll'].forEach(function(e){window.addEventListener(e,load,{once:true,passive:true})});if('requestIdleCallback'in window){requestIdleCallback(function(){setTimeout(load,1500)},{timeout:5000})}else{setTimeout(load,2000)}})();</script>
+  <script>(function(){var L=false,ID='G-E3W0KF3RV5';function load(){if(L)return;L=true;var s=document.createElement('script');s.async=true;s.src='https://www.googletagmanager.com/gtag/js?id='+ID;document.head.appendChild(s);window.dataLayer=window.dataLayer||[];window.gtag=function(){window.dataLayer.push(arguments)};gtag('js',new Date());gtag('config',ID,{send_page_view:true});}window.__loadGtag=load;setTimeout(load,8000);})();</script>
 
   <style>
     :root {
@@ -2452,10 +2452,16 @@
         hydrateImg("img-s1-mid"),
         hydrateImg("img-s1-near")
       ]).then(function () {
-        hydrateGroup(0)
-          .then(function () { return hydrateGroup(1); })
-          .then(function () { return hydrateGroup(2); })
-          .then(function () { return hydrateGroup(3); });
+        return hydrateImg("wipe-tumbler-layer");
+      }).then(function () {
+        return hydrateGroup(0);
+      }).then(function () {
+        if (window.__loadGtag) window.__loadGtag();
+        return hydrateGroup(1);
+      }).then(function () {
+        return hydrateGroup(2);
+      }).then(function () {
+        return hydrateGroup(3);
       });
     }
 
