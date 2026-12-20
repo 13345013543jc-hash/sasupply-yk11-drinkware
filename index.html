@@ -359,6 +359,22 @@
     .beat-dark-theme .beat-h2 { color: var(--ink-ivory); }
     .beat-dark-theme .beat-p { color: var(--ink-ivory-soft); }
 
+    .beat-inline-link {
+      color: inherit;
+      text-decoration: underline;
+      text-decoration-color: rgba(250, 247, 242, 0.58);
+      text-underline-offset: 3px;
+      text-decoration-thickness: 1px;
+      white-space: nowrap;
+      transition: color 0.16s ease, text-decoration-color 0.16s ease;
+    }
+
+    .beat-inline-link:hover,
+    .beat-inline-link:focus-visible {
+      color: var(--ink-ivory);
+      text-decoration-color: var(--ink-ivory);
+    }
+
     .beat-actions {
       display: flex;
       flex-wrap: wrap;
@@ -1595,7 +1611,7 @@
 
     <article id="beat-5" class="chapter-beat beat-dark-theme beat-pos-finale">
       <h2 class="beat-h2" data-i18n="b5Title">Consolidate your drinkware order ex-Qingdao.</h2>
-      <p class="beat-p" data-i18n="b5Body">Stage trial cartons or full 20GP and 40HQ loads across 24 white-label SKUs with FOB Ningbo or Qingdao shipping via our 1,600 m² Jiaozhou JZ-13 hub, 35 minutes from Qingdao Port. Direct factory desk: Wade Zuo (+86 15376737107 · wade@sasupply.cn).</p>
+      <p class="beat-p"><span data-i18n="b5BodyLead">Stage trial cartons or full 20GP and 40HQ loads across 24 white-label SKUs with FOB Ningbo or Qingdao shipping via our 1,600 m² Jiaozhou JZ-13 hub, 35 minutes from Qingdao Port. Direct factory desk: Wade Zuo </span>(<a class="beat-inline-link" href="https://wa.me/8615376737107" target="_blank" rel="noopener">+86 15376737107</a> · <a class="beat-inline-link" href="mailto:wade@sasupply.cn">wade@sasupply.cn</a>)<span data-i18n="b5BodyEnd">.</span></p>
       <div class="beat-actions">
         <button type="button" class="btn-stage-primary" onclick="openBomDialog()" data-i18n="b5Btn1">Configure Trial / 20GP / 40HQ BOM</button>
         <button type="button" class="btn-stage-ghost-light" onclick="openCatalogDialog('capsules')" data-i18n="b5Btn2">4 Core Capsules &amp; 24 SKUs</button>
@@ -1988,7 +2004,8 @@
         b4Btn1: "Open 24-SKU Carton Directory",
         b4Btn2: "30/40/30 QC Safeguards",
         b5Title: "Consolidate your drinkware order ex-Qingdao.",
-        b5Body: "Stage trial cartons or full 20GP and 40HQ loads across 24 white-label SKUs with FOB Ningbo or Qingdao shipping via our 1,600 m² Jiaozhou JZ-13 hub, 35 minutes from Qingdao Port. Direct factory desk: Wade Zuo (+86 15376737107 · wade@sasupply.cn).",
+        b5BodyLead: "Stage trial cartons or full 20GP and 40HQ loads across 24 white-label SKUs with FOB Ningbo or Qingdao shipping via our 1,600 m² Jiaozhou JZ-13 hub, 35 minutes from Qingdao Port. Direct factory desk: Wade Zuo ",
+        b5BodyEnd: ".",
         b5Btn1: "Configure Trial / 20GP / 40HQ BOM",
         b5Btn2: "4 Core Capsules & 24 SKUs",
         b5Btn3: "Corporate & JZ-13 Hub",
@@ -2109,7 +2126,8 @@
         b4Btn1: "打开 24 款完整箱规总表",
         b4Btn2: "30/40/30 节点验货保障",
         b5Title: "永康直造，胶州自营仓一柜集拼直发。",
-        b5Body: "依托距青岛前湾港 35 分钟的胶州 JZ-13 自营 1,600㎡ 集拼周转仓，支持 24 款白牌现货试单混批或 20GP / 40HQ 整柜视频监装出运（FOB 宁波 / 青岛）。直联：Wade Zuo (+86 15376737107 · wade@sasupply.cn)。",
+        b5BodyLead: "依托距青岛前湾港 35 分钟的胶州 JZ-13 自营 1,600㎡ 集拼周转仓，支持 24 款白牌现货试单混批或 20GP / 40HQ 整柜视频监装出运（FOB 宁波 / 青岛）。直联：Wade Zuo ",
+        b5BodyEnd: "。",
         b5Btn1: "配置试单 / 20GP / 40HQ 装柜 BOM",
         b5Btn2: "4 大主力系列与 24 款箱规",
         b5Btn3: "公司主体与 JZ-13 集拼保障",
