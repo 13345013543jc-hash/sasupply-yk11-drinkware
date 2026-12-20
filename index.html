@@ -106,7 +106,7 @@
       width: 100vw;
       height: 100dvh;
       overflow: hidden;
-      background-color: var(--bg-stage);
+      background-color: var(--bg-stage-light);
       z-index: 1;
       transition: background-color 0.25s ease;
     }
@@ -1474,89 +1474,89 @@
       <section id="scene-1" class="scene-stack is-active" aria-label="360-Degree Printed Drinkware Capsule Cover">
         <picture class="plane-picture">
           <source media="(max-width: 768px) and (orientation: portrait)" srcset="assets/layers-mobile/s1-scene.webp" />
-          <img id="img-s1-scene" class="plane-img z-scene" src="assets/layers/s1-scene.webp" alt="Bright sunlit coastal buyer gallery with travertine plinths" />
+          <img id="img-s1-scene" class="plane-img z-scene" fetchpriority="high" decoding="sync" src="assets/layers/s1-scene.webp" alt="Bright sunlit coastal buyer gallery with travertine plinths" />
         </picture>
         <div id="cover-title-layer" class="z-cover-title">
           <h1 class="cover-giant-word" data-i18n="coverWord">DRINKWARE</h1>
         </div>
         <picture class="plane-picture">
           <source media="(max-width: 768px) and (orientation: portrait)" srcset="assets/layers-mobile/s1-mid.webp" />
-          <img id="img-s1-mid" class="plane-img plane-mid-bottom z-mid" src="assets/layers/s1-mid.webp" alt="Five unbranded stainless steel vacuum drinkware silhouettes" />
+          <img id="img-s1-mid" class="plane-img plane-mid-bottom z-mid" fetchpriority="high" decoding="sync" src="assets/layers/s1-mid.webp" alt="Five unbranded stainless steel vacuum drinkware silhouettes" />
         </picture>
         <picture class="plane-picture">
           <source media="(max-width: 768px) and (orientation: portrait)" srcset="assets/layers-mobile/s1-near.webp" />
-          <img id="img-s1-near" class="plane-img z-near" src="assets/layers/s1-near.webp" alt="Sunlit olive branches and coral bougainvillea foreground framing" />
+          <img id="img-s1-near" class="plane-img z-near" fetchpriority="high" decoding="sync" src="assets/layers/s1-near.webp" alt="Sunlit olive branches and coral bougainvillea foreground framing" />
         </picture>
       </section>
 
-      <!-- Scene 2: Mediterranean Terrace Thermal Performance -->
+      <!-- Scene 2: Mediterranean Terrace Thermal Performance (Staged Preload) -->
       <section id="scene-2" class="scene-stack" aria-label="Double-Wall Vacuum Performance and Zero Condensation">
         <picture class="plane-picture">
-          <source media="(max-width: 768px) and (orientation: portrait)" srcset="assets/layers-mobile/s2-scene.webp" />
-          <img id="img-s2-scene" class="plane-img z-scene" src="assets/layers/s2-scene.webp" alt="40oz ice tumbler without condensation beside steaming SUS316L coffee mug" />
+          <source media="(max-width: 768px) and (orientation: portrait)" data-srcset="assets/layers-mobile/s2-scene.webp" />
+          <img id="img-s2-scene" class="plane-img z-scene" decoding="async" data-src="assets/layers/s2-scene.webp" alt="40oz ice tumbler without condensation beside steaming SUS316L coffee mug" />
         </picture>
         <picture class="plane-picture">
-          <source media="(max-width: 768px) and (orientation: portrait)" srcset="assets/layers-mobile/s2-mid.webp" />
-          <img id="img-s2-mid" class="plane-img plane-mid-bottom z-mid" src="assets/layers/s2-mid.webp" alt="Open B2B white sample box with floral tumbler and CMF swatch fan" />
+          <source media="(max-width: 768px) and (orientation: portrait)" data-srcset="assets/layers-mobile/s2-mid.webp" />
+          <img id="img-s2-mid" class="plane-img plane-mid-bottom z-mid" decoding="async" data-src="assets/layers/s2-mid.webp" alt="Open B2B white sample box with floral tumbler and CMF swatch fan" />
         </picture>
-        <img id="img-s2-near" class="plane-img z-near desktop-near-only" src="assets/layers/s2-near.webp" alt="Foreground sunlit bougainvillea and olive leaves" />
+        <img id="img-s2-near" class="plane-img z-near desktop-near-only" decoding="async" data-src="assets/layers/s2-near.webp" alt="Foreground sunlit bougainvillea and olive leaves" />
       </section>
 
-      <!-- Scene 3: Bright Sunlit Buyer Showroom -->
+      <!-- Scene 3: Bright Sunlit Buyer Showroom (Staged Preload) -->
       <section id="scene-3" class="scene-stack" aria-label="Sports Flasks, Coffee Mugs, and CPSIA Kids Straw Bottles">
         <picture class="plane-picture">
-          <source media="(max-width: 768px) and (orientation: portrait)" srcset="assets/layers-mobile/s3-scene.webp" />
-          <img id="img-s3-scene" class="plane-img z-scene" src="assets/layers/s3-scene.webp" alt="Sun-drenched minimalist micro-cement showroom" />
+          <source media="(max-width: 768px) and (orientation: portrait)" data-srcset="assets/layers-mobile/s3-scene.webp" />
+          <img id="img-s3-scene" class="plane-img z-scene" decoding="async" data-src="assets/layers/s3-scene.webp" alt="Sun-drenched minimalist micro-cement showroom" />
         </picture>
         <picture class="plane-picture">
-          <source media="(max-width: 768px) and (orientation: portrait)" srcset="assets/layers-mobile/s3-mid.webp" />
-          <img id="img-s3-mid" class="plane-img plane-mid-bottom z-mid" src="assets/layers/s3-mid.webp" alt="Travertine showroom display with flasks, coffee mugs, kids bottles, daisy toppers and swatch fan" />
+          <source media="(max-width: 768px) and (orientation: portrait)" data-srcset="assets/layers-mobile/s3-mid.webp" />
+          <img id="img-s3-mid" class="plane-img plane-mid-bottom z-mid" decoding="async" data-src="assets/layers/s3-mid.webp" alt="Travertine showroom display with flasks, coffee mugs, kids bottles, daisy toppers and swatch fan" />
         </picture>
-        <img id="img-s3-near" class="plane-img z-near desktop-near-only" src="assets/layers/s3-near.webp" alt="Sunlit indoor eucalyptus foliage framing" />
+        <img id="img-s3-near" class="plane-img z-near desktop-near-only" decoding="async" data-src="assets/layers/s3-near.webp" alt="Sunlit indoor eucalyptus foliage framing" />
       </section>
 
-      <!-- Scene 4: Yongkang YK-11 Active Thermal Vacuum Inspection Floor -->
+      <!-- Scene 4: Yongkang YK-11 Active Thermal Vacuum Inspection Floor (Staged Preload) -->
       <section id="scene-4" class="scene-stack" aria-label="Yongkang YK-11 Infrared Thermal Vacuum Screening Line">
         <picture class="plane-picture">
-          <source media="(max-width: 768px) and (orientation: portrait)" srcset="assets/layers-mobile/s4-scene.webp" />
-          <img id="img-s4-scene" class="plane-img z-scene" src="assets/layers/s4-scene.webp" alt="Bright Yongkang drinkware QA workshop with powered-on infrared thermal monitor and flat-closed kraft cartons" />
+          <source media="(max-width: 768px) and (orientation: portrait)" data-srcset="assets/layers-mobile/s4-scene.webp" />
+          <img id="img-s4-scene" class="plane-img z-scene" decoding="async" data-src="assets/layers/s4-scene.webp" alt="Bright Yongkang drinkware QA workshop with powered-on infrared thermal monitor and flat-closed kraft cartons" />
         </picture>
         <picture class="plane-picture">
-          <source media="(max-width: 768px) and (orientation: portrait)" srcset="assets/layers-mobile/s4-mid.webp" />
-          <img id="img-s4-mid" class="plane-img plane-mid-bottom z-mid" src="assets/layers/s4-mid.webp" alt="Foreground stainless QA cart holding frosted-sleeved 40oz printed tumblers and egg-crate dividers" />
+          <source media="(max-width: 768px) and (orientation: portrait)" data-srcset="assets/layers-mobile/s4-mid.webp" />
+          <img id="img-s4-mid" class="plane-img plane-mid-bottom z-mid" decoding="async" data-src="assets/layers/s4-mid.webp" alt="Foreground stainless QA cart holding frosted-sleeved 40oz printed tumblers and egg-crate dividers" />
         </picture>
-        <img id="img-s4-near" class="plane-img z-near desktop-near-only" src="assets/layers/s4-near.webp" alt="Foreground wheeled rack with lemon, eucalyptus and berry drinkware" />
+        <img id="img-s4-near" class="plane-img z-near desktop-near-only" decoding="async" data-src="assets/layers/s4-near.webp" alt="Foreground wheeled rack with lemon, eucalyptus and berry drinkware" />
       </section>
 
-      <!-- Scene 5: Qingdao Jiaozhou JZ-13 Consolidation Hub Finale -->
+      <!-- Scene 5: Qingdao Jiaozhou JZ-13 Consolidation Hub Finale (Staged Preload) -->
       <section id="scene-5" class="scene-stack" aria-label="Qingdao JZ-13 Consolidation Hub and Port Dispatch">
         <picture class="plane-picture">
-          <source media="(max-width: 768px) and (orientation: portrait)" srcset="assets/layers-mobile/s5-scene.webp" />
-          <img id="img-s5-scene" class="plane-img z-scene" src="assets/layers/s5-scene.webp" alt="Marine navy architectural wall paired with sunny Qingdao port warehouse bay and stretch-wrapped pallets" />
+          <source media="(max-width: 768px) and (orientation: portrait)" data-srcset="assets/layers-mobile/s5-scene.webp" />
+          <img id="img-s5-scene" class="plane-img z-scene" decoding="async" data-src="assets/layers/s5-scene.webp" alt="Marine navy architectural wall paired with sunny Qingdao port warehouse bay and stretch-wrapped pallets" />
         </picture>
-        <img id="img-s5-near" class="plane-img z-floor-pallet desktop-near-only" src="assets/layers/s5-near.webp" alt="Stretch-wrapped flat-closed export pallet in warehouse aisle" />
+        <img id="img-s5-near" class="plane-img z-floor-pallet desktop-near-only" decoding="async" data-src="assets/layers/s5-near.webp" alt="Stretch-wrapped flat-closed export pallet in warehouse aisle" />
         <picture class="plane-picture">
-          <source media="(max-width: 768px) and (orientation: portrait)" srcset="assets/layers-mobile/s5-mid.webp" />
-          <img id="img-s5-mid" class="plane-img plane-mid-bottom z-mid" src="assets/layers/s5-mid.webp" alt="Buyer sample desk holding open coral-floral 40oz tumbler box, mint boot, daisy cap and swatch fan" />
+          <source media="(max-width: 768px) and (orientation: portrait)" data-srcset="assets/layers-mobile/s5-mid.webp" />
+          <img id="img-s5-mid" class="plane-img plane-mid-bottom z-mid" decoding="async" data-src="assets/layers/s5-mid.webp" alt="Buyer sample desk holding open coral-floral 40oz tumbler box, mint boot, daisy cap and swatch fan" />
         </picture>
       </section>
 
-      <!-- Drinkware-Native Physical Transition Props -->
+      <!-- Drinkware-Native Physical Transition Props (Staged Preload) -->
       <picture class="plane-picture">
-        <source media="(max-width: 768px) and (orientation: portrait)" srcset="assets/layers-mobile/wipe-tumbler.webp" />
-        <img id="wipe-tumbler-layer" class="plane-img" src="assets/layers/wipe-tumbler.webp" alt="" aria-hidden="true" />
+        <source media="(max-width: 768px) and (orientation: portrait)" data-srcset="assets/layers-mobile/wipe-tumbler.webp" />
+        <img id="wipe-tumbler-layer" class="plane-img" decoding="async" data-src="assets/layers/wipe-tumbler.webp" alt="" aria-hidden="true" />
       </picture>
       <div id="wipe-iris-layer" aria-hidden="true">
         <div id="wipe-iris-curtain"></div>
-        <img id="wipe-lid-img" src="assets/layers/wipe-lid-iris.webp" alt="" />
+        <img id="wipe-lid-img" decoding="async" data-src="assets/layers/wipe-lid-iris.webp" alt="" />
       </div>
       <picture class="plane-picture">
-        <source media="(max-width: 768px) and (orientation: portrait)" srcset="assets/layers-mobile/wipe-copper.webp" />
-        <img id="wipe-copper-layer" class="plane-img" src="assets/layers/wipe-copper.webp" alt="" aria-hidden="true" />
+        <source media="(max-width: 768px) and (orientation: portrait)" data-srcset="assets/layers-mobile/wipe-copper.webp" />
+        <img id="wipe-copper-layer" class="plane-img" decoding="async" data-src="assets/layers/wipe-copper.webp" alt="" aria-hidden="true" />
       </picture>
       <div id="wipe-doors-layer" aria-hidden="true">
-        <img id="door-left-img" class="door-panel door-left" src="assets/layers/door-left.webp" alt="" />
-        <img id="door-right-img" class="door-panel door-right" src="assets/layers/door-right.webp" alt="" />
+        <img id="door-left-img" class="door-panel door-left" decoding="async" data-src="assets/layers/door-left.webp" alt="" />
+        <img id="door-right-img" class="door-panel door-right" decoding="async" data-src="assets/layers/door-right.webp" alt="" />
       </div>
     </div>
   </main>
@@ -1939,7 +1939,10 @@
     var urlParams = new URLSearchParams(window.location.search);
     var qaScreenshotMode = urlParams.get("screenshot") === "1";
     var qaFixedP = urlParams.has("p") ? Math.max(0, Math.min(1, parseFloat(urlParams.get("p")) || 0)) : null;
-    var prefersReducedMotion = (urlParams.get("reducedMotion") === "1") ||
+    /* Only disable explicit scroll transition animations when ?reducedMotion=1 is requested;
+       OS reduced-motion still softens subtle ambient drift while preserving visible drinkware wipes. */
+    var explicitReducedMotion = urlParams.get("reducedMotion") === "1";
+    var prefersReducedMotion = explicitReducedMotion ||
       (window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches);
     var hasFinePointer = !prefersReducedMotion && window.matchMedia && window.matchMedia("(pointer: fine)").matches;
 
@@ -2360,9 +2363,17 @@
     function rangeProgress(p, a, b) { return b <= a ? 0 : clamp01((p - a) / (b - a)); }
     function smoothstep(t) { return t * t * (3 - 2 * t); }
 
-    var CHAPTER_STOPS = [0.00, 0.31, 0.53, 0.745, 0.96];
+    var CHAPTER_STOPS = [0.00, 0.30, 0.54, 0.77, 0.96];
+    var PRELOAD_GROUPS = [
+      ["wipe-tumbler-layer", "img-s2-scene", "img-s2-mid", "img-s2-near"],
+      ["wipe-lid-img", "img-s3-scene", "img-s3-mid", "img-s3-near"],
+      ["wipe-copper-layer", "img-s4-scene", "img-s4-mid", "img-s4-near"],
+      ["door-left-img", "door-right-img", "img-s5-scene", "img-s5-mid", "img-s5-near"]
+    ];
+    var hydratePromises = {};
     var chapterAnimRaf = null;
     var isAnimatingChapter = false;
+    var pendingTransition = false;
     var wheelAccum = 0;
     var wheelResetTimer = null;
     var wheelCooldownUntil = 0;
@@ -2371,6 +2382,71 @@
     var lastNativeP = 0;
     var lastScrollDir = 1;
     var scrollIdleTimer = null;
+
+    function hydrateImg(id) {
+      if (hydratePromises[id]) return hydratePromises[id];
+      var el = document.getElementById(id);
+      if (!el) return Promise.resolve();
+      var skipDeskNear = isPortraitMobile() && el.classList && el.classList.contains("desktop-near-only");
+      if (skipDeskNear) { hydratePromises[id] = Promise.resolve(); return hydratePromises[id]; }
+      var pic = el.parentElement;
+      if (pic && pic.tagName === "PICTURE") {
+        var srcs = pic.querySelectorAll("source[data-srcset]");
+        for (var i = 0; i < srcs.length; i++) {
+          srcs[i].setAttribute("srcset", srcs[i].getAttribute("data-srcset"));
+          srcs[i].removeAttribute("data-srcset");
+        }
+      }
+      var ds = el.getAttribute("data-src");
+      if (!ds) {
+        hydratePromises[id] = (el.complete && el.naturalWidth > 0)
+          ? (el.decode ? el.decode().catch(function () {}) : Promise.resolve())
+          : new Promise(function (res) {
+              if (el.complete) return res();
+              el.addEventListener("load", function () { res(); }, { once: true });
+              el.addEventListener("error", function () { res(); }, { once: true });
+            });
+        return hydratePromises[id];
+      }
+      hydratePromises[id] = new Promise(function (res) {
+        el.addEventListener("load", function () {
+          if (el.decode) el.decode().catch(function () {}).then(res);
+          else res();
+        }, { once: true });
+        el.addEventListener("error", function () { res(); }, { once: true });
+        el.setAttribute("src", ds);
+        el.removeAttribute("data-src");
+      });
+      return hydratePromises[id];
+    }
+
+    function hydrateGroup(idx) {
+      var ids = PRELOAD_GROUPS[idx];
+      if (!ids) return Promise.resolve();
+      var ps = [];
+      for (var i = 0; i < ids.length; i++) ps.push(hydrateImg(ids[i]));
+      return Promise.all(ps);
+    }
+
+    function ensureGroupsForJump(fromIdx, toIdx) {
+      var lo = Math.min(fromIdx, toIdx);
+      var hi = Math.max(fromIdx, toIdx);
+      var ps = [];
+      for (var g = Math.max(0, lo); g < hi; g++) ps.push(hydrateGroup(g));
+      if (toIdx > 0 && toIdx <= PRELOAD_GROUPS.length) ps.push(hydrateGroup(toIdx - 1));
+      if (!ps.length) return Promise.resolve();
+      var cap = new Promise(function (res) { setTimeout(res, 1800); });
+      return Promise.race([Promise.all(ps), cap]);
+    }
+
+    function runStagedPreload() {
+      Promise.all([hydrateImg("img-s1-scene"), hydrateImg("img-s1-mid")]).then(function () {
+        hydrateGroup(0)
+          .then(function () { return hydrateGroup(1); })
+          .then(function () { return hydrateGroup(2); })
+          .then(function () { return hydrateGroup(3); });
+      });
+    }
 
     function getMaxScroll() {
       var track = document.getElementById("scroll-track");
@@ -2387,8 +2463,9 @@
       return best;
     }
 
-    function easeInOutCubic(t) {
-      return t < 0.5 ? 4 * t * t * t : 1 - Math.pow(-2 * t + 2, 3) / 2;
+    /* Smooth linear-middle theatrical easing so drinkware wipes visibly sweep center-stage */
+    function easeTheatrical(t) {
+      return 0.60 * (0.5 - 0.5 * Math.cos(Math.PI * t)) + 0.40 * t;
     }
 
     function cancelChapterAnim() {
@@ -2397,32 +2474,34 @@
         chapterAnimRaf = null;
       }
       isAnimatingChapter = false;
+      pendingTransition = false;
     }
 
-    function animateToChapter(idx, customMs) {
+    function startChapterTween(idx, customMs) {
       var clampedIdx = Math.max(0, Math.min(CHAPTER_STOPS.length - 1, idx));
       var destP = CHAPTER_STOPS[clampedIdx];
-      if (qaScreenshotMode || qaFixedP !== null) return;
-      cancelChapterAnim();
       var startP = smoothP;
       var delta = destP - startP;
       var maxScroll = getMaxScroll();
-      if (prefersReducedMotion || Math.abs(delta) < 0.001) {
+      if (explicitReducedMotion || Math.abs(delta) < 0.001) {
         smoothP = destP;
         targetP = destP;
+        lastNativeP = destP;
         window.scrollTo(0, destP * maxScroll);
         applyParallaxFrame(destP, 0, 0);
+        pendingTransition = false;
         wheelCooldownUntil = performance.now() + 180;
         return;
       }
-      var dur = customMs || Math.max(920, Math.min(1260, Math.round(Math.abs(delta) * 4800)));
+      var dur = customMs || Math.max(1450, Math.min(1850, Math.round(Math.abs(delta) * 5600)));
       var tStart = performance.now();
       isAnimatingChapter = true;
+      pendingTransition = false;
 
       function step(now) {
         if (!isAnimatingChapter) return;
         var u = clamp01((now - tStart) / dur);
-        var e = easeInOutCubic(u);
+        var e = easeTheatrical(u);
         var curP = startP + delta * e;
         smoothP = curP;
         targetP = curP;
@@ -2440,10 +2519,22 @@
           chapterAnimRaf = null;
           isAnimatingChapter = false;
           wheelAccum = 0;
-          wheelCooldownUntil = performance.now() + 220;
+          wheelCooldownUntil = performance.now() + 260;
         }
       }
       chapterAnimRaf = requestAnimationFrame(step);
+    }
+
+    function animateToChapter(idx, customMs) {
+      var clampedIdx = Math.max(0, Math.min(CHAPTER_STOPS.length - 1, idx));
+      if (qaScreenshotMode || qaFixedP !== null) return;
+      cancelChapterAnim();
+      var curIdx = nearestChapterIndex(smoothP);
+      pendingTransition = true;
+      ensureGroupsForJump(curIdx, clampedIdx).then(function () {
+        if (!pendingTransition) return;
+        startChapterTween(clampedIdx, customMs);
+      });
     }
 
     function goToChapter(idx) {
@@ -2490,11 +2581,11 @@
       var stage = document.getElementById("fixed-stage");
       var mobPort = isPortraitMobile();
 
-      var showS1 = p < 0.24;
-      var showS2 = p >= 0.17 && p < 0.425;
-      var showS3 = p >= 0.425 && p < 0.68;
-      var showS4 = p >= 0.61 && p < 0.855;
-      var showS5 = p >= 0.855;
+      var showS1 = p < 0.22;
+      var showS2 = p >= 0.09 && p < 0.435;
+      var showS3 = p >= 0.435 && p < 0.73;
+      var showS4 = p >= 0.62 && p < 0.880;
+      var showS5 = p >= 0.880;
 
       s1.classList.toggle("is-active", showS1);
       s2.classList.toggle("is-active", showS2);
@@ -2512,11 +2603,11 @@
       s2.style.clipPath = "none";
       s4.style.clipPath = "none";
 
-      /* T12 (S1 -> S2): Giant 40oz Amalfi Lemon Tumbler Horizontal Sweep */
-      if (p >= 0.17 && p <= 0.24) {
-        var w12 = smoothstep(rangeProgress(p, 0.17, 0.24));
-        var tx12 = mobPort ? (90 - 190 * w12) : (62 - 124 * w12);
-        var center12 = mobPort ? 37.6 : 50.0;
+      /* T12 (S1 -> S2): Giant 40oz Amalfi Lemon Tumbler Horizontal Sweep (Wide Theatrical Window) */
+      if (p >= 0.09 && p <= 0.22) {
+        var w12 = smoothstep(rangeProgress(p, 0.09, 0.22));
+        var tx12 = mobPort ? (92 - 194 * w12) : (64 - 128 * w12);
+        var center12 = mobPort ? 37.2 : 50.0;
         var spine12 = clamp01((center12 + tx12) / 100) * 100;
         tWipe.style.visibility = "visible";
         tWipe.style.transform = "translate3d(" + tx12.toFixed(2) + "%, 0, 0)";
@@ -2527,14 +2618,14 @@
       }
 
       /* T23 (S2 -> S3): Top-Down Brushed SUS304 Rim & Rotating Tritan Swivel Lid Circular Iris */
-      if (p >= 0.39 && p <= 0.46) {
-        var wi = rangeProgress(p, 0.39, 0.46);
-        var rPct = wi < 0.46
-          ? smoothstep(wi / 0.46) * 125
-          : (wi <= 0.54 ? 125 : (1 - smoothstep((wi - 0.54) / 0.46)) * 125);
-        var lidDeg = -95 + 200 * smoothstep(wi);
-        var lidScale = 0.84 + 0.19 * Math.sin(wi * Math.PI);
-        var lidOp = wi < 0.14 ? (wi / 0.14) : (wi > 0.86 ? ((1 - wi) / 0.14) : 1);
+      if (p >= 0.38 && p <= 0.49) {
+        var wi = rangeProgress(p, 0.38, 0.49);
+        var rPct = wi < 0.36
+          ? smoothstep(wi / 0.36) * 125
+          : (wi <= 0.64 ? 125 : (1 - smoothstep((wi - 0.64) / 0.36)) * 125);
+        var lidDeg = -110 + 225 * easeTheatrical(wi);
+        var lidScale = 0.85 + 0.18 * Math.sin(wi * Math.PI);
+        var lidOp = wi < 0.10 ? (wi / 0.10) : (wi > 0.90 ? ((1 - wi) / 0.10) : 1);
         irisLayer.style.visibility = "visible";
         irisCurtain.style.clipPath = "circle(" + rPct.toFixed(2) + "% at 50% 50%)";
         irisLid.style.opacity = clamp01(lidOp).toFixed(3);
@@ -2545,9 +2636,9 @@
       }
 
       /* T34 (S3 -> S4): Giant Rose-Copper SUS316L Vacuum Inner Liner Horizontal Sweep */
-      if (p >= 0.61 && p <= 0.68) {
-        var w34 = smoothstep(rangeProgress(p, 0.61, 0.68));
-        var tx34 = mobPort ? (-84 + 168 * w34) : (-62 + 124 * w34);
+      if (p >= 0.62 && p <= 0.73) {
+        var w34 = smoothstep(rangeProgress(p, 0.62, 0.73));
+        var tx34 = mobPort ? (-86 + 172 * w34) : (-64 + 128 * w34);
         var rightInset = 100 - clamp01((50.0 + tx34) / 100) * 100;
         cWipe.style.visibility = "visible";
         cWipe.style.transform = "translate3d(" + tx34.toFixed(2) + "%, 0, 0)";
@@ -2558,9 +2649,9 @@
       }
 
       /* T45 (S4 -> S5): Symmetrical Brushed SUS316L x Rose-Copper Thermal-Shield Double Doors */
-      if (p >= 0.82 && p <= 0.89) {
-        var wd = rangeProgress(p, 0.82, 0.89);
-        var closeAmt = wd < 0.45 ? smoothstep(wd / 0.45) : (wd <= 0.55 ? 1 : 1 - smoothstep((wd - 0.55) / 0.45));
+      if (p >= 0.835 && p <= 0.925) {
+        var wd = rangeProgress(p, 0.835, 0.925);
+        var closeAmt = wd < 0.38 ? smoothstep(wd / 0.38) : (wd <= 0.62 ? 1 : 1 - smoothstep((wd - 0.62) / 0.38));
         var offPct = (1 - closeAmt) * 103;
         doors.style.visibility = "visible";
         doorL.style.transform = "translate3d(-" + offPct.toFixed(2) + "%, 0, 0)";
@@ -2574,12 +2665,12 @@
       var settleAt = function (restP, span) { return Math.min(1, Math.abs(p - restP) / span) * motionScale; };
 
       if (showS1) {
-        var t1 = rangeProgress(p, 0.0, 0.23) * motionScale;
-        var s1Scale = (1.0 + 0.014 * t1).toFixed(4);
+        var t1 = rangeProgress(p, 0.0, 0.21) * motionScale;
+        var s1Scale = (1.0 + 0.024 * t1).toFixed(4);
         document.getElementById("img-s1-scene").style.transform =
-          "translate3d(" + fmt(-px * 5) + "px, " + fmt(t1 * 12 - py * 3) + "px, 0) scale(" + s1Scale + ")";
+          "translate3d(" + fmt(-px * 5) + "px, " + fmt(t1 * 8 - py * 3) + "px, 0) scale(" + s1Scale + ")";
         var titleEl = document.getElementById("cover-title-layer");
-        var titleFade = clamp01(1 - rangeProgress(p, 0.03, 0.145));
+        var titleFade = clamp01(1 - rangeProgress(p, 0.015, 0.085));
         titleEl.style.opacity = titleFade.toFixed(3);
         titleEl.style.transform = "translate3d(" + fmt(px * 3) + "px, " + fmt(-t1 * 48 + py * 2) + "px, 0)";
         document.getElementById("img-s1-mid").style.transform =
@@ -2589,8 +2680,8 @@
       }
 
       if (showS2) {
-        var d2 = (p - 0.31) * motionScale;
-        var m2 = settleAt(0.31, 0.12);
+        var d2 = (p - 0.30) * motionScale;
+        var m2 = settleAt(0.30, 0.12);
         document.getElementById("img-s2-scene").style.transform =
           "translate3d(" + fmt(-d2 * 56 - px * 5) + "px, " + fmt(-py * 3) + "px, 0) scale(" + (1.0 + 0.016 * m2).toFixed(4) + ")";
         document.getElementById("img-s2-mid").style.transform =
@@ -2600,8 +2691,8 @@
       }
 
       if (showS3) {
-        var d3 = (p - 0.53) * motionScale;
-        var m3 = settleAt(0.53, 0.11);
+        var d3 = (p - 0.54) * motionScale;
+        var m3 = settleAt(0.54, 0.11);
         document.getElementById("img-s3-scene").style.transform =
           "translate3d(" + fmt(-px * 5) + "px, " + fmt(-d3 * 48 - py * 3) + "px, 0) scale(" + (1.0 + 0.016 * m3).toFixed(4) + ")";
         document.getElementById("img-s3-mid").style.transform =
@@ -2611,8 +2702,8 @@
       }
 
       if (showS4) {
-        var d4 = (p - 0.745) * motionScale;
-        var m4 = settleAt(0.745, 0.11);
+        var d4 = (p - 0.77) * motionScale;
+        var m4 = settleAt(0.77, 0.11);
         document.getElementById("img-s4-scene").style.transform =
           "translate3d(" + fmt(d4 * 52 - px * 5) + "px, " + fmt(-py * 3) + "px, 0) scale(" + (1.0 + 0.016 * m4).toFixed(4) + ")";
         document.getElementById("img-s4-mid").style.transform =
@@ -2622,8 +2713,8 @@
       }
 
       if (showS5) {
-        var t5 = rangeProgress(p, 0.855, 0.96) * motionScale;
-        var m5 = settleAt(0.96, 0.11);
+        var t5 = rangeProgress(p, 0.880, 0.96) * motionScale;
+        var m5 = settleAt(0.96, 0.10);
         document.getElementById("img-s5-scene").style.transform =
           "translate3d(" + fmt(-px * 4) + "px, " + fmt(-py * 3) + "px, 0) scale(" + (1.0 + 0.012 * m5).toFixed(4) + ")";
         document.getElementById("img-s5-near").style.transform =
@@ -2636,7 +2727,7 @@
       var mPill = document.getElementById("mobile-cover-pill");
       if (mPill) {
         if (mobPort) {
-          var pop = p < 0.03 ? 1 : clamp01(1 - rangeProgress(p, 0.03, 0.145));
+          var pop = p < 0.015 ? 1 : clamp01(1 - rangeProgress(p, 0.015, 0.085));
           mPill.style.visibility = pop > 0.02 ? "visible" : "hidden";
           mPill.style.opacity = pop.toFixed(3);
           mPill.style.pointerEvents = pop > 0.45 ? "auto" : "none";
@@ -2647,10 +2738,10 @@
         }
       }
 
-      updateBeatState("beat-2", p, 0.245, 0.298, 0.355, 0.385);
-      updateBeatState("beat-3", p, 0.465, 0.518, 0.575, 0.605);
-      updateBeatState("beat-4", p, 0.685, 0.733, 0.785, 0.815);
-      updateBeatState("beat-5", p, 0.895, 0.948, 1.01, 1.05);
+      updateBeatState("beat-2", p, 0.225, 0.285, 0.345, 0.375);
+      updateBeatState("beat-3", p, 0.495, 0.530, 0.595, 0.618);
+      updateBeatState("beat-4", p, 0.735, 0.762, 0.815, 0.832);
+      updateBeatState("beat-5", p, 0.928, 0.955, 1.01, 1.05);
 
       var activeIdx = nearestChapterIndex(p);
       var dots = document.querySelectorAll("#chapter-rail .rail-dot");
@@ -3157,7 +3248,7 @@
       if (document.querySelector("dialog[open]")) return;
       e.preventDefault();
       var now = performance.now();
-      if (isAnimatingChapter || now < wheelCooldownUntil) {
+      if (isAnimatingChapter || pendingTransition || now < wheelCooldownUntil) {
         wheelAccum = 0;
         return;
       }
@@ -3243,12 +3334,14 @@
       smoothP = targetP;
       applyParallaxFrame(smoothP, 0, 0);
 
-      if (qaScreenshotMode) {
-        requestAnimationFrame(function () {
-          requestAnimationFrame(function () { document.body.id = "screenshot-ready"; });
+      if (qaScreenshotMode || qaFixedP !== null) {
+        Promise.all([hydrateGroup(0), hydrateGroup(1), hydrateGroup(2), hydrateGroup(3)]).then(function () {
+          requestAnimationFrame(function () {
+            requestAnimationFrame(function () { document.body.id = "screenshot-ready"; });
+          });
         });
       } else {
-        setTimeout(warmDecodeOffscreenLayers, 120);
+        setTimeout(runStagedPreload, 80);
         requestAnimationFrame(tickLoop);
       }
     });
