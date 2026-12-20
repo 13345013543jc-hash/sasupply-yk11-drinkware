@@ -2370,6 +2370,12 @@
       ["wipe-copper-layer", "img-s4-scene", "img-s4-mid", "img-s4-near"],
       ["door-left-img", "door-right-img", "img-s5-scene", "img-s5-mid", "img-s5-near"]
     ];
+    var TRANSITION_PROPS = [
+      ["wipe-tumbler-layer"],
+      ["wipe-lid-img"],
+      ["wipe-copper-layer"],
+      ["door-left-img", "door-right-img"]
+    ];
     var hydratePromises = {};
     var chapterAnimRaf = null;
     var isAnimatingChapter = false;
@@ -2428,19 +2434,24 @@
       return Promise.all(ps);
     }
 
+    function isImgReady(id) {
+      var el = document.getElementById(id);
+      return !!(el && !el.getAttribute("data-src") && el.complete && el.naturalWidth > 0);
+    }
+
     function ensureGroupsForJump(fromIdx, toIdx) {
       var lo = Math.min(fromIdx, toIdx);
       var hi = Math.max(fromIdx, toIdx);
-      var ps = [];
-      for (var g = Math.max(0, lo); g < hi; g++) ps.push(hydrateGroup(g));
-      if (toIdx > 0 && toIdx <= PRELOAD_GROUPS.length) ps.push(hydrateGroup(toIdx - 1));
-      if (!ps.length) return Promise.resolve();
-      var cap = new Promise(function (res) { setTimeout(res, 1800); });
-      return Promise.race([Promise.all(ps), cap]);
+      for (var g = Math.max(0, lo); g < hi; g++) hydrateGroup(g);
+      if (toIdx > 0 && toIdx <= PRELOAD_GROUPS.length) hydrateGroup(toIdx - 1);
     }
 
     function runStagedPreload() {
-      Promise.all([hydrateImg("img-s1-scene"), hydrateImg("img-s1-mid")]).then(function () {
+      Promise.all([
+        hydrateImg("img-s1-scene"),
+        hydrateImg("img-s1-mid"),
+        hydrateImg("img-s1-near")
+      ]).then(function () {
         hydrateGroup(0)
           .then(function () { return hydrateGroup(1); })
           .then(function () { return hydrateGroup(2); })
@@ -2530,8 +2541,22 @@
       if (qaScreenshotMode || qaFixedP !== null) return;
       cancelChapterAnim();
       var curIdx = nearestChapterIndex(smoothP);
+      ensureGroupsForJump(curIdx, clampedIdx);
+      var stepGroup = (clampedIdx === curIdx) ? -1 : (clampedIdx > curIdx ? curIdx : curIdx - 1);
+      var props = stepGroup >= 0 ? (TRANSITION_PROPS[stepGroup] || []) : [];
+      var allReady = true;
+      for (var i = 0; i < props.length; i++) {
+        if (!isImgReady(props[i])) { allReady = false; break; }
+      }
+      if (props.length === 0 || allReady) {
+        startChapterTween(clampedIdx, customMs);
+        return;
+      }
       pendingTransition = true;
-      ensureGroupsForJump(curIdx, clampedIdx).then(function () {
+      var propPromises = [];
+      for (var j = 0; j < props.length; j++) propPromises.push(hydrateImg(props[j]));
+      var cap = new Promise(function (res) { setTimeout(res, 280); });
+      Promise.race([Promise.all(propPromises), cap]).then(function () {
         if (!pendingTransition) return;
         startChapterTween(clampedIdx, customMs);
       });
@@ -3296,6 +3321,10 @@
     window.addEventListener("scroll", function () {
       if (isAnimatingChapter || qaScreenshotMode || qaFixedP !== null) return;
       var cur = readScrollP();
+      if (cur > 0.01) hydrateGroup(0);
+      if (cur > 0.28) hydrateGroup(1);
+      if (cur > 0.50) hydrateGroup(2);
+      if (cur > 0.72) hydrateGroup(3);
       if (Math.abs(cur - lastNativeP) > 0.0005) {
         lastScrollDir = cur > lastNativeP ? 1 : -1;
         lastNativeP = cur;
@@ -3341,7 +3370,7 @@
           });
         });
       } else {
-        setTimeout(runStagedPreload, 80);
+        runStagedPreload();
         requestAnimationFrame(tickLoop);
       }
     });
