@@ -43,7 +43,7 @@
       "name": "Wade Zuo",
       "telephone": "+86-15376737107",
       "email": "wade@sasupply.cn",
-      "availableLanguage": ["English", "Chinese"]
+      "availableLanguage": ["English"]
     }
   }
   </script>
@@ -82,7 +82,7 @@
       width: 100%;
       background-color: var(--bg-stage);
       color: var(--ink-dark);
-      font-family: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", sans-serif;
+      font-family: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
       -webkit-font-smoothing: antialiased;
       -moz-osx-font-smoothing: grayscale;
       overflow-x: hidden;
@@ -182,11 +182,6 @@
       letter-spacing: -0.036em;
       color: var(--bg-marine);
       text-shadow: 0 2px 18px rgba(246, 242, 234, 0.35);
-    }
-
-    html[lang="zh-CN"] .cover-giant-word {
-      letter-spacing: 0.06em;
-      font-size: clamp(2.8rem, min(9.8vw, 15.8dvh), 8.8rem);
     }
 
     /* Physical One-Way Drinkware-Native Transition Layers */
@@ -353,9 +348,6 @@
       text-wrap: pretty;
     }
 
-    html[lang="zh-CN"] .beat-h2 { line-height: 1.24; letter-spacing: -0.01em; }
-    html[lang="zh-CN"] .beat-p { line-height: 1.72; }
-
     .beat-dark-theme .beat-h2 { color: var(--ink-ivory); }
     .beat-dark-theme .beat-p { color: var(--ink-ivory-soft); }
 
@@ -495,34 +487,6 @@
       color: var(--ink-ivory);
       border-color: var(--accent-coral-hover);
     }
-
-    .lang-pill {
-      display: inline-flex;
-      align-items: center;
-      background-color: rgba(20, 45, 76, 0.88);
-      backdrop-filter: blur(10px);
-      -webkit-backdrop-filter: blur(10px);
-      border: 1px solid rgba(250, 247, 242, 0.2);
-      border-radius: 999px;
-      padding: 2px;
-      white-space: nowrap;
-      flex-shrink: 0;
-    }
-
-    .lang-btn {
-      border: none;
-      background: transparent;
-      color: var(--ink-ivory-soft);
-      font-size: 11.5px;
-      font-weight: 700;
-      padding: 5px 10px;
-      border-radius: 999px;
-      cursor: pointer;
-      white-space: nowrap;
-      line-height: 1.2;
-    }
-
-    .lang-btn.active { background-color: var(--bg-paper); color: var(--ink-dark); }
 
     /* Right-Edge Chapter Dot Rail (Desktop) */
     #chapter-rail {
@@ -1098,9 +1062,7 @@
         align-items: center;
       }
 
-      .corner-actions .corner-btn { display: none; }
-
-      .lang-btn { padding: 6px 11px; font-size: 11.5px; min-height: 32px; }
+      .corner-actions { display: none; }
 
       /* Hide right-edge dot rail on mobile; use clean top 5-segment progress strip */
       #chapter-rail { display: none; }
@@ -1146,10 +1108,6 @@
         font-size: clamp(2.15rem, 11.8vw, 3.6rem);
         letter-spacing: -0.03em;
       }
-      html[lang="zh-CN"] .cover-giant-word {
-        font-size: clamp(1.95rem, 10.6vw, 3.2rem);
-        letter-spacing: 0.05em;
-      }
 
       /* Floating Compact Cover Spec Pill (Shown on Portrait Mobile at p < 0.18) */
       #mobile-cover-pill {
@@ -1189,8 +1147,6 @@
         line-height: 1.64;
         margin-bottom: 16px;
       }
-
-      html[lang="zh-CN"] .beat-p { line-height: 1.76; letter-spacing: 0.01em; }
 
       .beat-actions {
         display: grid;
@@ -1386,11 +1342,6 @@
         letter-spacing: -0.032em;
       }
 
-      html[lang="zh-CN"] .cover-giant-word {
-        font-size: clamp(2.35rem, 11.2vw, 3.6rem);
-        letter-spacing: 0.05em;
-      }
-
       #wipe-lid-img {
         width: min(74vw, 56dvh);
         height: min(74vw, 56dvh);
@@ -1423,16 +1374,6 @@
         font-size: clamp(0.82rem, 3.35vw, 0.89rem);
         line-height: 1.48;
         margin-bottom: 10px;
-      }
-
-      html[lang="zh-CN"] .chapter-beat .beat-h2 {
-        font-size: clamp(1.16rem, 4.7vw, 1.36rem);
-        line-height: 1.24;
-      }
-
-      html[lang="zh-CN"] .chapter-beat .beat-p {
-        font-size: clamp(0.81rem, 3.25vw, 0.88rem);
-        line-height: 1.56;
       }
 
       #beat-4 {
@@ -1493,7 +1434,7 @@
           <img id="img-s1-scene" class="plane-img z-scene" fetchpriority="high" decoding="sync" src="assets/layers/s1-scene.webp" alt="Bright sunlit coastal buyer gallery with travertine plinths" />
         </picture>
         <div id="cover-title-layer" class="z-cover-title">
-          <h1 class="cover-giant-word" data-i18n="coverWord">DRINKWARE</h1>
+          <h1 class="cover-giant-word">DRINKWARE</h1>
         </div>
         <picture class="plane-picture">
           <source media="(max-width: 768px) and (orientation: portrait)" srcset="assets/layers-mobile/s1-mid.webp" />
@@ -1578,44 +1519,44 @@
   </main>
 
   <!-- Compact Floating Mobile Cover Spec Pill (Shown Only on Portrait Mobile at p < 0.18) -->
-  <button type="button" id="mobile-cover-pill" onclick="goToChapter(1)" data-i18n="mCoverPill">YK-11 · 420k/mo · LFGB / FDA / CPSIA · Scroll ↓</button>
+  <button type="button" id="mobile-cover-pill" onclick="goToChapter(1)">YK-11 · 420k/mo · LFGB / FDA / CPSIA · Scroll ↓</button>
 
   <!-- Chapter Copy Pockets -->
   <div id="copy-overlay">
     <article id="beat-2" class="chapter-beat veil-light beat-pos-right-top">
-      <h2 class="beat-h2" data-i18n="b2Title">Vacuum insulated. Bone dry outside.</h2>
-      <p class="beat-p" data-i18n="b2Body">Copper-lined SUS304 and SUS316L double walls lock ice cold up to 36 hours and coffee piping hot for 12 hours without exterior sweat. Paired with 360° rotary 3D UV raised-relief finishes engineered for ASTM 5B adhesion.</p>
+      <h2 class="beat-h2">Vacuum insulated. Bone dry outside.</h2>
+      <p class="beat-p">Copper-lined SUS304 and SUS316L double walls lock ice cold up to 36 hours and coffee piping hot for 12 hours without exterior sweat. Paired with 360° rotary 3D UV raised-relief finishes engineered for ASTM 5B adhesion.</p>
       <div class="beat-actions">
-        <button type="button" class="btn-stage-primary" onclick="openCatalogDialog('capsules')" data-i18n="b2Btn1">Explore 4 Core Capsules</button>
-        <button type="button" class="btn-stage-ghost-dark" onclick="openCatalogDialog('craft')" data-i18n="b2Btn2">40oz Craft &amp; Vacuum Details</button>
+        <button type="button" class="btn-stage-primary" onclick="openCatalogDialog('capsules')">Explore 4 Core Capsules</button>
+        <button type="button" class="btn-stage-ghost-dark" onclick="openCatalogDialog('craft')">40oz Craft &amp; Vacuum Details</button>
       </div>
     </article>
 
     <article id="beat-3" class="chapter-beat veil-light beat-pos-left-mid">
-      <h2 class="beat-h2" data-i18n="b3Title">Car tumblers, flasks, mugs, and kids lines.</h2>
-      <p class="beat-p" data-i18n="b3Body">From Ø75mm cup-holder 40oz handle tumblers and top-bail sports flasks to SUS316L flip-sip commuter mugs and CPSIA 0ppm lead-free kids straw bottles with matching silicone boots, unified on one color-matched print run.</p>
+      <h2 class="beat-h2">Car tumblers, flasks, mugs, and kids lines.</h2>
+      <p class="beat-p">From Ø75mm cup-holder 40oz handle tumblers and top-bail sports flasks to SUS316L flip-sip commuter mugs and CPSIA 0ppm lead-free kids straw bottles with matching silicone boots, unified on one color-matched print run.</p>
       <div class="beat-actions">
-        <button type="button" class="btn-stage-primary" onclick="openCatalogDialog('skus', 'sports-coffee')" data-i18n="b3Btn1">Inspect Sports &amp; Coffee Line</button>
-        <button type="button" class="btn-stage-ghost-dark" onclick="openCatalogDialog('skus', 'kids')" data-i18n="b3Btn2">CPSIA Kids Carton Specs</button>
+        <button type="button" class="btn-stage-primary" onclick="openCatalogDialog('skus', 'sports-coffee')">Inspect Sports &amp; Coffee Line</button>
+        <button type="button" class="btn-stage-ghost-dark" onclick="openCatalogDialog('skus', 'kids')">CPSIA Kids Carton Specs</button>
       </div>
     </article>
 
     <article id="beat-4" class="chapter-beat veil-light beat-pos-left-top">
-      <h2 class="beat-h2" data-i18n="b4Title">Every vessel clears thermal vacuum screening.</h2>
-      <p class="beat-p" data-i18n="b4Body">Backed by 420,000-unit monthly capacity in Yongkang and 15 to 22 day bulk lead time. Every run passes dual hot-air infrared vacuum checks, 360° optical seam calibration, XRF 0ppm lead screening, and on-site AQL 2.5 audits.</p>
+      <h2 class="beat-h2">Every vessel clears thermal vacuum screening.</h2>
+      <p class="beat-p">Backed by 420,000-unit monthly capacity in Yongkang and 15 to 22 day bulk lead time. Every run passes dual hot-air infrared vacuum checks, 360° optical seam calibration, XRF 0ppm lead screening, and on-site AQL 2.5 audits.</p>
       <div class="beat-actions">
-        <button type="button" class="btn-stage-primary" onclick="openCatalogDialog('skus', 'all')" data-i18n="b4Btn1">Open 24-SKU Carton Directory</button>
-        <button type="button" class="btn-stage-ghost-dark" onclick="openCompanyDialog()" data-i18n="b4Btn2">30/40/30 QC Safeguards</button>
+        <button type="button" class="btn-stage-primary" onclick="openCatalogDialog('skus', 'all')">Open 24-SKU Carton Directory</button>
+        <button type="button" class="btn-stage-ghost-dark" onclick="openCompanyDialog()">30/40/30 QC Safeguards</button>
       </div>
     </article>
 
     <article id="beat-5" class="chapter-beat beat-dark-theme beat-pos-finale">
-      <h2 class="beat-h2" data-i18n="b5Title">Consolidate your drinkware order ex-Qingdao.</h2>
-      <p class="beat-p"><span data-i18n="b5BodyLead">Stage trial cartons or full 20GP and 40HQ loads across 24 white-label SKUs with FOB Ningbo or Qingdao shipping via our 1,600 m² Jiaozhou JZ-13 hub, 35 minutes from Qingdao Port. Direct factory desk: Wade Zuo </span>(<a class="beat-inline-link" href="https://wa.me/8615376737107" target="_blank" rel="noopener">+86 15376737107</a> · <a class="beat-inline-link" href="mailto:wade@sasupply.cn">wade@sasupply.cn</a>)<span data-i18n="b5BodyEnd">.</span></p>
+      <h2 class="beat-h2">Consolidate your drinkware order ex-Qingdao.</h2>
+      <p class="beat-p"><span>Stage trial cartons or full 20GP and 40HQ loads across 24 white-label SKUs with FOB Ningbo or Qingdao shipping via our 1,600 m² Jiaozhou JZ-13 hub, 35 minutes from Qingdao Port. Direct factory desk: Wade Zuo </span>(<a class="beat-inline-link" href="https://wa.me/8615376737107" target="_blank" rel="noopener">+86 15376737107</a> · <a class="beat-inline-link" href="mailto:wade@sasupply.cn">wade@sasupply.cn</a>)<span>.</span></p>
       <div class="beat-actions">
-        <button type="button" class="btn-stage-primary" onclick="openBomDialog()" data-i18n="b5Btn1">Configure Trial / 20GP / 40HQ BOM</button>
-        <button type="button" class="btn-stage-ghost-light" onclick="openCatalogDialog('capsules')" data-i18n="b5Btn2">4 Core Capsules &amp; 24 SKUs</button>
-        <button type="button" class="btn-stage-ghost-light" onclick="openCompanyDialog()" data-i18n="b5Btn3">Corporate &amp; JZ-13 Hub</button>
+        <button type="button" class="btn-stage-primary" onclick="openBomDialog()">Configure Trial / 20GP / 40HQ BOM</button>
+        <button type="button" class="btn-stage-ghost-light" onclick="openCatalogDialog('capsules')">4 Core Capsules &amp; 24 SKUs</button>
+        <button type="button" class="btn-stage-ghost-light" onclick="openCompanyDialog()">Corporate &amp; JZ-13 Hub</button>
       </div>
     </article>
   </div>
@@ -1623,21 +1564,17 @@
   <!-- Always-Visible Top Header (p = 0) -->
   <header id="corner-chrome">
     <button type="button" class="corner-wordmark" onclick="goToChapter(0)">
-      <span class="brand-full" data-i18n="cornerBrand">SASUPPLY · YK-11 | 360° Vacuum Drinkware OEM</span>
-      <span class="brand-short" data-i18n="cornerBrandShort">SASUPPLY · YK-11</span>
+      <span class="brand-full">SASUPPLY · YK-11 | 360° Vacuum Drinkware OEM</span>
+      <span class="brand-short">SASUPPLY · YK-11</span>
     </button>
 
     <div class="corner-actions">
-      <button type="button" class="corner-btn" onclick="openCatalogDialog('capsules')" data-i18n="cornerCatalog">Capsules &amp; 24-SKU</button>
+      <button type="button" class="corner-btn" onclick="openCatalogDialog('capsules')">Capsules &amp; 24-SKU</button>
       <button type="button" class="corner-btn corner-btn-coral tabular" onclick="openBomDialog()">
-        <span data-i18n="cornerBom">BOM &amp; RFQ:</span>
+        <span>BOM &amp; RFQ:</span>
         <span id="corner-bom-count">8 Ctns</span>
       </button>
-      <button type="button" class="corner-btn" onclick="openCompanyDialog()" data-i18n="cornerCompany">QC &amp; JZ-13</button>
-      <div class="lang-pill" role="group" aria-label="Language Switcher">
-        <button type="button" id="lang-en-btn" class="lang-btn active" onclick="setLang('en')">EN</button>
-        <button type="button" id="lang-zh-btn" class="lang-btn" onclick="setLang('zh')">中文</button>
-      </div>
+      <button type="button" class="corner-btn" onclick="openCompanyDialog()">QC &amp; JZ-13</button>
     </div>
   </header>
 
@@ -1661,12 +1598,12 @@
 
   <!-- Mobile Floating Bottom Frosted Thumb Dock -->
   <nav id="mobile-action-dock" aria-label="Quick Actions">
-    <button type="button" class="mdock-btn" onclick="openCatalogDialog('skus', 'all')" data-i18n="mdockCatalog">24 SKUs</button>
+    <button type="button" class="mdock-btn" onclick="openCatalogDialog('skus', 'all')">24 SKUs</button>
     <button type="button" class="mdock-btn mdock-btn-primary tabular" onclick="openBomDialog()">
-      <span data-i18n="mdockBom">BOM:</span>
+      <span>BOM:</span>
       <span id="mobile-bom-count">8 Ctns</span>
     </button>
-    <button type="button" class="mdock-btn" onclick="openCompanyDialog()" data-i18n="mdockQc">QC &amp; JZ-13</button>
+    <button type="button" class="mdock-btn" onclick="openCompanyDialog()">QC &amp; JZ-13</button>
   </nav>
 
   <!-- Native Dialog 1: Capsules, 24-SKU Directory & 40oz Craft Gallery -->
@@ -1674,25 +1611,25 @@
     <div class="dlg-shell">
       <div class="dlg-header">
         <div class="dlg-title-wrap">
-          <h3 id="dlg-cat-title" data-i18n="dlgCatTitle">YK-11 White-Label Vacuum Drinkware Showroom &amp; 24-SKU Cartons</h3>
-          <p data-i18n="dlgCatSub">LFGB · FDA 21 CFR · US CPSIA 0ppm Lead-Free · Sedex SMETA · 420,000 Pcs/Mo</p>
+          <h3 id="dlg-cat-title">YK-11 White-Label Vacuum Drinkware Showroom &amp; 24-SKU Cartons</h3>
+          <p>LFGB · FDA 21 CFR · US CPSIA 0ppm Lead-Free · Sedex SMETA · 420,000 Pcs/Mo</p>
         </div>
         <div class="dlg-head-right">
           <button type="button" class="btn-stage-primary tabular" onclick="switchToBomFromCatalog()">
-            <span data-i18n="goToBomBtn">Open BOM</span>
+            <span>Open BOM</span>
             (<span id="dlg-bom-badge">8 Ctns</span>)
           </button>
-          <button type="button" class="dlg-close-btn" onclick="closeDialog('dlg-catalog')" data-i18n="btnClose">Close</button>
+          <button type="button" class="dlg-close-btn" onclick="closeDialog('dlg-catalog')">Close</button>
         </div>
       </div>
 
       <div class="dlg-subnav">
         <div class="dlg-tabs">
-          <button type="button" id="ctab-capsules" class="dlg-tab-btn active" onclick="setCatalogTab('capsules')" data-i18n="tabCapsules">4 Core White-Label Capsules</button>
-          <button type="button" id="ctab-skus" class="dlg-tab-btn" onclick="setCatalogTab('skus')" data-i18n="tabSkus">24-SKU Master Carton Directory</button>
-          <button type="button" id="ctab-craft" class="dlg-tab-btn" onclick="setCatalogTab('craft')" data-i18n="tabCraft">40oz Craft &amp; Packaging Details</button>
+          <button type="button" id="ctab-capsules" class="dlg-tab-btn active" onclick="setCatalogTab('capsules')">4 Core White-Label Capsules</button>
+          <button type="button" id="ctab-skus" class="dlg-tab-btn" onclick="setCatalogTab('skus')">24-SKU Master Carton Directory</button>
+          <button type="button" id="ctab-craft" class="dlg-tab-btn" onclick="setCatalogTab('craft')">40oz Craft &amp; Packaging Details</button>
         </div>
-        <span style="font-size:12px;color:var(--ink-muted);font-weight:600;" data-i18n="dlgCatHint">Every vessel ships in an individual white box with 5-ply egg-crate divider cartons.</span>
+        <span style="font-size:12px;color:var(--ink-muted);font-weight:600;">Every vessel ships in an individual white box with 5-ply egg-crate divider cartons.</span>
       </div>
 
       <div class="dlg-body">
@@ -1703,11 +1640,11 @@
         <div id="cview-skus" class="is-hidden">
           <div class="sku-filter-bar">
             <div class="cat-pills" id="sku-cat-pills">
-              <button type="button" class="cat-pill active" data-cat="all" onclick="filterSkus('all')" data-i18n="catAll">All 24 SKUs</button>
-              <button type="button" class="cat-pill" data-cat="car" onclick="filterSkus('car')" data-i18n="catCar">Car Handle Tumblers (6)</button>
-              <button type="button" class="cat-pill" data-cat="sports-coffee" onclick="filterSkus('sports-coffee')" data-i18n="catSports">Sports &amp; Coffee (6)</button>
-              <button type="button" class="cat-pill" data-cat="kids" onclick="filterSkus('kids')" data-i18n="catKids">CPSIA Kids Bottles (6)</button>
-              <button type="button" class="cat-pill" data-cat="kits" onclick="filterSkus('kits')" data-i18n="catKits">Blanks &amp; Retail Kits (6)</button>
+              <button type="button" class="cat-pill active" data-cat="all" onclick="filterSkus('all')">All 24 SKUs</button>
+              <button type="button" class="cat-pill" data-cat="car" onclick="filterSkus('car')">Car Handle Tumblers (6)</button>
+              <button type="button" class="cat-pill" data-cat="sports-coffee" onclick="filterSkus('sports-coffee')">Sports &amp; Coffee (6)</button>
+              <button type="button" class="cat-pill" data-cat="kids" onclick="filterSkus('kids')">CPSIA Kids Bottles (6)</button>
+              <button type="button" class="cat-pill" data-cat="kits" onclick="filterSkus('kits')">Blanks &amp; Retail Kits (6)</button>
             </div>
             <input type="search" id="sku-search-input" class="sku-search" oninput="handleSkuSearch(this.value)" placeholder="Search SKU, 40oz, SUS316L, 3D UV, CPSIA, boot..." aria-label="Search 24 SKUs" />
           </div>
@@ -1716,15 +1653,15 @@
             <table class="sku-table tabular">
               <thead>
                 <tr>
-                  <th data-i18n="thSku">SKU Code</th>
-                  <th data-i18n="thName">Silhouette &amp; Print Configuration</th>
-                  <th data-i18n="thSpec">Key Specification</th>
-                  <th data-i18n="thPack">Inner Pack</th>
-                  <th class="num" data-i18n="thPcs">Pcs / Ctn</th>
-                  <th class="num" data-i18n="thDim">Carton (cm) / CBM</th>
-                  <th class="num" data-i18n="thGw">G.W. (kg)</th>
-                  <th class="num" data-i18n="thMoq">MOQ</th>
-                  <th class="num" data-i18n="thBom">BOM Ctns</th>
+                  <th>SKU Code</th>
+                  <th>Silhouette &amp; Print Configuration</th>
+                  <th>Key Specification</th>
+                  <th>Inner Pack</th>
+                  <th class="num">Pcs / Ctn</th>
+                  <th class="num">Carton (cm) / CBM</th>
+                  <th class="num">G.W. (kg)</th>
+                  <th class="num">MOQ</th>
+                  <th class="num">BOM Ctns</th>
                 </tr>
               </thead>
               <tbody id="sku-table-body"></tbody>
@@ -1735,7 +1672,7 @@
 
           <div style="margin-top:12px;font-size:12px;color:var(--ink-muted);display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px;">
             <span id="sku-showing-count">Showing 24 of 24 export SKUs</span>
-            <span data-i18n="tableFootNote">Tap + on any SKU to stage cartons into your LCL, 20GP, or 40HQ container BOM.</span>
+            <span>Tap + on any SKU to stage cartons into your LCL, 20GP, or 40HQ container BOM.</span>
           </div>
         </div>
 
@@ -1744,33 +1681,33 @@
             <article class="craft-card">
               <img loading="lazy" src="assets/cards/card-k1.webp" alt="40oz Amalfi lemon and coral poppy wildflower tumblers showing raised 3D UV relief, handles and boots" />
               <div class="craft-card-body">
-                <h4 data-i18n="craft1Title">40oz Exterior: 360° 3D UV Relief &amp; Comfort Handles</h4>
-                <p data-i18n="craft1Text">Seamless rotary 3D UV embossed ink creates crisp raised botanical petals and citrus textures over bead-blasted powder coat, matched with flush-welded soft-grip handles, clear Tritan lids, and 3D daisy straw dust caps.</p>
-                <div class="craft-metric" data-i18n="craft1Spec">ASTM D3359 5B Adhesion · Seamless 360° Print Wrap</div>
+                <h4>40oz Exterior: 360° 3D UV Relief &amp; Comfort Handles</h4>
+                <p>Seamless rotary 3D UV embossed ink creates crisp raised botanical petals and citrus textures over bead-blasted powder coat, matched with flush-welded soft-grip handles, clear Tritan lids, and 3D daisy straw dust caps.</p>
+                <div class="craft-metric">ASTM D3359 5B Adhesion · Seamless 360° Print Wrap</div>
               </div>
             </article>
             <article class="craft-card">
               <img loading="lazy" src="assets/cards/card-d1.webp" alt="Macro close-up of 40oz Delft blue floral tumbler swivel ice lid, ergonomic handle and lemon tumbler silicone boot" />
               <div class="craft-card-body">
-                <h4 data-i18n="craft2Title">40oz Macro: Swivel Ice Lid, Collar &amp; Ø75mm Boot</h4>
-                <p data-i18n="craft2Text">Crystal-clear 3-position swivel Tritan lid seals splash-tight with color-matched silicone tabs over a brushed SUS304 collar. Tapered Ø75mm lower body seats securely inside standard vehicle cup holders with a snug silicone bumper boot.</p>
-                <div class="craft-metric" data-i18n="craft2Spec">Ø75mm Cup-Holder Base · BPA-Free Tritan Swivel Lid</div>
+                <h4>40oz Macro: Swivel Ice Lid, Collar &amp; Ø75mm Boot</h4>
+                <p>Crystal-clear 3-position swivel Tritan lid seals splash-tight with color-matched silicone tabs over a brushed SUS304 collar. Tapered Ø75mm lower body seats securely inside standard vehicle cup holders with a snug silicone bumper boot.</p>
+                <div class="craft-metric">Ø75mm Cup-Holder Base · BPA-Free Tritan Swivel Lid</div>
               </div>
             </article>
             <article class="craft-card">
               <img loading="lazy" src="assets/cards/card-k2.webp" alt="40oz turquoise tumbler engineering teardown with copper-plated vacuum inner cylinder, Tritan lid, silicone O-ring and mint boot" />
               <div class="craft-card-body">
-                <h4 data-i18n="craft3Title">40oz Core: Copper-Lined SUS316L Vacuum Architecture</h4>
-                <p data-i18n="craft3Text">Radiant rose-copper plating inside the evacuated chamber reflects heat transfer, keeping iced water chilled up to 36 hours and hot beverages warm for 12 hours. Thick platinum-silicone O-rings deliver leak-resistant threading.</p>
-                <div class="craft-metric" data-i18n="craft3Spec">36H Ice Retention · 12H Hot · 0ppm Lead Sealing Bead</div>
+                <h4>40oz Core: Copper-Lined SUS316L Vacuum Architecture</h4>
+                <p>Radiant rose-copper plating inside the evacuated chamber reflects heat transfer, keeping iced water chilled up to 36 hours and hot beverages warm for 12 hours. Thick platinum-silicone O-rings deliver leak-resistant threading.</p>
+                <div class="craft-metric">36H Ice Retention · 12H Hot · 0ppm Lead Sealing Bead</div>
               </div>
             </article>
             <article class="craft-card">
               <img loading="lazy" src="assets/cards/card-k3.webp" alt="Open 5-ply kraft export carton with corrugated egg-crate dividers, frosted PE sleeves, gift tube and CMF swatch fan" />
               <div class="craft-card-body">
-                <h4 data-i18n="craft4Title">Export Packaging: Egg-Crate Dividers &amp; Gift Tubes</h4>
-                <p data-i18n="craft4Text">Each printed tumbler slips into a clean frosted PE protective sleeve inside precision die-cut corrugated egg-crate dividers to prevent handle scuffs in ocean transit. Optional matte paperboard gift tubes supplied by our QD-07 plant.</p>
-                <div class="craft-metric" data-i18n="craft4Spec">5-Ply Unprinted Kraft Export Cartons · Optional QD-07 Gift Tubes</div>
+                <h4>Export Packaging: Egg-Crate Dividers &amp; Gift Tubes</h4>
+                <p>Each printed tumbler slips into a clean frosted PE protective sleeve inside precision die-cut corrugated egg-crate dividers to prevent handle scuffs in ocean transit. Optional matte paperboard gift tubes supplied by our QD-07 plant.</p>
+                <div class="craft-metric">5-Ply Unprinted Kraft Export Cartons · Optional QD-07 Gift Tubes</div>
               </div>
             </article>
           </div>
@@ -1784,26 +1721,26 @@
     <div class="dlg-shell">
       <div class="dlg-header">
         <div class="dlg-title-wrap">
-          <h3 id="dlg-bom-title" data-i18n="bomTitle">Trial / 20GP / 40HQ Container BOM &amp; Direct RFQ Desk</h3>
-          <p data-i18n="bomSub">Generates a clean zero-asterisk plain-text inquiry sheet for WhatsApp (+86 15376737107) or Email (wade@sasupply.cn)</p>
+          <h3 id="dlg-bom-title">Trial / 20GP / 40HQ Container BOM &amp; Direct RFQ Desk</h3>
+          <p>Generates a clean zero-asterisk plain-text inquiry sheet for WhatsApp (+86 15376737107) or Email (wade@sasupply.cn)</p>
         </div>
         <div class="dlg-head-right">
-          <button type="button" class="dlg-close-btn" onclick="switchToCatalogFromBom()" data-i18n="btnAddMoreSkus">+ Add / Edit 24 SKUs</button>
-          <button type="button" class="dlg-close-btn" onclick="closeDialog('dlg-bom')" data-i18n="btnClose">Close</button>
+          <button type="button" class="dlg-close-btn" onclick="switchToCatalogFromBom()">+ Add / Edit 24 SKUs</button>
+          <button type="button" class="dlg-close-btn" onclick="closeDialog('dlg-bom')">Close</button>
         </div>
       </div>
 
       <div class="dlg-subnav">
         <div class="dlg-tabs">
-          <button type="button" class="dlg-tab-btn" onclick="loadBomPreset('trial')" data-i18n="presetTrial">Trial Mix (8 Ctns)</button>
-          <button type="button" class="dlg-tab-btn" onclick="loadBomPreset('20gp')" data-i18n="preset20">20GP Retail Load (305 Ctns)</button>
-          <button type="button" class="dlg-tab-btn" onclick="loadBomPreset('40hq')" data-i18n="preset40">40HQ Distributor (670 Ctns)</button>
-          <button type="button" class="dlg-tab-btn" onclick="clearBom()" data-i18n="presetClear">Clear BOM</button>
+          <button type="button" class="dlg-tab-btn" onclick="loadBomPreset('trial')">Trial Mix (8 Ctns)</button>
+          <button type="button" class="dlg-tab-btn" onclick="loadBomPreset('20gp')">20GP Retail Load (305 Ctns)</button>
+          <button type="button" class="dlg-tab-btn" onclick="loadBomPreset('40hq')">40HQ Distributor (670 Ctns)</button>
+          <button type="button" class="dlg-tab-btn" onclick="clearBom()">Clear BOM</button>
         </div>
         <div class="dlg-tabs">
-          <button type="button" id="cmode-lcl" class="dlg-tab-btn active" onclick="setContainerMode('lcl')" data-i18n="modeLcl">JZ-13 LCL (&lt;15 CBM)</button>
-          <button type="button" id="cmode-20gp" class="dlg-tab-btn" onclick="setContainerMode('20gp')" data-i18n="mode20">20GP (28.0 CBM)</button>
-          <button type="button" id="cmode-40hq" class="dlg-tab-btn" onclick="setContainerMode('40hq')" data-i18n="mode40">40HQ (68.0 CBM)</button>
+          <button type="button" id="cmode-lcl" class="dlg-tab-btn active" onclick="setContainerMode('lcl')">JZ-13 LCL (&lt;15 CBM)</button>
+          <button type="button" id="cmode-20gp" class="dlg-tab-btn" onclick="setContainerMode('20gp')">20GP (28.0 CBM)</button>
+          <button type="button" id="cmode-40hq" class="dlg-tab-btn" onclick="setContainerMode('40hq')">40HQ (68.0 CBM)</button>
         </div>
       </div>
 
@@ -1811,10 +1748,10 @@
         <div class="bom-layout">
           <div class="bom-card">
             <div class="bom-kpis tabular">
-              <div class="bkpi"><div class="bkpi-n" id="stat-cartons">0</div><div class="bkpi-l" data-i18n="statCtnsLbl">Master Cartons</div></div>
-              <div class="bkpi"><div class="bkpi-n" id="stat-pcs">0</div><div class="bkpi-l" data-i18n="statPcsLbl">Total Units / Sets</div></div>
-              <div class="bkpi"><div class="bkpi-n" id="stat-cbm">0.00</div><div class="bkpi-l" data-i18n="statCbmLbl">Volume (CBM)</div></div>
-              <div class="bkpi"><div class="bkpi-n" id="stat-gw">0</div><div class="bkpi-l" data-i18n="statGwLbl">Gross Weight (kg)</div></div>
+              <div class="bkpi"><div class="bkpi-n" id="stat-cartons">0</div><div class="bkpi-l">Master Cartons</div></div>
+              <div class="bkpi"><div class="bkpi-n" id="stat-pcs">0</div><div class="bkpi-l">Total Units / Sets</div></div>
+              <div class="bkpi"><div class="bkpi-n" id="stat-cbm">0.00</div><div class="bkpi-l">Volume (CBM)</div></div>
+              <div class="bkpi"><div class="bkpi-n" id="stat-gw">0</div><div class="bkpi-l">Gross Weight (kg)</div></div>
             </div>
 
             <div class="util-box tabular">
@@ -1830,45 +1767,45 @@
 
             <div class="form-2col">
               <div class="f-group">
-                <label for="opt-market" data-i18n="lblMarket">Destination Market &amp; Compliance</label>
+                <label for="opt-market">Destination Market &amp; Compliance</label>
                 <select id="opt-market" onchange="refreshInquiryText()">
-                  <option value="US (FDA 21 CFR, Prop 65 0ppm Pb &amp; CPSIA CPC)" data-i18n="mktUs">US (FDA 21 CFR, Prop 65 0ppm Pb &amp; CPSIA CPC)</option>
-                  <option value="EU / UK (LFGB, REACH &amp; EN 12546 Thermal)" data-i18n="mktEu">EU / UK (LFGB, REACH &amp; EN 12546 Thermal)</option>
-                  <option value="Australia / NZ (Food-Contact Stainless &amp; BPA-Free)" data-i18n="mktAu">Australia / NZ (Food-Contact Stainless &amp; BPA-Free)</option>
-                  <option value="Global Multi-Region Retail Assortment" data-i18n="mktGlobal">Global Multi-Region Retail Assortment</option>
+                  <option value="US (FDA 21 CFR, Prop 65 0ppm Pb &amp; CPSIA CPC)">US (FDA 21 CFR, Prop 65 0ppm Pb &amp; CPSIA CPC)</option>
+                  <option value="EU / UK (LFGB, REACH &amp; EN 12546 Thermal)">EU / UK (LFGB, REACH &amp; EN 12546 Thermal)</option>
+                  <option value="Australia / NZ (Food-Contact Stainless &amp; BPA-Free)">Australia / NZ (Food-Contact Stainless &amp; BPA-Free)</option>
+                  <option value="Global Multi-Region Retail Assortment">Global Multi-Region Retail Assortment</option>
                 </select>
               </div>
               <div class="f-group">
-                <label for="opt-steel" data-i18n="lblSteel">Print Process &amp; Liner Grade</label>
+                <label for="opt-steel">Print Process &amp; Liner Grade</label>
                 <select id="opt-steel" onchange="refreshInquiryText()">
-                  <option value="360° Rotary 3D UV Relief + SUS304 Copper-Lined" data-i18n="stlUv304">360° Rotary 3D UV Relief + SUS304 Copper-Lined</option>
-                  <option value="Full-Taper Heat/Gas Transfer + SUS316L Liner" data-i18n="stlHtr316">Full-Taper Heat/Gas Transfer + SUS316L Liner</option>
-                  <option value="Matte Powder Coat + Custom Laser Logo" data-i18n="stlPwd">Matte Powder Coat + Custom Laser Logo</option>
-                  <option value="Pure White Sublimation / UV Blank Tumblers" data-i18n="stlBlk">Pure White Sublimation / UV Blank Tumblers</option>
+                  <option value="360° Rotary 3D UV Relief + SUS304 Copper-Lined">360° Rotary 3D UV Relief + SUS304 Copper-Lined</option>
+                  <option value="Full-Taper Heat/Gas Transfer + SUS316L Liner">Full-Taper Heat/Gas Transfer + SUS316L Liner</option>
+                  <option value="Matte Powder Coat + Custom Laser Logo">Matte Powder Coat + Custom Laser Logo</option>
+                  <option value="Pure White Sublimation / UV Blank Tumblers">Pure White Sublimation / UV Blank Tumblers</option>
                 </select>
               </div>
               <div class="f-group">
-                <label for="opt-pack" data-i18n="lblPack">Retail Packaging Tier</label>
+                <label for="opt-pack">Retail Packaging Tier</label>
                 <select id="opt-pack" onchange="refreshInquiryText()">
-                  <option value="Frosted PE Sleeve + White Box + 5-Ply Egg-Crate Ctn" data-i18n="pckStd">Frosted PE Sleeve + White Box + 5-Ply Egg-Crate Ctn</option>
-                  <option value="Custom CMYK Retail Color Box (QD-07 Plant)" data-i18n="pckCmyk">Custom CMYK Retail Color Box (QD-07 Plant)</option>
-                  <option value="Matte Paperboard Gift Tube Upgrade (QD-07 Plant)" data-i18n="pckTube">Matte Paperboard Gift Tube Upgrade (QD-07 Plant)</option>
+                  <option value="Frosted PE Sleeve + White Box + 5-Ply Egg-Crate Ctn">Frosted PE Sleeve + White Box + 5-Ply Egg-Crate Ctn</option>
+                  <option value="Custom CMYK Retail Color Box (QD-07 Plant)">Custom CMYK Retail Color Box (QD-07 Plant)</option>
+                  <option value="Matte Paperboard Gift Tube Upgrade (QD-07 Plant)">Matte Paperboard Gift Tube Upgrade (QD-07 Plant)</option>
                 </select>
               </div>
               <div class="f-group">
-                <label for="opt-incoterm" data-i18n="lblIncoterm">Trade Term &amp; Port</label>
+                <label for="opt-incoterm">Trade Term &amp; Port</label>
                 <select id="opt-incoterm" onchange="refreshInquiryText()">
-                  <option value="FOB Ningbo / Qingdao (30/40/30 Milestone)" data-i18n="incFob">FOB Ningbo / Qingdao (30/40/30 Milestone)</option>
-                  <option value="CIF Destination Port (Consolidated at JZ-13 Hub)" data-i18n="incCif">CIF Destination Port (Consolidated at JZ-13 Hub)</option>
-                  <option value="DDP Door-to-Warehouse (US / EU / AU Cleared)" data-i18n="incDdp">DDP Door-to-Warehouse (US / EU / AU Cleared)</option>
+                  <option value="FOB Ningbo / Qingdao (30/40/30 Milestone)">FOB Ningbo / Qingdao (30/40/30 Milestone)</option>
+                  <option value="CIF Destination Port (Consolidated at JZ-13 Hub)">CIF Destination Port (Consolidated at JZ-13 Hub)</option>
+                  <option value="DDP Door-to-Warehouse (US / EU / AU Cleared)">DDP Door-to-Warehouse (US / EU / AU Cleared)</option>
                 </select>
               </div>
               <div class="f-group">
-                <label for="opt-buyer" data-i18n="lblBuyer">Company / Buyer &amp; Destination Port</label>
+                <label for="opt-buyer">Company / Buyer &amp; Destination Port</label>
                 <input type="text" id="opt-buyer" oninput="refreshInquiryText()" placeholder="e.g. Harbor Home Goods - Los Angeles / Sydney" />
               </div>
               <div class="f-group">
-                <label for="opt-window" data-i18n="lblWindow">Target Sample / Ship Window</label>
+                <label for="opt-window">Target Sample / Ship Window</label>
                 <input type="text" id="opt-window" oninput="refreshInquiryText()" placeholder="e.g. Print proof in 7d, bulk ship next month" />
               </div>
             </div>
@@ -1876,14 +1813,14 @@
 
           <div class="bom-card">
             <div style="display:flex;justify-content:space-between;align-items:center;gap:8px;">
-              <strong style="font-size:14px;" data-i18n="bomRightTitle">Plain-Text RFQ Sheet (Zero-Asterisk Format)</strong>
+              <strong style="font-size:14px;">Plain-Text RFQ Sheet (Zero-Asterisk Format)</strong>
               <span id="bom-sku-badge" style="font-size:12px;font-weight:700;color:var(--accent-coral);white-space:nowrap;flex-shrink:0;">4 SKUs Active</span>
             </div>
             <textarea id="inquiry-preview-text" class="rfq-textarea" readonly aria-label="Plain Text RFQ Preview"></textarea>
             <div class="rfq-btns">
-              <button type="button" class="btn-wa" onclick="sendWhatsAppInquiry()" data-i18n="btnSendWa">Send BOM via WhatsApp (+86 15376737107)</button>
-              <button type="button" class="btn-email" onclick="sendEmailInquiry()" data-i18n="btnSendMail">Send BOM via Email (wade@sasupply.cn)</button>
-              <button type="button" class="btn-copy" onclick="copyPlainInquiry()" data-i18n="btnCopyText">Copy Plain-Text BOM Inquiry</button>
+              <button type="button" class="btn-wa" onclick="sendWhatsAppInquiry()">Send BOM via WhatsApp (+86 15376737107)</button>
+              <button type="button" class="btn-email" onclick="sendEmailInquiry()">Send BOM via Email (wade@sasupply.cn)</button>
+              <button type="button" class="btn-copy" onclick="copyPlainInquiry()">Copy Plain-Text BOM Inquiry</button>
             </div>
           </div>
         </div>
@@ -1896,11 +1833,11 @@
     <div class="dlg-shell">
       <div class="dlg-header">
         <div class="dlg-title-wrap">
-          <h3 id="dlg-comp-title" data-i18n="compDlgTitle">SASUPPLY Co., Ltd. | Junhong (Qingdao) International Trading Co., Ltd.</h3>
-          <p data-i18n="compDlgSub">Plant YK-11 Yongkang Drinkware Base · Jiaozhou JZ-13 1,600 m² Self-Operated Consolidation Hub</p>
+          <h3 id="dlg-comp-title">SASUPPLY Co., Ltd. | Junhong (Qingdao) International Trading Co., Ltd.</h3>
+          <p>Plant YK-11 Yongkang Drinkware Base · Jiaozhou JZ-13 1,600 m² Self-Operated Consolidation Hub</p>
         </div>
         <div class="dlg-head-right">
-          <button type="button" class="dlg-close-btn" onclick="closeDialog('dlg-company')" data-i18n="btnClose">Close</button>
+          <button type="button" class="dlg-close-btn" onclick="closeDialog('dlg-company')">Close</button>
         </div>
       </div>
 
@@ -1908,37 +1845,37 @@
         <div class="comp-grid">
           <div class="comp-box">
             <img loading="lazy" src="assets/cards/card-workshop.webp" alt="YK-11 bright stainless steel drinkware QC line with powered-on infrared thermal monitor" style="width:100%;aspect-ratio:16/9;object-fit:cover;border-radius:10px;margin-bottom:14px;display:block;" />
-            <h4 data-i18n="qcTitle">30 / 40 / 30 Milestone Buyer-Protection Settlement</h4>
-            <p style="font-size:13px;color:var(--ink-body);line-height:1.58;" data-i18n="qcDesc">Every printed drinkware run clears infrared thermal vacuum checks, 360° seam inspection, and XRF 0ppm lead screening before packing into 5-ply unprinted export cartons for JZ-13 loading.</p>
+            <h4>30 / 40 / 30 Milestone Buyer-Protection Settlement</h4>
+            <p style="font-size:13px;color:var(--ink-body);line-height:1.58;">Every printed drinkware run clears infrared thermal vacuum checks, 360° seam inspection, and XRF 0ppm lead screening before packing into 5-ply unprinted export cartons for JZ-13 loading.</p>
             <div class="ms-grid tabular">
               <div class="ms-card">
                 <strong>30%</strong>
-                <div style="font-size:12px;font-weight:700;margin-top:3px;" data-i18n="ms1Title">Coil &amp; Print Proof</div>
-                <div style="font-size:11px;color:var(--ink-ivory-soft);margin-top:3px;" data-i18n="ms1Desc">Locks SUS304/316L coils, Pantone silicone color match &amp; physical golden sample</div>
+                <div style="font-size:12px;font-weight:700;margin-top:3px;">Coil &amp; Print Proof</div>
+                <div style="font-size:11px;color:var(--ink-ivory-soft);margin-top:3px;">Locks SUS304/316L coils, Pantone silicone color match &amp; physical golden sample</div>
               </div>
               <div class="ms-card">
                 <strong>40%</strong>
-                <div style="font-size:12px;font-weight:700;margin-top:3px;" data-i18n="ms2Title">Thermal &amp; AQL 2.5</div>
-                <div style="font-size:11px;color:var(--ink-ivory-soft);margin-top:3px;" data-i18n="ms2Desc">Payable after infrared vacuum log, ASTM 5B adhesion &amp; on-site AQL 2.5 report</div>
+                <div style="font-size:12px;font-weight:700;margin-top:3px;">Thermal &amp; AQL 2.5</div>
+                <div style="font-size:11px;color:var(--ink-ivory-soft);margin-top:3px;">Payable after infrared vacuum log, ASTM 5B adhesion &amp; on-site AQL 2.5 report</div>
               </div>
               <div class="ms-card">
                 <strong>30%</strong>
-                <div style="font-size:12px;font-weight:700;margin-top:3px;" data-i18n="ms3Title">JZ-13 Loading &amp; B/L</div>
-                <div style="font-size:11px;color:var(--ink-ivory-soft);margin-top:3px;" data-i18n="ms3Desc">Full-process container loading video at JZ-13 hub &amp; clean Ocean B/L copy</div>
+                <div style="font-size:12px;font-weight:700;margin-top:3px;">JZ-13 Loading &amp; B/L</div>
+                <div style="font-size:11px;color:var(--ink-ivory-soft);margin-top:3px;">Full-process container loading video at JZ-13 hub &amp; clean Ocean B/L copy</div>
               </div>
             </div>
           </div>
 
           <div class="comp-box">
-            <h4 data-i18n="qcStepsHeading">In-Line Drinkware Quality Protocol</h4>
+            <h4>In-Line Drinkware Quality Protocol</h4>
             <div id="qc-steps-container" style="display:grid;gap:10px;margin-bottom:18px;"></div>
 
-            <h4 data-i18n="footContactH">Corporate Baseline &amp; Direct Export Contact</h4>
+            <h4>Corporate Baseline &amp; Direct Export Contact</h4>
             <ul style="list-style:none;display:grid;gap:7px;font-size:12.5px;color:var(--ink-body);line-height:1.52;">
-              <li data-i18n="footEntityH">Entity: SASUPPLY Co., Ltd. | Junhong (Qingdao) International Trading Co., Ltd.</li>
-              <li data-i18n="footAddr">Office: Building 179, Huanghe East Road, Huangdao District, Qingdao, Shandong, China</li>
-              <li data-i18n="footHub">Warehouse: JZ-13 Self-Operated 1,600 m² Export Consolidation Hub, Jiaozhou, Qingdao (35 mins to Qianwan Port)</li>
-              <li data-i18n="footDirector">Sales Director: Wade Zuo</li>
+              <li>Entity: SASUPPLY Co., Ltd. | Junhong (Qingdao) International Trading Co., Ltd.</li>
+              <li>Office: Building 179, Huanghe East Road, Huangdao District, Qingdao, Shandong, China</li>
+              <li>Warehouse: JZ-13 Self-Operated 1,600 m² Export Consolidation Hub, Jiaozhou, Qingdao (35 mins to Qianwan Port)</li>
+              <li>Sales Director: Wade Zuo</li>
               <li>WhatsApp: <a href="https://wa.me/8615376737107" target="_blank" rel="noopener" style="color:var(--accent-coral);font-weight:700;">+86 15376737107</a></li>
               <li>Email: <a href="mailto:wade@sasupply.cn" style="color:var(--accent-coral);font-weight:700;">wade@sasupply.cn</a> (Backup: <a href="mailto:base@sasupply.cn" style="color:var(--accent-sage);">base@sasupply.cn</a>)</li>
               <li>Portal: <a href="https://www.sasupply.cn" target="_blank" rel="noopener" style="color:var(--accent-sage);font-weight:700;">https://www.sasupply.cn</a></li>
@@ -1962,7 +1899,6 @@
       (window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches);
     var hasFinePointer = !prefersReducedMotion && window.matchMedia && window.matchMedia("(pointer: fine)").matches;
 
-    var currentLang = "en";
     var currentSkuCat = "all";
     var currentSkuQuery = "";
     var currentContainerMode = "lcl";
@@ -1979,275 +1915,19 @@
     var pointerX = 0, pointerY = 0;
     var smoothPtrX = 0, smoothPtrY = 0;
 
-    var I18N = {
-      en: {
-        coverWord: "DRINKWARE",
-        cornerBrand: "SASUPPLY · YK-11 | 360° Vacuum Drinkware OEM",
-        cornerBrandShort: "SASUPPLY · YK-11",
-        cornerCatalog: "Capsules & 24-SKU",
-        cornerBom: "BOM & RFQ:",
-        cornerCompany: "QC & JZ-13",
-        mdockCatalog: "24 SKUs",
-        mdockBom: "BOM:",
-        mdockQc: "QC & JZ-13",
-        mCoverPill: "YK-11 · 420k/mo · LFGB / FDA / CPSIA · Scroll ↓",
-        b2Title: "Vacuum insulated. Bone dry outside.",
-        b2Body: "Copper-lined SUS304 and SUS316L double walls lock ice cold up to 36 hours and coffee piping hot for 12 hours without exterior sweat. Paired with 360° rotary 3D UV raised-relief finishes engineered for ASTM 5B adhesion.",
-        b2Btn1: "Explore 4 Core Capsules",
-        b2Btn2: "40oz Craft & Vacuum Details",
-        b3Title: "Car tumblers, flasks, mugs, and kids lines.",
-        b3Body: "From Ø75mm cup-holder 40oz handle tumblers and top-bail sports flasks to SUS316L flip-sip commuter mugs and CPSIA 0ppm lead-free kids straw bottles with matching silicone boots, unified on one color-matched print run.",
-        b3Btn1: "Inspect Sports & Coffee Line",
-        b3Btn2: "CPSIA Kids Carton Specs",
-        b4Title: "Every vessel clears thermal vacuum screening.",
-        b4Body: "Backed by 420,000-unit monthly capacity in Yongkang and 15 to 22 day bulk lead time. Every run passes dual hot-air infrared vacuum checks, 360° optical seam calibration, XRF 0ppm lead screening, and on-site AQL 2.5 audits.",
-        b4Btn1: "Open 24-SKU Carton Directory",
-        b4Btn2: "30/40/30 QC Safeguards",
-        b5Title: "Consolidate your drinkware order ex-Qingdao.",
-        b5BodyLead: "Stage trial cartons or full 20GP and 40HQ loads across 24 white-label SKUs with FOB Ningbo or Qingdao shipping via our 1,600 m² Jiaozhou JZ-13 hub, 35 minutes from Qingdao Port. Direct factory desk: Wade Zuo ",
-        b5BodyEnd: ".",
-        b5Btn1: "Configure Trial / 20GP / 40HQ BOM",
-        b5Btn2: "4 Core Capsules & 24 SKUs",
-        b5Btn3: "Corporate & JZ-13 Hub",
-        dlgCatTitle: "YK-11 White-Label Vacuum Drinkware Showroom & 24-SKU Cartons",
-        dlgCatSub: "LFGB · FDA 21 CFR · US CPSIA 0ppm Lead-Free · Sedex SMETA · 420,000 Pcs/Mo",
-        goToBomBtn: "Open BOM",
-        btnClose: "Close",
-        tabCapsules: "4 Core White-Label Capsules",
-        tabSkus: "24-SKU Master Carton Directory",
-        tabCraft: "40oz Craft & Packaging Details",
-        dlgCatHint: "Every vessel ships in an individual white box with 5-ply egg-crate divider cartons.",
-        catAll: "All 24 SKUs",
-        catCar: "Car Handle Tumblers (6)",
-        catSports: "Sports & Coffee (6)",
-        catKids: "CPSIA Kids Bottles (6)",
-        catKits: "Blanks & Retail Kits (6)",
-        searchPlaceholder: "Search SKU, 40oz, SUS316L, 3D UV, CPSIA, boot...",
-        thSku: "SKU Code",
-        thName: "Silhouette & Print Configuration",
-        thSpec: "Key Specification",
-        thPack: "Inner Pack",
-        thPcs: "Pcs / Ctn",
-        thDim: "Carton (cm) / CBM",
-        thGw: "G.W. (kg)",
-        thMoq: "MOQ",
-        thBom: "BOM Ctns",
-        tableFootNote: "Tap + on any SKU to stage cartons into your LCL, 20GP, or 40HQ container BOM.",
-        craft1Title: "40oz Exterior: 360° 3D UV Relief & Comfort Handles",
-        craft1Text: "Seamless rotary 3D UV embossed ink creates crisp raised botanical petals and citrus textures over bead-blasted powder coat, matched with flush-welded soft-grip handles, clear Tritan lids, and 3D daisy straw dust caps.",
-        craft1Spec: "ASTM D3359 5B Adhesion · Seamless 360° Print Wrap",
-        craft2Title: "40oz Macro: Swivel Ice Lid, Collar & Ø75mm Boot",
-        craft2Text: "Crystal-clear 3-position swivel Tritan lid seals splash-tight with color-matched silicone tabs over a brushed SUS304 collar. Tapered Ø75mm lower body seats securely inside standard vehicle cup holders with a snug silicone bumper boot.",
-        craft2Spec: "Ø75mm Cup-Holder Base · BPA-Free Tritan Swivel Lid",
-        craft3Title: "40oz Core: Copper-Lined SUS316L Vacuum Architecture",
-        craft3Text: "Radiant rose-copper plating inside the evacuated chamber reflects heat transfer, keeping iced water chilled up to 36 hours and hot beverages warm for 12 hours. Thick platinum-silicone O-rings deliver leak-resistant threading.",
-        craft3Spec: "36H Ice Retention · 12H Hot · 0ppm Lead Sealing Bead",
-        craft4Title: "Export Packaging: Egg-Crate Dividers & Gift Tubes",
-        craft4Text: "Each printed tumbler slips into a clean frosted PE protective sleeve inside precision die-cut corrugated egg-crate dividers to prevent handle scuffs in ocean transit. Optional matte paperboard gift tubes supplied by our QD-07 plant.",
-        craft4Spec: "5-Ply Unprinted Kraft Export Cartons · Optional QD-07 Gift Tubes",
-        bomTitle: "Trial / 20GP / 40HQ Container BOM & Direct RFQ Desk",
-        bomSub: "Generates a clean zero-asterisk plain-text inquiry sheet for WhatsApp (+86 15376737107) or Email (wade@sasupply.cn)",
-        btnAddMoreSkus: "+ Add / Edit 24 SKUs",
-        presetTrial: "Trial Mix (8 Ctns)",
-        preset20: "20GP Retail Load (305 Ctns)",
-        preset40: "40HQ Distributor (670 Ctns)",
-        presetClear: "Clear BOM",
-        modeLcl: "JZ-13 LCL (<15 CBM)",
-        mode20: "20GP (28.0 CBM)",
-        mode40: "40HQ (68.0 CBM)",
-        statCtnsLbl: "Master Cartons",
-        statPcsLbl: "Total Units / Sets",
-        statCbmLbl: "Volume (CBM)",
-        statGwLbl: "Gross Weight (kg)",
-        lblMarket: "Destination Market & Compliance",
-        mktUs: "US (FDA 21 CFR, Prop 65 0ppm Pb & CPSIA CPC)",
-        mktEu: "EU / UK (LFGB, REACH & EN 12546 Thermal)",
-        mktAu: "Australia / NZ (Food-Contact Stainless & BPA-Free)",
-        mktGlobal: "Global Multi-Region Retail Assortment",
-        lblSteel: "Print Process & Liner Grade",
-        stlUv304: "360° Rotary 3D UV Relief + SUS304 Copper-Lined",
-        stlHtr316: "Full-Taper Heat/Gas Transfer + SUS316L Liner",
-        stlPwd: "Matte Powder Coat + Custom Laser Logo",
-        stlBlk: "Pure White Sublimation / UV Blank Tumblers",
-        lblPack: "Retail Packaging Tier",
-        pckStd: "Frosted PE Sleeve + White Box + 5-Ply Egg-Crate Ctn",
-        pckCmyk: "Custom CMYK Retail Color Box (QD-07 Plant)",
-        pckTube: "Matte Paperboard Gift Tube Upgrade (QD-07 Plant)",
-        lblIncoterm: "Trade Term & Port",
-        incFob: "FOB Ningbo / Qingdao (30/40/30 Milestone)",
-        incCif: "CIF Destination Port (Consolidated at JZ-13 Hub)",
-        incDdp: "DDP Door-to-Warehouse (US / EU / AU Cleared)",
-        lblBuyer: "Company / Buyer & Destination Port",
-        lblWindow: "Target Sample / Ship Window",
-        buyerPlaceholder: "e.g. Harbor Home Goods - Los Angeles / Sydney",
-        windowPlaceholder: "e.g. Print proof in 7d, bulk ship next month",
-        bomRightTitle: "Plain-Text RFQ Sheet (Zero-Asterisk Format)",
-        btnSendWa: "Send BOM via WhatsApp (+86 15376737107)",
-        btnSendMail: "Send BOM via Email (wade@sasupply.cn)",
-        btnCopyText: "Copy Plain-Text BOM Inquiry",
-        compDlgTitle: "SASUPPLY Co., Ltd. | Junhong (Qingdao) International Trading Co., Ltd.",
-        compDlgSub: "Plant YK-11 Yongkang Drinkware Base · Jiaozhou JZ-13 1,600 m² Self-Operated Consolidation Hub",
-        qcTitle: "30 / 40 / 30 Milestone Buyer-Protection Settlement",
-        qcDesc: "Every printed drinkware run clears infrared thermal vacuum checks, 360° seam inspection, and XRF 0ppm lead screening before packing into 5-ply unprinted export cartons for JZ-13 loading.",
-        ms1Title: "Coil & Print Proof",
-        ms1Desc: "Locks SUS304/316L coils, Pantone silicone color match & physical golden sample",
-        ms2Title: "Thermal & AQL 2.5",
-        ms2Desc: "Payable after infrared vacuum log, ASTM 5B adhesion & on-site AQL 2.5 report",
-        ms3Title: "JZ-13 Loading & B/L",
-        ms3Desc: "Full-process container loading video at JZ-13 hub & clean Ocean B/L copy",
-        qcStepsHeading: "In-Line Drinkware Quality Protocol",
-        footContactH: "Corporate Baseline & Direct Export Contact",
-        footEntityH: "Entity: SASUPPLY Co., Ltd. | Junhong (Qingdao) International Trading Co., Ltd.",
-        footAddr: "Office: Building 179, Huanghe East Road, Huangdao District, Qingdao, Shandong, China",
-        footHub: "Warehouse: JZ-13 Self-Operated 1,600 m² Export Consolidation Hub, Jiaozhou, Qingdao (35 mins to Qianwan Port)",
-        footDirector: "Sales Director: Wade Zuo"
-      },
-      zh: {
-        coverWord: "真空印画杯壶",
-        cornerBrand: "SASUPPLY · YK-11 | 360° 印花真空饮水具基地",
-        cornerBrandShort: "SASUPPLY · YK-11",
-        cornerCatalog: "主力系列与24款箱规",
-        cornerBom: "装柜BOM询盘:",
-        cornerCompany: "品控与JZ-13集拼",
-        mdockCatalog: "24款选品",
-        mdockBom: "BOM:",
-        mdockQc: "品控集拼",
-        mCoverPill: "永康 YK-11 · 月产42万 · LFGB / FDA / 零铅 · 下滑探索 ↓",
-        b2Title: "双层抽真空，冰热皆无冷凝。",
-        b2Body: "镀铜反射层配 SUS304 / SUS316L 食品级内胆，锁冷可达 36 小时、保温 12 小时且外壁干爽不挂水珠；搭配 360° 旋转 3D UV 浮雕工艺，百格附着力达 ASTM 5B 标准。",
-        b2Btn1: "浏览 4 大主力白牌系列",
-        b2Btn2: "查看 40oz 大杯工艺细节",
-        b3Title: "车载大杯、运动壶、咖啡杯与儿童全系。",
-        b3Body: "涵盖 Ø75mm 车载锥底 40oz 手柄杯、折叠顶提把运动保温壶、SUS316L 翻扣防漏咖啡随行杯及配同色防摔硅胶底套的 CPSIA 零铅儿童弹盖水壶，全系支持同色系联合转印。",
-        b3Btn1: "查看运动壶与咖啡杯箱规",
-        b3Btn2: "查看儿童无铅水壶箱规",
-        b4Title: "每只杯体均过红外测温真空复检。",
-        b4Body: "永康基地月产能 420,000 只，大货交期 15 至 22 天。每批次必过双工位热风红外测温抽真空筛查、360° 视觉接缝校准、XRF 零铅点检及驻厂 AQL 2.5 抽检。",
-        b4Btn1: "打开 24 款完整箱规总表",
-        b4Btn2: "30/40/30 节点验货保障",
-        b5Title: "永康直造，胶州自营仓一柜集拼直发。",
-        b5BodyLead: "依托距青岛前湾港 35 分钟的胶州 JZ-13 自营 1,600㎡ 集拼周转仓，支持 24 款白牌现货试单混批或 20GP / 40HQ 整柜视频监装出运（FOB 宁波 / 青岛）。直联：Wade Zuo ",
-        b5BodyEnd: "。",
-        b5Btn1: "配置试单 / 20GP / 40HQ 装柜 BOM",
-        b5Btn2: "4 大主力系列与 24 款箱规",
-        b5Btn3: "公司主体与 JZ-13 集拼保障",
-        dlgCatTitle: "YK-11 无标白牌真空饮水具选品与 24 款箱规工作台",
-        dlgCatSub: "LFGB · FDA 21 CFR · 美标 CPSIA 0ppm 零铅 · Sedex 验厂 · 月产能 420,000 只",
-        goToBomBtn: "打开BOM",
-        btnClose: "关闭",
-        tabCapsules: "4 大主力白牌胶囊系列",
-        tabSkus: "24 款完整箱规总表",
-        tabCraft: "40oz 大杯与包装工艺细节",
-        dlgCatHint: "全系标配独立白盒与五层蛋格防撞牛皮外箱，防止海运手柄磕碰。",
-        catAll: "全部 24 款 SKU",
-        catCar: "车载手柄大杯 (6)",
-        catSports: "运动壶与咖啡杯 (6)",
-        catKids: "儿童无铅吸管壶 (6)",
-        catKits: "素坯与零售套装 (6)",
-        searchPlaceholder: "搜索 SKU、40oz、316L、3D UV、CPSIA、硅胶底套...",
-        thSku: "SKU 编号",
-        thName: "器型与印花配置",
-        thSpec: "核心参数",
-        thPack: "内盒装箱",
-        thPcs: "装箱数",
-        thDim: "外箱(cm) / CBM",
-        thGw: "毛重(kg)",
-        thMoq: "起订箱数",
-        thBom: "BOM箱数",
-        tableFootNote: "点击任意行 + 号即可实时计入试单、20GP 或 40HQ 装柜 BOM 清单。",
-        craft1Title: "40oz 外观：360° 3D UV 浮雕与人体工学手柄",
-        craft1Text: "旋转 3D UV 无缝浮雕在磨砂粉体层上形成立体凸起花瓣与柠檬肌理，搭配齐平焊装舒适手柄、透明 Tritan 旋盖与立体花朵吸管防尘帽。",
-        craft1Spec: "ASTM D3359 5B 百格附着力 · 360° 无缝满版包裹",
-        craft2Title: "40oz 微距：冰饮旋盖、拉丝钢圈与 Ø75mm 底套",
-        craft2Text: "三档位透明 Tritan 旋盖配同色硅胶防溅拨片，严丝合缝旋入 SUS304 拉丝杯口；锥底 Ø75mm 适配车载杯架并套入静音防滑硅胶护底。",
-        craft2Spec: "Ø75mm 车载锥底 · 无双酚 A 透明 Tritan 旋盖",
-        craft3Title: "40oz 内核：镀铜 SUS316L 真空绝热拆解结构",
-        craft3Text: "真空夹层镀玫瑰铜反射热辐射，实现 36 小时保冷与 12 小时保温；加厚铂金硅胶 O 型密封圈兼顾倒置防漏与顺滑旋合手感。",
-        craft3Spec: "36H 保冷 · 12H 保温 · 0ppm 无铅封口工艺",
-        craft4Title: "出口包装：五层蛋格防撞箱与圆筒纸罐升级",
-        craft4Text: "每只印花杯套入磨砂 PE 防刮袋并独立嵌入模切瓦楞蛋格，有效避免跨洋运输手柄摩擦；可选自家 QD-07 包材厂定制哑光圆筒礼盒。",
-        craft4Spec: "五层无字牛皮出口箱 · 可选配 QD-07 礼盒纸罐",
-        bomTitle: "交互式试单 / 20GP / 40HQ 装柜 BOM 与零星号询盘台",
-        bomSub: "自动生成零星号纯文本采购规格单，支持一键直发 WhatsApp (+86 15376737107) 或邮箱 (wade@sasupply.cn)",
-        btnAddMoreSkus: "+ 添加或调整 24 款 SKU",
-        presetTrial: "爆款试单包 (8箱)",
-        preset20: "20GP 零售配比 (305箱)",
-        preset40: "40HQ 分销整柜 (670箱)",
-        presetClear: "清空清单",
-        modeLcl: "JZ-13 集拼散货 (<15 CBM)",
-        mode20: "20GP 平柜 (28.0 CBM)",
-        mode40: "40HQ 高柜 (68.0 CBM)",
-        statCtnsLbl: "总外箱数",
-        statPcsLbl: "总只数 / 套数",
-        statCbmLbl: "总体积 (CBM)",
-        statGwLbl: "总毛重 (kg)",
-        lblMarket: "目标出口市场与合规标准",
-        mktUs: "美国 (FDA 21 CFR、Prop 65 零铅与 CPSIA CPC)",
-        mktEu: "欧盟 / 英国 (LFGB、REACH 与 EN 12546 保温)",
-        mktAu: "澳大利亚 / 新西兰 (食品接触不锈钢与无 BPA)",
-        mktGlobal: "全球多区域零售混批标准",
-        lblSteel: "印刷工艺与内胆等级",
-        stlUv304: "360° 旋转 3D UV 浮雕 + SUS304 镀铜内胆",
-        stlHtr316: "锥底满版热转印/气染 + SUS316L 耐酸内胆",
-        stlPwd: "细砂哑光塑粉喷涂 + 定制激光雕刻 Logo",
-        stlBlk: "纯白热升华 / 旋转 UV 素坯杯",
-        lblPack: "零售与出口包装方案",
-        pckStd: "磨砂 PE 袋 + 独立白盒 + 五层蛋格外箱",
-        pckCmyk: "定制印刷四色零售彩盒 (自家 QD-07 厂)",
-        pckTube: "哑光圆筒纸罐礼盒升级 (自家 QD-07 厂)",
-        lblIncoterm: "贸易条款与起运港",
-        incFob: "FOB 宁波 / 青岛 (30/40/30 节点付款)",
-        incCif: "CIF 目的港 (胶州 JZ-13 仓统一集拼)",
-        incDdp: "DDP 门到仓双清包税 (美 / 欧 / 澳)",
-        lblBuyer: "采购公司与目的港",
-        lblWindow: "期望打样与出运窗口",
-        buyerPlaceholder: "例如：Harbor Home Goods - 洛杉矶 / 悉尼港",
-        windowPlaceholder: "例如：7天内确认印花样，下月中旬出运",
-        bomRightTitle: "纯文本询盘单（零星号纯净格式）",
-        btnSendWa: "通过 WhatsApp 直发询盘 (+86 15376737107)",
-        btnSendMail: "通过邮箱发送正式询盘 (wade@sasupply.cn)",
-        btnCopyText: "一键复制纯文本 BOM 询盘单",
-        compDlgTitle: "SASUPPLY Co., Ltd. | 鋆泓(青岛)国际贸易有限公司",
-        compDlgSub: "浙江永康 YK-11 饮水具基地 · 青岛胶州 JZ-13 自营 1,600㎡ 出口集拼周转仓",
-        qcTitle: "30 / 40 / 30 节点验货付款保障机制",
-        qcDesc: "每批次印花杯壶出厂前必须通过红外测温抽真空复检、360° 接缝巡检与 XRF 零铅点检，装入五层合盖无字牛皮箱转运至胶州 JZ-13 仓全程视频监装。",
-        ms1Title: "锁料与黄金样封存",
-        ms1Desc: "锁定 SUS304/316L 钢卷批号、潘通硅胶调色与双方确认产前黄金样",
-        ms2Title: "测温与 AQL 2.5",
-        ms2Desc: "出具红外真空复检单、ASTM 5B 附着力及驻厂 AQL 2.5 验货报告后支付",
-        ms3Title: "JZ-13 监装见提单",
-        ms3Desc: "胶州仓全程视频监装留证，凭海运提单副本结清尾款",
-        qcStepsHeading: "永康驻厂四道饮水具专检规程",
-        footContactH: "公司共享底座与业务直联",
-        footEntityH: "公司主体：SASUPPLY Co., Ltd. | 鋆泓(青岛)国际贸易有限公司 (Junhong (Qingdao) International Trading Co., Ltd.)",
-        footAddr: "办公地址：中国山东省青岛市黄岛区黄河东路 179 号楼 (Building 179, Huanghe East Road, Huangdao District, Qingdao)",
-        footHub: "集拼周转仓：青岛胶州 1,600㎡ 自营出口集拼仓（JZ-13，距青岛前湾港约 35 分钟）",
-        footDirector: "业务总监：Wade Zuo (Sales Director)"
-      }
-    };
-
     var FLAGSHIP_CARDS = [
       {
         sku: "TM-40-3DUV",
         moqAdd: 4,
         img: "assets/cards/card-c1.webp",
         packEn: "25 Pcs / Ctn · 0.118 CBM",
-        packZh: "25 只/箱 · 0.118 CBM",
         titleEn: "40oz & 30oz Full-Wrap 3D UV Car Handle Tumblers",
-        titleZh: "40oz / 30oz 全包 3D UV 浮雕印花车载手柄吸管杯",
         subEn: "Tapered Ø75mm cup-holder body in wildflower, Delft blue toile, Amalfi lemon, coquette bow, wavy check, and leopard.",
-        subZh: "Ø75mm 锥底适配主流车杯架，涵盖野花、青花瓷、柠檬、蝴蝶结、波浪格与豹纹等欧美爆款花色。",
         tabsEn: ["Steel & Thermal", "360° Print & Lid", "OEM Pack & Carton"],
-        tabsZh: ["钢材与保温", "印花与杯盖", "包装与箱规"],
         panelsEn: [
           [["Inner / Outer Steel", "SUS304 (SUS316L Optional) · Copper-Lined"], ["Thermal Performance", "Up to 36H Ice Cold / 12H Piping Hot"], ["Lead-Free Sealing", "0ppm Lead Glass-Bead Vacuum Seal"]],
           [["Print Process", "360° Rotary 3D UV Raised Relief (ASTM 5B)"], ["Lid Hardware", "Clear 3-Position Swivel Tritan Straw Lid"], ["Custom MOQ", "From 100 Pcs (4 Ctns) per Artwork"]],
           [["Inner Protection", "Frosted PE Sleeve + Individual White Box"], ["Master Carton", "58 x 58 x 35 cm (0.118 CBM) · Egg-Crate"], ["Carton Load", "25 Pcs / Ctn · G.W. 16.6 kg"]]
-        ],
-        panelsZh: [
-          [["内外钢材等级", "SUS304（可选 SUS316L）· 镀铜反射层"], ["保温保冷实测", "锁冷可达 36 小时 / 保温 12 小时"], ["无铅抽真空", "0ppm 无铅玻璃珠封口工艺"]],
-          [["满版印刷工艺", "360° 旋转 3D UV 凸起浮雕（ASTM 5B）"], ["标配杯盖组件", "三档位透明 Tritan 旋盖 + 吸管"], ["起订灵活性", "单花色低至 100 只（4 箱）起订"]],
-          [["单杯防刮防护", "磨砂 PE 袋 + 独立白盒内包装"], ["大货外箱尺寸", "58 x 58 x 35 cm (0.118 CBM) · 蛋格"], ["单箱毛重装箱", "25 只/箱 · 毛重 16.6 kg"]]
         ]
       },
       {
@@ -2255,22 +1935,13 @@
         moqAdd: 4,
         img: "assets/cards/card-c2.webp",
         packEn: "25 Pcs / Ctn · 0.080 CBM",
-        packZh: "25 只/箱 · 0.080 CBM",
         titleEn: "Top-Bail Sports Flasks & SUS316L Coffee Mugs",
-        titleZh: "折叠顶提把运动保温壶与 SUS316L 通勤咖啡杯",
         subEn: "32oz/40oz folding-bail flip-straw flasks paired with 12oz/16oz/20oz leak-proof commuter coffee tumblers.",
-        subZh: "32oz/40oz 全防漏折叠顶提把运动壶搭配 12oz/16oz/20oz 翻扣直饮陶瓷/316L 咖啡杯。",
         tabsEn: ["Steel & Thermal", "Print & Lid", "OEM Pack & Carton"],
-        tabsZh: ["内胆与保温", "防漏盖与花色", "礼盒与箱规"],
         panelsEn: [
           [["Flask / Mug Liner", "Copper-Lined SUS304 Flask · SUS316L Mug"], ["Optional Liner", "Ceramic-Coated Coffee/Tea Interior (CF-20)"], ["Safety Compliance", "LFGB · FDA 21 CFR · BPA-Free"]],
           [["Sports Lid", "Folding Top-Bail Carry Handle + Flip Straw"], ["Coffee Lid", "Bag-Safe Locking Flip-Sip Lid"], ["Duo Bundle", "Matched-Print 32oz + 16oz Gift Box (BD-DUO)"]],
           [["Inner Protection", "Frosted PE Sleeve + White Box"], ["Master Carton", "51 x 51 x 31 cm (0.080 CBM) · 5-Ply"], ["Carton Load", "25 Pcs / Ctn · G.W. 13.4 kg"]]
-        ],
-        panelsZh: [
-          [["壶体/杯体材质", "运动壶镀铜 SUS304 · 咖啡杯 SUS316L"], ["可选内壁工艺", "陶瓷覆层耐酸内胆（CF-20-MAT）"], ["食品接触认证", "LFGB · FDA 21 CFR · 不含 BPA"]],
-          [["运动壶杯盖", "折叠顶提把 + 防漏翻盖吸嘴"], ["通勤咖啡杯盖", "入包防漏翻扣锁紧直饮盖"], ["双杯礼盒装", "支持同花色 32oz + 16oz 组合装"]],
-          [["单件内包装", "磨砂 PE 袋 + 独立白盒"], ["大货外箱尺寸", "51 x 51 x 31 cm (0.080 CBM) · 五层箱"], ["单箱毛重装箱", "25 只/箱 · 毛重 13.4 kg"]]
         ]
       },
       {
@@ -2278,22 +1949,13 @@
         moqAdd: 4,
         img: "assets/cards/card-c3.webp",
         packEn: "30 Sets / Ctn · 0.068 CBM",
-        packZh: "30 套/箱 · 0.068 CBM",
         titleEn: "CPSIA Lead-Free Kids Flip-Straw Bottles w/ Boots",
-        titleZh: "CPSIA 零铅认证儿童一键弹盖吸管水壶（含底套）",
         subEn: "14oz/18oz/24oz school bottles with soft silicone bite valves, Pantone-matched drop boots, and 6-theme mix cartons.",
-        subZh: "14oz/18oz/24oz 校园保温水壶，标配食品级软硅胶吸嘴与同色防摔底套，支持六花色混装箱。",
         tabsEn: ["Safety & Steel", "Accessories", "OEM Pack & Carton"],
-        tabsZh: ["零铅与安全", "配件与混装", "包装与箱规"],
         panelsEn: [
           [["Child Safety", "US CPSIA 0ppm Lead · CPC Test Ready"], ["Liner Grade", "SUS304 Standard / SUS316L (KD-18-316)"], ["Spout Material", "LFGB Soft Chew-Resistant Silicone"]],
           [["Included Boot", "Pantone-Matched Protective Silicone Boot"], ["Spare Straws", "Optional 2 Spare Straws & Lid Kit"], ["Mix Carton", "6-Theme School Pack (5 Sets x 6 Prints)"]],
           [["Inner Protection", "Frosted PE Sleeve + Individual White Box"], ["Master Carton", "54 x 46 x 27 cm (0.068 CBM) · Egg-Crate"], ["Carton Load", "30 Sets / Ctn · G.W. 11.8 kg"]]
-        ],
-        panelsZh: [
-          [["儿童安全认证", "美标 CPSIA 0ppm 零铅 · 支持 CPC 报告"], ["内胆配置", "SUS304 标配 / 可选 SUS316L 内胆"], ["吸嘴材质", "LFGB 食品级耐咬软硅胶"]],
-          [["标配防摔底套", "潘通同色加厚哑光硅胶保护底套"], ["售后备用吸嘴", "可选配 2 组备用硅胶吸嘴与替换盖"], ["花色混装选项", "支持恐龙/草莓/海浪/彩虹/云朵/蕨叶混装"]],
-          [["单套内包装", "磨砂 PE 袋 + 独立白盒"], ["大货外箱尺寸", "54 x 46 x 27 cm (0.068 CBM) · 蛋格"], ["单箱毛重装箱", "30 套/箱 · 毛重 11.8 kg"]]
         ]
       },
       {
@@ -2301,58 +1963,49 @@
         moqAdd: 4,
         img: "assets/cards/card-c4.webp",
         packEn: "25 Kits / Ctn · 0.120 CBM",
-        packZh: "25 套/箱 · 0.120 CBM",
         titleEn: "Sublimation Blanks, Straw Toppers & 4-in-1 Kits",
-        titleZh: "纯白可拆手柄升华素坯杯与四合一零售全配套装",
         subEn: "Detachable-handle pure-white blanks alongside pre-packed kits with daisy straw caps, Ø75mm boots, and spare gaskets.",
-        subZh: "手柄可拆纯白升华/UV 素坯杯，及预配花朵吸管帽、Ø75mm 硅胶底套与备用密封圈的四合一零售套装。",
         tabsEn: ["Kit Contents", "Accessory SKUs", "OEM Pack & Carton"],
-        tabsZh: ["四合一清单", "单品配件项", "包装与箱规"],
         panelsEn: [
           [["4-in-1 Retail Kit", "40oz Printed Tumbler + 3D Flower Straw Cap"], ["Base & Spare", "Matched Ø75mm Silicone Boot + Gasket Packet"], ["Sublimation Blank", "40oz White Polymer-Coated + Detached Handle"]],
           [["Straw Toppers", "10mm LFGB Silicone 3D Flower (AC-FLW-10)"], ["Bottom Boots", "2mm Thick Ø75mm Silicone (AC-BOT-75)"], ["Packaging Upgrade", "QD-07 Color Box / Paperboard Gift Tube"]],
           [["Inner Protection", "Foam/Corrugated Cradle + Individual White Box"], ["Master Carton", "58 x 58 x 36 cm (0.120 CBM) · 5-Ply"], ["Carton Load", "25 Kits / Ctn · G.W. 17.8 kg"]]
-        ],
-        panelsZh: [
-          [["四合一配置", "40oz 满版印花杯 + 同色立体花朵吸管帽"], ["底套与备件", "潘通同色 Ø75mm 硅胶底套 + 密封圈包"], ["升华素坯杯", "纯白专用涂层 + 可拆手柄方便满版转印"]],
-          [["防尘吸管帽", "10mm LFGB 硅胶四只装（AC-FLW-10）"], ["静音护底套", "2mm 加厚 Ø75mm 通配款（AC-BOT-75）"], ["彩盒升级项", "自家 QD-07 厂直供彩盒 / 圆筒纸罐"]],
-          [["单套防护包装", "防撞内托 + 独立白盒内包装"], ["大货外箱尺寸", "58 x 58 x 36 cm (0.120 CBM) · 五层箱"], ["单箱毛重装箱", "25 套/箱 · 毛重 17.8 kg"]]
         ]
       }
     ];
 
     var SKU_CATALOG = [
-      { sku: "TM-40-3DUV", cat: "car", catEn: "Car Handle Tumblers", catZh: "车载手柄大杯", nameEn: "40oz (1,180ml) 360° Rotary 3D UV Full-Wrap Handle Car Tumbler (Stock & Custom Artwork)", nameZh: "40oz (1,180ml) 360° 旋转 3D UV 浮雕满版印花车载手柄杯（现货花库/来图定制）", spec: "SUS304 · 3D UV · MOQ 100", packEn: "25 pcs / white box", packZh: "25只/独立白盒", pcs: 25, dim: "58x58x35", cbm: 0.118, gw: 16.6, moq: 4 },
-      { sku: "TM-40-HTR", cat: "car", catEn: "Car Handle Tumblers", catZh: "车载手柄大杯", nameEn: "40oz Full-Taper Heat / Gas-Transfer Printed Handle Tumbler (Floral, Toile, Bow, Citrus, Leopard)", nameZh: "40oz 锥底全满版热转印/气染印花同色手柄吸管杯（野花/青花瓷/蝴蝶结/柠檬/豹纹）", spec: "SUS304 · Full Taper Wrap", packEn: "25 pcs / white box", packZh: "25只/独立白盒", pcs: 25, dim: "58x58x35", cbm: 0.118, gw: 16.5, moq: 4 },
-      { sku: "TM-40-316P", cat: "car", catEn: "Car Handle Tumblers", catZh: "车载手柄大杯", nameEn: "40oz SUS316L Inner Liner Full-Wrap Printed Tumbler w/ Leak-Proof Folding Straw Lid", nameZh: "40oz SUS316L 耐酸不锈钢内胆满版印花手柄杯（配倒置防漏折叠吸管盖）", spec: "SUS316L · Leak-Proof Lid", packEn: "25 pcs / white box", packZh: "25只/独立白盒", pcs: 25, dim: "58x58x35", cbm: 0.118, gw: 16.8, moq: 4 },
-      { sku: "TM-30-PRT", cat: "car", catEn: "Car Handle Tumblers", catZh: "车载手柄大杯", nameEn: "30oz (890ml) Tapered Side-Handle Full-Wrap Printed Car Tumbler w/ Color-Matched Lid", nameZh: "30oz (890ml) 轻便款满版印花同色手柄车载吸管保温杯", spec: "SUS304 · Ø75mm Car Base", packEn: "25 pcs / white box", packZh: "25只/独立白盒", pcs: 25, dim: "55x55x32", cbm: 0.096, gw: 13.8, moq: 4 },
-      { sku: "TM-40-MIX", cat: "car", catEn: "Car Handle Tumblers", catZh: "车载手柄大杯", nameEn: "40oz Assorted 5-Pattern Wholesale Carton (5 Stock Prints x 5 Pcs per Master Carton)", nameZh: "40oz 现货五花色混装批发标准箱（每箱 5 款花色各 5 只）", spec: "Assorted 5 Prints / Ctn", packEn: "25 pcs (5x5 mix)", packZh: "25只(5花色混装)", pcs: 25, dim: "58x58x35", cbm: 0.118, gw: 16.6, moq: 2 },
-      { sku: "TM-20-PRT", cat: "car", catEn: "Car Handle Tumblers", catZh: "车载手柄大杯", nameEn: "20oz (590ml) Compact Tapered Side-Handle Full-Wrap Printed Car Tumbler", nameZh: "20oz (590ml) 紧凑型满版印花侧手柄车载吸管保温杯", spec: "SUS304 · 0ppm Lead-Free", packEn: "30 pcs / white box", packZh: "30只/独立白盒", pcs: 30, dim: "52x46x31", cbm: 0.074, gw: 11.4, moq: 4 },
-      { sku: "FL-32-BAIL", cat: "sports-coffee", catEn: "Sports & Coffee", catZh: "运动壶与咖啡杯", nameEn: "32oz (950ml) Folding Top-Bail Handle Full-Wrap Printed Leak-Proof Flip-Straw Sports Flask", nameZh: "32oz (950ml) 折叠顶提手满版印花全防漏吸管运动保温壶", spec: "SUS304 · Copper-Lined", packEn: "25 pcs / white box", packZh: "25只/独立白盒", pcs: 25, dim: "51x51x31", cbm: 0.080, gw: 13.4, moq: 4 },
-      { sku: "FL-40-BAIL", cat: "sports-coffee", catEn: "Sports & Coffee", catZh: "运动壶与咖啡杯", nameEn: "40oz (1,180ml) Tapered Top-Bail Carry-Handle Full-Wrap Printed Hydration Flask", nameZh: "40oz 顶部宽提把收腰满版印花车载户外防漏保温壶", spec: "Top-Bail Lid · 36H Cold", packEn: "25 pcs / white box", packZh: "25只/独立白盒", pcs: 25, dim: "55x54x33", cbm: 0.098, gw: 15.2, moq: 4 },
-      { sku: "CF-16-PRT", cat: "sports-coffee", catEn: "Sports & Coffee", catZh: "运动壶与咖啡杯", nameEn: "16oz (470ml) Full-Wrap Printed Leak-Proof Flip-Sip Commuter Coffee Tumbler (SUS316L)", nameZh: "16oz (470ml) 满版印花翻扣防漏直饮通勤咖啡随行杯（SUS316L 内胆）", spec: "SUS316L · Bag-Safe Lid", packEn: "30 pcs / white box", packZh: "30只/独立白盒", pcs: 30, dim: "51x44x25", cbm: 0.056, gw: 11.4, moq: 4 },
-      { sku: "CF-20-MAT", cat: "sports-coffee", catEn: "Sports & Coffee", catZh: "运动壶与咖啡杯", nameEn: "20oz (590ml) Ceramic-Coated Liner Full-Wrap Printed Iced Coffee & Tea Tumbler", nameZh: "20oz 陶瓷覆层内胆满版印花冰咖啡与茶饮双饮随行杯", spec: "Ceramic Inner Coating", packEn: "30 pcs / white box", packZh: "30只/独立白盒", pcs: 30, dim: "52x45x27", cbm: 0.064, gw: 12.6, moq: 4 },
-      { sku: "CF-12-PRT", cat: "sports-coffee", catEn: "Sports & Coffee", catZh: "运动壶与咖啡杯", nameEn: "12oz (355ml) Espresso-Machine-Height Printed Cafe Cup w/ Color-Matched Flip Lid", nameZh: "12oz 标准咖啡机接液高度满版印花咖啡杯（同色翻扣防漏盖）", spec: "SUS304/316L · 12oz", packEn: "40 pcs / white box", packZh: "40只/独立白盒", pcs: 40, dim: "54x46x25", cbm: 0.062, gw: 11.6, moq: 3 },
-      { sku: "BD-DUO-SET", cat: "sports-coffee", catEn: "Sports & Coffee", catZh: "运动壶与咖啡杯", nameEn: "Matched-Print 2-Piece Commuter Set (32oz Top-Bail Flask + 16oz Coffee Mug in Retail Box)", nameZh: "同花色双杯组合套装（32oz 顶提手运动壶 + 16oz 通勤咖啡杯礼盒装）", spec: "2-Cup Matched Retail Box", packEn: "12 sets (24 cups)", packZh: "12套(共24只)", pcs: 12, dim: "56x44x31", cbm: 0.076, gw: 13.2, moq: 5 },
-      { sku: "KD-18-BOT", cat: "kids", catEn: "CPSIA Kids Bottles", catZh: "儿童无铅吸管壶", nameEn: "18oz (530ml) Kids Push-Button Flip-Straw Insulated Bottle w/ Matched Silicone Boot", nameZh: "18oz (530ml) 儿童一键弹盖提手印花保温水壶（标配同色硅胶防摔底套）", spec: "CPSIA 0ppm Pb · w/ Boot", packEn: "30 sets / white box", packZh: "30套/独立白盒", pcs: 30, dim: "54x46x27", cbm: 0.068, gw: 11.8, moq: 4 },
-      { sku: "KD-14-TOD", cat: "kids", catEn: "CPSIA Kids Bottles", catZh: "儿童无铅吸管壶", nameEn: "14oz (415ml) Preschool Loop-Handle Flip-Straw Vacuum Bottle w/ Matched Silicone Boot", nameZh: "14oz (415ml) 幼童轻便提手弹盖印花保温杯（标配同色硅胶底套）", spec: "LFGB Soft Silicone Spout", packEn: "30 sets / white box", packZh: "30套/独立白盒", pcs: 30, dim: "52x45x25", cbm: 0.058, gw: 10.4, moq: 4 },
-      { sku: "KD-24-YTH", cat: "kids", catEn: "CPSIA Kids Bottles", catZh: "儿童无铅吸管壶", nameEn: "24oz (710ml) Youth & School Sports Flip-Straw Insulated Bottle w/ Matched Silicone Boot", nameZh: "24oz (710ml) 青少年校园运动加高弹盖印花保温壶（标配同色硅胶底套）", spec: "CPSIA 0ppm Pb · 24oz", packEn: "25 sets / white box", packZh: "25套/独立白盒", pcs: 25, dim: "53x47x28", cbm: 0.070, gw: 11.6, moq: 4 },
-      { sku: "KD-18-316", cat: "kids", catEn: "CPSIA Kids Bottles", catZh: "儿童无铅吸管壶", nameEn: "18oz SUS316L Liner Kids Printed Vacuum Bottle w/ Boot + 2 Spare Silicone Straws", nameZh: "18oz SUS316L 内胆儿童印花保温水壶（含同色底套 + 2套备用软硅胶吸嘴）", spec: "SUS316L Liner · CPC Ready", packEn: "30 sets / white box", packZh: "30套/独立白盒", pcs: 30, dim: "54x46x27", cbm: 0.068, gw: 12.1, moq: 4 },
-      { sku: "KD-18-MIX6", cat: "kids", catEn: "CPSIA Kids Bottles", catZh: "儿童无铅吸管壶", nameEn: "18oz Assorted 6-Theme School Carton (Dino, Strawberry, Wave, Rainbow, Cloud, Fern x 5)", nameZh: "18oz 六花色混装儿童水壶标准箱（恐龙/草莓/海浪/彩虹/云朵/蕨叶各5套）", spec: "Assorted 6 Prints / Ctn", packEn: "30 sets (6x5 mix)", packZh: "30套(6花色混装)", pcs: 30, dim: "54x46x27", cbm: 0.068, gw: 11.8, moq: 2 },
-      { sku: "KD-LID-KIT", cat: "kids", catEn: "CPSIA Kids Bottles", catZh: "儿童无铅吸管壶", nameEn: "Kids Push-Button Flip-Straw Replacement Lid + Silicone Bite Valve 2-Pack", nameZh: "儿童弹盖水壶原厂同色替换盖 + 食品级软硅胶吸嘴两件装", spec: "Spare Lid & Spout Set", packEn: "120 packs / ctn", packZh: "120组/箱", pcs: 120, dim: "48x38x24", cbm: 0.044, gw: 9.6, moq: 2 },
-      { sku: "BL-40-SUB", cat: "kits", catEn: "Blanks & Retail Kits", catZh: "素坯与零售套装", nameEn: "40oz Polymer-Coated White Sublimation & Rotary-UV Blank Handle Tumbler (Detachable Handle)", nameZh: "40oz 纯白热升华/旋转UV专用涂层素坯手柄杯（手柄可拆分方便满版转印）", spec: "Sublimation / UV Blank", packEn: "25 pcs / white box", packZh: "25只/独立白盒", pcs: 25, dim: "58x57x35", cbm: 0.116, gw: 16.2, moq: 4 },
-      { sku: "BD-40-GFT", cat: "kits", catEn: "Blanks & Retail Kits", catZh: "素坯与零售套装", nameEn: "40oz Complete Retail Kit (Printed Tumbler + 3D Flower Straw Cap + Matched Boot + Spare Gasket)", nameZh: "40oz 四合一零售全套装（印花杯 + 同色花朵吸管帽 + 硅胶底套 + 密封圈包）", spec: "4-in-1 Retail Kit", packEn: "25 kits / white box", packZh: "25套全配/白盒", pcs: 25, dim: "58x58x36", cbm: 0.120, gw: 17.8, moq: 4 },
-      { sku: "AC-FLW-10", cat: "kits", catEn: "Blanks & Retail Kits", catZh: "素坯与零售套装", nameEn: "10mm LFGB Silicone 3D Flower Straw Dust Caps (Pantone-Matched 4-Pack)", nameZh: "10mm LFGB 食品级硅胶立体花朵吸管防尘帽（潘通同色四只装）", spec: "LFGB Silicone · 10mm", packEn: "300 packs (1,200 pcs)", packZh: "300包(1,200只)", pcs: 300, dim: "42x31x20", cbm: 0.026, gw: 8.4, moq: 1 },
-      { sku: "AC-BOT-75", cat: "kits", catEn: "Blanks & Retail Kits", catZh: "素坯与零售套装", nameEn: "Ø75mm Pantone-Matched Anti-Slip Silicone Bottom Boot (Fits 20oz-40oz Tumblers)", nameZh: "Ø75mm 潘通同色防滑静音硅胶护底套（通配 20oz-40oz 车载杯与运动壶）", spec: "2mm LFGB Silicone", packEn: "200 pcs / flat PE bag", packZh: "200只/箱", pcs: 200, dim: "44x32x20", cbm: 0.028, gw: 9.4, moq: 1 },
-      { sku: "AC-GSK-PK", cat: "kits", catEn: "Blanks & Retail Kits", catZh: "素坯与零售套装", nameEn: "Flat Heat-Sealed PE Spare Platinum-Silicone Lid Gasket & Straw Stopper Packet", nameZh: "平铺热封透明 PE 袋装售后备用铂金硅胶盖密封圈与防溢塞配件包", spec: "After-Sales Insert Pack", packEn: "500 packets / ctn", packZh: "500包/箱", pcs: 500, dim: "40x28x20", cbm: 0.022, gw: 7.2, moq: 1 },
-      { sku: "PK-BOX-CMY", cat: "kits", catEn: "Blanks & Retail Kits", catZh: "素坯与零售套装", nameEn: "Custom CMYK Printed Retail Color Box / Cylinder Gift Tube Upgrade (QD-07 Plant)", nameZh: "同花色定制印刷零售彩盒 / 圆筒纸罐礼盒包装升级（自家 QD-07 包材厂直供）", spec: "350g Art Card + Matte", packEn: "100 box upgrades", packZh: "100只彩盒升级", pcs: 100, dim: "40x25x15", cbm: 0.015, gw: 6.5, moq: 2 }
+      { sku: "TM-40-3DUV", cat: "car", catEn: "Car Handle Tumblers", nameEn: "40oz (1,180ml) 360° Rotary 3D UV Full-Wrap Handle Car Tumbler (Stock & Custom Artwork)", spec: "SUS304 · 3D UV · MOQ 100", packEn: "25 pcs / white box", pcs: 25, dim: "58x58x35", cbm: 0.118, gw: 16.6, moq: 4 },
+      { sku: "TM-40-HTR", cat: "car", catEn: "Car Handle Tumblers", nameEn: "40oz Full-Taper Heat / Gas-Transfer Printed Handle Tumbler (Floral, Toile, Bow, Citrus, Leopard)", spec: "SUS304 · Full Taper Wrap", packEn: "25 pcs / white box", pcs: 25, dim: "58x58x35", cbm: 0.118, gw: 16.5, moq: 4 },
+      { sku: "TM-40-316P", cat: "car", catEn: "Car Handle Tumblers", nameEn: "40oz SUS316L Inner Liner Full-Wrap Printed Tumbler w/ Leak-Proof Folding Straw Lid", spec: "SUS316L · Leak-Proof Lid", packEn: "25 pcs / white box", pcs: 25, dim: "58x58x35", cbm: 0.118, gw: 16.8, moq: 4 },
+      { sku: "TM-30-PRT", cat: "car", catEn: "Car Handle Tumblers", nameEn: "30oz (890ml) Tapered Side-Handle Full-Wrap Printed Car Tumbler w/ Color-Matched Lid", spec: "SUS304 · Ø75mm Car Base", packEn: "25 pcs / white box", pcs: 25, dim: "55x55x32", cbm: 0.096, gw: 13.8, moq: 4 },
+      { sku: "TM-40-MIX", cat: "car", catEn: "Car Handle Tumblers", nameEn: "40oz Assorted 5-Pattern Wholesale Carton (5 Stock Prints x 5 Pcs per Master Carton)", spec: "Assorted 5 Prints / Ctn", packEn: "25 pcs (5x5 mix)", pcs: 25, dim: "58x58x35", cbm: 0.118, gw: 16.6, moq: 2 },
+      { sku: "TM-20-PRT", cat: "car", catEn: "Car Handle Tumblers", nameEn: "20oz (590ml) Compact Tapered Side-Handle Full-Wrap Printed Car Tumbler", spec: "SUS304 · 0ppm Lead-Free", packEn: "30 pcs / white box", pcs: 30, dim: "52x46x31", cbm: 0.074, gw: 11.4, moq: 4 },
+      { sku: "FL-32-BAIL", cat: "sports-coffee", catEn: "Sports & Coffee", nameEn: "32oz (950ml) Folding Top-Bail Handle Full-Wrap Printed Leak-Proof Flip-Straw Sports Flask", spec: "SUS304 · Copper-Lined", packEn: "25 pcs / white box", pcs: 25, dim: "51x51x31", cbm: 0.080, gw: 13.4, moq: 4 },
+      { sku: "FL-40-BAIL", cat: "sports-coffee", catEn: "Sports & Coffee", nameEn: "40oz (1,180ml) Tapered Top-Bail Carry-Handle Full-Wrap Printed Hydration Flask", spec: "Top-Bail Lid · 36H Cold", packEn: "25 pcs / white box", pcs: 25, dim: "55x54x33", cbm: 0.098, gw: 15.2, moq: 4 },
+      { sku: "CF-16-PRT", cat: "sports-coffee", catEn: "Sports & Coffee", nameEn: "16oz (470ml) Full-Wrap Printed Leak-Proof Flip-Sip Commuter Coffee Tumbler (SUS316L)", spec: "SUS316L · Bag-Safe Lid", packEn: "30 pcs / white box", pcs: 30, dim: "51x44x25", cbm: 0.056, gw: 11.4, moq: 4 },
+      { sku: "CF-20-MAT", cat: "sports-coffee", catEn: "Sports & Coffee", nameEn: "20oz (590ml) Ceramic-Coated Liner Full-Wrap Printed Iced Coffee & Tea Tumbler", spec: "Ceramic Inner Coating", packEn: "30 pcs / white box", pcs: 30, dim: "52x45x27", cbm: 0.064, gw: 12.6, moq: 4 },
+      { sku: "CF-12-PRT", cat: "sports-coffee", catEn: "Sports & Coffee", nameEn: "12oz (355ml) Espresso-Machine-Height Printed Cafe Cup w/ Color-Matched Flip Lid", spec: "SUS304/316L · 12oz", packEn: "40 pcs / white box", pcs: 40, dim: "54x46x25", cbm: 0.062, gw: 11.6, moq: 3 },
+      { sku: "BD-DUO-SET", cat: "sports-coffee", catEn: "Sports & Coffee", nameEn: "Matched-Print 2-Piece Commuter Set (32oz Top-Bail Flask + 16oz Coffee Mug in Retail Box)", spec: "2-Cup Matched Retail Box", packEn: "12 sets (24 cups)", pcs: 12, dim: "56x44x31", cbm: 0.076, gw: 13.2, moq: 5 },
+      { sku: "KD-18-BOT", cat: "kids", catEn: "CPSIA Kids Bottles", nameEn: "18oz (530ml) Kids Push-Button Flip-Straw Insulated Bottle w/ Matched Silicone Boot", spec: "CPSIA 0ppm Pb · w/ Boot", packEn: "30 sets / white box", pcs: 30, dim: "54x46x27", cbm: 0.068, gw: 11.8, moq: 4 },
+      { sku: "KD-14-TOD", cat: "kids", catEn: "CPSIA Kids Bottles", nameEn: "14oz (415ml) Preschool Loop-Handle Flip-Straw Vacuum Bottle w/ Matched Silicone Boot", spec: "LFGB Soft Silicone Spout", packEn: "30 sets / white box", pcs: 30, dim: "52x45x25", cbm: 0.058, gw: 10.4, moq: 4 },
+      { sku: "KD-24-YTH", cat: "kids", catEn: "CPSIA Kids Bottles", nameEn: "24oz (710ml) Youth & School Sports Flip-Straw Insulated Bottle w/ Matched Silicone Boot", spec: "CPSIA 0ppm Pb · 24oz", packEn: "25 sets / white box", pcs: 25, dim: "53x47x28", cbm: 0.070, gw: 11.6, moq: 4 },
+      { sku: "KD-18-316", cat: "kids", catEn: "CPSIA Kids Bottles", nameEn: "18oz SUS316L Liner Kids Printed Vacuum Bottle w/ Boot + 2 Spare Silicone Straws", spec: "SUS316L Liner · CPC Ready", packEn: "30 sets / white box", pcs: 30, dim: "54x46x27", cbm: 0.068, gw: 12.1, moq: 4 },
+      { sku: "KD-18-MIX6", cat: "kids", catEn: "CPSIA Kids Bottles", nameEn: "18oz Assorted 6-Theme School Carton (Dino, Strawberry, Wave, Rainbow, Cloud, Fern x 5)", spec: "Assorted 6 Prints / Ctn", packEn: "30 sets (6x5 mix)", pcs: 30, dim: "54x46x27", cbm: 0.068, gw: 11.8, moq: 2 },
+      { sku: "KD-LID-KIT", cat: "kids", catEn: "CPSIA Kids Bottles", nameEn: "Kids Push-Button Flip-Straw Replacement Lid + Silicone Bite Valve 2-Pack", spec: "Spare Lid & Spout Set", packEn: "120 packs / ctn", pcs: 120, dim: "48x38x24", cbm: 0.044, gw: 9.6, moq: 2 },
+      { sku: "BL-40-SUB", cat: "kits", catEn: "Blanks & Retail Kits", nameEn: "40oz Polymer-Coated White Sublimation & Rotary-UV Blank Handle Tumbler (Detachable Handle)", spec: "Sublimation / UV Blank", packEn: "25 pcs / white box", pcs: 25, dim: "58x57x35", cbm: 0.116, gw: 16.2, moq: 4 },
+      { sku: "BD-40-GFT", cat: "kits", catEn: "Blanks & Retail Kits", nameEn: "40oz Complete Retail Kit (Printed Tumbler + 3D Flower Straw Cap + Matched Boot + Spare Gasket)", spec: "4-in-1 Retail Kit", packEn: "25 kits / white box", pcs: 25, dim: "58x58x36", cbm: 0.120, gw: 17.8, moq: 4 },
+      { sku: "AC-FLW-10", cat: "kits", catEn: "Blanks & Retail Kits", nameEn: "10mm LFGB Silicone 3D Flower Straw Dust Caps (Pantone-Matched 4-Pack)", spec: "LFGB Silicone · 10mm", packEn: "300 packs (1,200 pcs)", pcs: 300, dim: "42x31x20", cbm: 0.026, gw: 8.4, moq: 1 },
+      { sku: "AC-BOT-75", cat: "kits", catEn: "Blanks & Retail Kits", nameEn: "Ø75mm Pantone-Matched Anti-Slip Silicone Bottom Boot (Fits 20oz-40oz Tumblers)", spec: "2mm LFGB Silicone", packEn: "200 pcs / flat PE bag", pcs: 200, dim: "44x32x20", cbm: 0.028, gw: 9.4, moq: 1 },
+      { sku: "AC-GSK-PK", cat: "kits", catEn: "Blanks & Retail Kits", nameEn: "Flat Heat-Sealed PE Spare Platinum-Silicone Lid Gasket & Straw Stopper Packet", spec: "After-Sales Insert Pack", packEn: "500 packets / ctn", pcs: 500, dim: "40x28x20", cbm: 0.022, gw: 7.2, moq: 1 },
+      { sku: "PK-BOX-CMY", cat: "kits", catEn: "Blanks & Retail Kits", nameEn: "Custom CMYK Printed Retail Color Box / Cylinder Gift Tube Upgrade (QD-07 Plant)", spec: "350g Art Card + Matte", packEn: "100 box upgrades", pcs: 100, dim: "40x25x15", cbm: 0.015, gw: 6.5, moq: 2 }
     ];
 
     var QC_STEPS = [
-      { std: "ASTM D3359 5B", titleEn: "360° Seam Alignment & Cross-Hatch Adhesion Test", titleZh: "360° 视觉接缝对位与百格附着力测试", descEn: "Optical camera checks verify zero wrap ghosting across tapered seams, followed by cross-hatch tape pull and 100-cycle dishwasher abrasion audits.", descZh: "光学相机校验锥底满版接缝零重影，同步执行百格胶带拉拔与耐洗碗机百次摩擦测试。" },
-      { std: "Dual IR Thermal", titleEn: "Hot-Air Infrared Thermal Vacuum Screening", titleZh: "双工位热风红外测温抽真空全检筛查", descEn: "Every stainless vessel passes heated infrared imaging on our conveyor line to detect microscopic vacuum leaks before lid assembly.", descZh: "流水线红外热成像逐只扫描杯体表面温差，精准拦截微漏气不良品，杜绝出厂后不保温。" },
-      { std: "XRF 0ppm Lead", titleEn: "Lead-Free Sealing Bead & CPSIA / LFGB Dossiers", titleZh: "XRF 零铅点检与 CPSIA / LFGB 合规建档", descEn: "Portable XRF screening confirms 0ppm lead solder sealing alongside batch food-contact migration dossiers for US, EU, and AU retail.", descZh: "便携式 XRF 核验封口工艺零铅指标，配套美欧澳食品接触级与儿童产品测试报告档案。" },
-      { std: "1,600 m² JZ-13 Hub", titleEn: "Egg-Crate Divider Cartons & Video Loading Log", titleZh: "五层蛋格防撞装箱与胶州 JZ-13 全程视频监装", descEn: "Sleeved tumblers pack in 5-ply unprinted kraft egg-crate cartons for multi-factory consolidation 35 mins from Qingdao Qianwan Port.", descZh: "磨砂袋防刮入蛋格箱后转运至青岛胶州 JZ-13 自营仓，支持多厂一柜合装与视频铅封监装。" }
+      { std: "ASTM D3359 5B", titleEn: "360° Seam Alignment & Cross-Hatch Adhesion Test", descEn: "Optical camera checks verify zero wrap ghosting across tapered seams, followed by cross-hatch tape pull and 100-cycle dishwasher abrasion audits." },
+      { std: "Dual IR Thermal", titleEn: "Hot-Air Infrared Thermal Vacuum Screening", descEn: "Every stainless vessel passes heated infrared imaging on our conveyor line to detect microscopic vacuum leaks before lid assembly." },
+      { std: "XRF 0ppm Lead", titleEn: "Lead-Free Sealing Bead & CPSIA / LFGB Dossiers", descEn: "Portable XRF screening confirms 0ppm lead solder sealing alongside batch food-contact migration dossiers for US, EU, and AU retail." },
+      { std: "1,600 m² JZ-13 Hub", titleEn: "Egg-Crate Divider Cartons & Video Loading Log", descEn: "Sleeved tumblers pack in 5-ply unprinted kraft egg-crate cartons for multi-factory consolidation 35 mins from Qingdao Qianwan Port." }
     ];
 
     function isPortraitMobile() {
@@ -2887,32 +2540,6 @@
       toastTimer = setTimeout(function () { el.classList.remove("visible"); }, 2400);
     }
 
-    function setLang(lang) {
-      currentLang = lang === "zh" ? "zh" : "en";
-      document.documentElement.lang = currentLang === "zh" ? "zh-CN" : "en";
-      document.getElementById("lang-en-btn").classList.toggle("active", currentLang === "en");
-      document.getElementById("lang-zh-btn").classList.toggle("active", currentLang === "zh");
-
-      var dict = I18N[currentLang];
-      var nodes = document.querySelectorAll("[data-i18n]");
-      for (var i = 0; i < nodes.length; i++) {
-        var k = nodes[i].getAttribute("data-i18n");
-        if (dict[k] !== undefined) nodes[i].textContent = dict[k];
-      }
-
-      var sEl = document.getElementById("sku-search-input");
-      if (sEl) sEl.placeholder = dict.searchPlaceholder;
-      var bEl = document.getElementById("opt-buyer");
-      if (bEl) bEl.placeholder = dict.buyerPlaceholder;
-      var wEl = document.getElementById("opt-window");
-      if (wEl) wEl.placeholder = dict.windowPlaceholder;
-
-      renderFlagshipMatrix();
-      renderSkuTable();
-      renderQcSteps();
-      renderBomSummary();
-    }
-
     function switchProdTab(cardIdx, tabIdx) {
       prodTabState[cardIdx] = tabIdx;
       renderFlagshipMatrix();
@@ -2921,20 +2548,19 @@
     function renderFlagshipMatrix() {
       var wrap = document.getElementById("flagship-matrix-container");
       if (!wrap) return;
-      var isZh = currentLang === "zh";
       var html = "";
       for (var i = 0; i < FLAGSHIP_CARDS.length; i++) {
         var c = FLAGSHIP_CARDS[i];
         var tIdx = prodTabState[i] || 0;
-        var tabs = isZh ? c.tabsZh : c.tabsEn;
-        var rows = (isZh ? c.panelsZh : c.panelsEn)[tIdx];
+        var tabs = c.tabsEn;
+        var rows = c.panelsEn[tIdx];
         html += '<article class="prod-card">';
-        html += '  <div class="prod-img-box"><img loading="lazy" src="' + c.img + '" alt="' + (isZh ? c.titleZh : c.titleEn) + '" />';
-        html += '    <div class="prod-badges tabular"><span class="p-badge-dark">' + c.sku + '</span><span class="p-badge-light">' + (isZh ? c.packZh : c.packEn) + '</span></div>';
+        html += '  <div class="prod-img-box"><img loading="lazy" src="' + c.img + '" alt="' + c.titleEn + '" />';
+        html += '    <div class="prod-badges tabular"><span class="p-badge-dark">' + c.sku + '</span><span class="p-badge-light">' + c.packEn + '</span></div>';
         html += '  </div>';
         html += '  <div class="prod-body">';
-        html += '    <h4 class="prod-h4">' + (isZh ? c.titleZh : c.titleEn) + '</h4>';
-        html += '    <p class="prod-desc">' + (isZh ? c.subZh : c.subEn) + '</p>';
+        html += '    <h4 class="prod-h4">' + c.titleEn + '</h4>';
+        html += '    <p class="prod-desc">' + c.subEn + '</p>';
         html += '    <div class="spec-tabs">';
         for (var t = 0; t < 3; t++) {
           html += '<button type="button" class="spec-tbtn' + (tIdx === t ? ' active' : '') + '" onclick="switchProdTab(' + i + ',' + t + ')">' + tabs[t] + '</button>';
@@ -2946,8 +2572,8 @@
         }
         html += '    </div>';
         html += '    <div class="prod-btns">';
-        html += '      <button type="button" class="btn-trial" onclick="quickAddBom(\'' + c.sku + '\', 1)">' + (isZh ? '+1 箱试单测样' : '+1 Trial Carton') + '</button>';
-        html += '      <button type="button" class="btn-bulk" onclick="quickAddBom(\'' + c.sku + '\', ' + c.moqAdd + ')">' + (isZh ? ('+' + c.moqAdd + ' 箱起订') : ('+' + c.moqAdd + ' MOQ Cartons')) + '</button>';
+        html += '      <button type="button" class="btn-trial" onclick="quickAddBom(\'' + c.sku + '\', 1)">+1 Trial Carton</button>';
+        html += '      <button type="button" class="btn-bulk" onclick="quickAddBom(\'' + c.sku + '\', ' + c.moqAdd + ')">+' + c.moqAdd + ' MOQ Cartons</button>';
         html += '    </div>';
         html += '  </div>';
         html += '</article>';
@@ -2974,13 +2600,12 @@
       var mList = document.getElementById("sku-mobile-list");
       var countEl = document.getElementById("sku-showing-count");
       if (!tbody || !mList) return;
-      var isZh = currentLang === "zh";
       var matched = [];
       for (var i = 0; i < SKU_CATALOG.length; i++) {
         var s = SKU_CATALOG[i];
         if (currentSkuCat !== "all" && s.cat !== currentSkuCat) continue;
         if (currentSkuQuery) {
-          var hay = (s.sku + " " + s.nameEn + " " + s.nameZh + " " + s.spec + " " + s.packEn + " " + s.catEn).toLowerCase();
+          var hay = (s.sku + " " + s.nameEn + " " + s.spec + " " + s.packEn + " " + s.catEn).toLowerCase();
           if (hay.indexOf(currentSkuQuery) === -1) continue;
         }
         matched.push(s);
@@ -2991,9 +2616,9 @@
       for (var j = 0; j < matched.length; j++) {
         var item = matched[j];
         var q = bomState[item.sku] || 0;
-        var nm = isZh ? item.nameZh : item.nameEn;
-        var catLbl = isZh ? item.catZh : item.catEn;
-        var pk = isZh ? item.packZh : item.packEn;
+        var nm = item.nameEn;
+        var catLbl = item.catEn;
+        var pk = item.packEn;
 
         html += '<tr class="' + (q > 0 ? 'in-bom' : '') + '">';
         html += '  <td style="font-weight:800;white-space:nowrap;">' + item.sku + '</td>';
@@ -3003,7 +2628,7 @@
         html += '  <td class="num">' + item.pcs + '</td>';
         html += '  <td class="num" style="white-space:nowrap;">' + item.dim + ' / ' + item.cbm.toFixed(3) + '</td>';
         html += '  <td class="num">' + item.gw.toFixed(1) + '</td>';
-        html += '  <td class="num">' + item.moq + (isZh ? ' 箱' : ' Ctns') + '</td>';
+        html += '  <td class="num">' + item.moq + ' Ctns</td>';
         html += '  <td class="num"><div class="stepper"><button type="button" class="step-b" onclick="updateBomQty(\'' + item.sku + '\', -1)" aria-label="Decrease">-</button><span class="step-v">' + q + '</span><button type="button" class="step-b" onclick="updateBomQty(\'' + item.sku + '\', 1)" aria-label="Increase">+</button></div></td>';
         html += '</tr>';
 
@@ -3012,19 +2637,19 @@
         mHtml += '  <div class="msku-name">' + nm + '</div>';
         mHtml += '  <div class="msku-spec">' + item.spec + ' · ' + pk + '</div>';
         mHtml += '  <div class="msku-grid">';
-        mHtml += '    <div><span>' + (isZh ? '单箱装量' : 'Units / Ctn') + '</span><strong>' + item.pcs + '</strong></div>';
-        mHtml += '    <div><span>' + (isZh ? '外箱(cm) / CBM' : 'Carton / CBM') + '</span><strong>' + item.dim + ' / ' + item.cbm.toFixed(3) + '</strong></div>';
-        mHtml += '    <div><span>' + (isZh ? '单箱毛重' : 'Gross Weight') + '</span><strong>' + item.gw.toFixed(1) + ' kg</strong></div>';
-        mHtml += '    <div><span>' + (isZh ? '起订箱数' : 'MOQ Cartons') + '</span><strong>' + item.moq + (isZh ? ' 箱' : ' Ctns') + '</strong></div>';
+        mHtml += '    <div><span>Units / Ctn</span><strong>' + item.pcs + '</strong></div>';
+        mHtml += '    <div><span>Carton / CBM</span><strong>' + item.dim + ' / ' + item.cbm.toFixed(3) + '</strong></div>';
+        mHtml += '    <div><span>Gross Weight</span><strong>' + item.gw.toFixed(1) + ' kg</strong></div>';
+        mHtml += '    <div><span>MOQ Cartons</span><strong>' + item.moq + ' Ctns</strong></div>';
         mHtml += '  </div>';
-        mHtml += '  <div class="msku-foot"><span class="msku-moq">' + (q > 0 ? ((isZh ? '已加入：' : 'Staged: ') + q + (isZh ? ' 箱' : ' ctns')) : (isZh ? '点击右侧加入 BOM' : 'Add cartons to BOM')) + '</span>';
+        mHtml += '  <div class="msku-foot"><span class="msku-moq">' + (q > 0 ? ('Staged: ' + q + ' ctns') : 'Add cartons to BOM') + '</span>';
         mHtml += '    <div class="stepper"><button type="button" class="step-b" onclick="updateBomQty(\'' + item.sku + '\', -1)" aria-label="Decrease">-</button><span class="step-v">' + q + '</span><button type="button" class="step-b" onclick="updateBomQty(\'' + item.sku + '\', 1)" aria-label="Increase">+</button></div>';
         mHtml += '  </div>';
         mHtml += '</article>';
       }
 
       if (!matched.length) {
-        var emptyMsg = isZh ? '无匹配款式，请切换筛选条件。' : 'No matching SKUs found.';
+        var emptyMsg = 'No matching SKUs found.';
         html = '<tr><td colspan="9" style="text-align:center;padding:20px;color:var(--ink-muted);">' + emptyMsg + '</td></tr>';
         mHtml = '<div style="text-align:center;padding:24px;color:var(--ink-muted);font-size:13px;">' + emptyMsg + '</div>';
       }
@@ -3032,20 +2657,19 @@
       tbody.innerHTML = html;
       mList.innerHTML = mHtml;
       if (countEl) {
-        countEl.textContent = isZh ? ("当前显示 " + matched.length + " / 24 款出口标准 SKU") : ("Showing " + matched.length + " of 24 export SKUs");
+        countEl.textContent = "Showing " + matched.length + " of 24 export SKUs";
       }
     }
 
     function renderQcSteps() {
       var box = document.getElementById("qc-steps-container");
       if (!box) return;
-      var isZh = currentLang === "zh";
       var html = "";
       for (var i = 0; i < QC_STEPS.length; i++) {
         var st = QC_STEPS[i];
         html += '<div style="padding:11px 13px;background:var(--bg-paper);border:1px solid var(--line-warm);border-radius:10px;">';
-        html += '  <div style="display:flex;justify-content:space-between;align-items:baseline;gap:8px;flex-wrap:wrap;margin-bottom:4px;"><strong style="font-size:13px;">' + (isZh ? st.titleZh : st.titleEn) + '</strong><span style="font-size:11px;font-weight:700;color:var(--accent-sage);white-space:nowrap;">' + st.std + '</span></div>';
-        html += '  <div style="font-size:12px;color:var(--ink-body);line-height:1.54;">' + (isZh ? st.descZh : st.descEn) + '</div>';
+        html += '  <div style="display:flex;justify-content:space-between;align-items:baseline;gap:8px;flex-wrap:wrap;margin-bottom:4px;"><strong style="font-size:13px;">' + st.titleEn + '</strong><span style="font-size:11px;font-weight:700;color:var(--accent-sage);white-space:nowrap;">' + st.std + '</span></div>';
+        html += '  <div style="font-size:12px;color:var(--ink-body);line-height:1.54;">' + st.descEn + '</div>';
         html += '</div>';
       }
       box.innerHTML = html;
@@ -3053,7 +2677,7 @@
 
     function quickAddBom(sku, delta) {
       updateBomQty(sku, delta);
-      showToast(currentLang === "zh" ? ("已加入装柜清单: " + sku + " (+" + delta + " 箱)") : ("Added to BOM: " + sku + " (+" + delta + " Cartons)"));
+      showToast("Added to BOM: " + sku + " (+" + delta + " Cartons)");
     }
 
     function updateBomQty(sku, delta) {
@@ -3088,18 +2712,17 @@
       }
       renderSkuTable();
       renderBomSummary();
-      showToast(currentLang === "zh" ? "已加载预设装柜配比方案" : "Loaded container preset");
+      showToast("Loaded container preset");
     }
 
     function clearBom() {
       bomState = {};
       renderSkuTable();
       renderBomSummary();
-      showToast(currentLang === "zh" ? "已清空 BOM 清单" : "Cleared BOM");
+      showToast("Cleared BOM");
     }
 
     function renderBomSummary() {
-      var isZh = currentLang === "zh";
       var totalCtns = 0, totalPcs = 0, totalCbm = 0, totalGw = 0, activeSkus = 0;
       var listHtml = "";
 
@@ -3112,12 +2735,12 @@
         var lc = q * s.cbm;
         var lg = q * s.gw;
         totalCtns += q; totalPcs += lp; totalCbm += lc; totalGw += lg;
-        listHtml += '<div class="bom-line"><div><strong>' + s.sku + '</strong> · ' + (isZh ? s.nameZh : s.nameEn) + '<div style="font-size:11px;color:var(--ink-muted);margin-top:2px;">' + lp.toLocaleString() + (isZh ? ' 只/套 · ' : ' pcs/sets · ') + lc.toFixed(2) + ' CBM</div></div>';
+        listHtml += '<div class="bom-line"><div><strong>' + s.sku + '</strong> · ' + s.nameEn + '<div style="font-size:11px;color:var(--ink-muted);margin-top:2px;">' + lp.toLocaleString() + ' pcs/sets · ' + lc.toFixed(2) + ' CBM</div></div>';
         listHtml += '<div class="stepper" style="flex-shrink:0;"><button type="button" class="step-b" onclick="updateBomQty(\'' + s.sku + '\', -1)">-</button><span class="step-v">' + q + '</span><button type="button" class="step-b" onclick="updateBomQty(\'' + s.sku + '\', 1)">+</button></div></div>';
       }
 
       if (!activeSkus) {
-        listHtml = '<div style="padding:18px;text-align:center;color:var(--ink-muted);font-size:12.5px;">' + (isZh ? '暂无已选箱规，请点击上方添加 24 款 SKU。' : 'No cartons staged yet. Click + Add / Edit 24 SKUs above.') + '</div>';
+        listHtml = '<div style="padding:18px;text-align:center;color:var(--ink-muted);font-size:12.5px;">No cartons staged yet. Click + Add / Edit 24 SKUs above.</div>';
       }
 
       document.getElementById("bom-selected-list").innerHTML = listHtml;
@@ -3125,9 +2748,9 @@
       document.getElementById("stat-pcs").textContent = totalPcs.toLocaleString();
       document.getElementById("stat-cbm").textContent = totalCbm.toFixed(2);
       document.getElementById("stat-gw").textContent = Math.round(totalGw).toLocaleString();
-      document.getElementById("bom-sku-badge").textContent = isZh ? (activeSkus + " 款已选") : (activeSkus + " SKUs Active");
+      document.getElementById("bom-sku-badge").textContent = activeSkus + " SKUs Active";
 
-      var ctnTxt = totalCtns + (isZh ? " 箱" : " Ctns");
+      var ctnTxt = totalCtns + " Ctns";
       document.getElementById("corner-bom-count").textContent = ctnTxt;
       document.getElementById("dlg-bom-badge").textContent = ctnTxt;
       document.getElementById("mobile-bom-count").textContent = ctnTxt;
@@ -3139,16 +2762,16 @@
       document.getElementById("util-pct-label").textContent = pct.toFixed(1) + "%";
 
       if (currentContainerMode === "lcl") {
-        document.getElementById("util-target-label").textContent = isZh ? "目标：胶州 JZ-13 集拼散货 (参考 15.0 CBM)" : "Target: JZ-13 LCL / Trial Consolidation (15.0 CBM Ref)";
+        document.getElementById("util-target-label").textContent = "Target: JZ-13 LCL / Trial Consolidation (15.0 CBM Ref)";
       } else if (currentContainerMode === "20gp") {
-        document.getElementById("util-target-label").textContent = isZh ? "目标：20GP 平柜 (实用容积 28.0 CBM)" : "Target: 20GP FCL Container (28.0 CBM Cap)";
+        document.getElementById("util-target-label").textContent = "Target: 20GP FCL Container (28.0 CBM Cap)";
       } else {
-        document.getElementById("util-target-label").textContent = isZh ? "目标：40HQ 高柜 (实用容积 68.0 CBM)" : "Target: 40HQ FCL Container (68.0 CBM Cap)";
+        document.getElementById("util-target-label").textContent = "Target: 40HQ FCL Container (68.0 CBM Cap)";
       }
 
       document.getElementById("util-advice-text").textContent = totalCbm === 0
-        ? (isZh ? "选择箱数后自动换算托盘数与装柜建议。" : "Select cartons to estimate export pallets and container recommendation.")
-        : (isZh ? ("预估标准托盘 (1.2x1.0m): 约 " + pallets + " 托 · 支持胶州 JZ-13 集拼仓视频监装") : ("Estimated Export Pallets (1.2x1.0m): " + pallets + " pallet(s) · Consolidated via JZ-13 Qingdao Hub"));
+        ? "Select cartons to estimate export pallets and container recommendation."
+        : ("Estimated Export Pallets (1.2x1.0m): " + pallets + " pallet(s) · Consolidated via JZ-13 Qingdao Hub");
 
       refreshInquiryText();
     }
@@ -3156,7 +2779,6 @@
     function sanitizeNoAsterisk(str) { return String(str || "").replace(/\*/g, ""); }
 
     function refreshInquiryText() {
-      var isZh = currentLang === "zh";
       var mktEl = document.getElementById("opt-market");
       var stlEl = document.getElementById("opt-steel");
       var pckEl = document.getElementById("opt-pack");
@@ -3165,31 +2787,17 @@
       var win = sanitizeNoAsterisk(document.getElementById("opt-window").value.trim());
 
       var lines = [];
-      if (isZh) {
-        lines.push("SASUPPLY 出口询盘单 - YK-11 永康不锈钢真空饮水具基地");
-        lines.push("收件人: Wade Zuo (Sales Director) | Junhong (Qingdao) International Trading Co., Ltd.");
-        lines.push("--------------------------------------------------");
-        if (buyer) lines.push("采购方与目的港: " + buyer);
-        lines.push("目标市场与认证: " + mktEl.options[mktEl.selectedIndex].text);
-        lines.push("印刷与内胆等级: " + stlEl.options[stlEl.selectedIndex].text);
-        lines.push("包装规格方案: " + pckEl.options[pckEl.selectedIndex].text);
-        lines.push("贸易与结算条款: " + incEl.options[incEl.selectedIndex].text);
-        if (win) lines.push("期望交期窗口: " + win);
-        lines.push("--------------------------------------------------");
-        lines.push("已选款式箱规明细:");
-      } else {
-        lines.push("SASUPPLY B2B EXPORT RFQ - PLANT YK-11 VACUUM DRINKWARE BASE");
-        lines.push("Attn: Wade Zuo (Sales Director) | Junhong (Qingdao) International Trading Co., Ltd.");
-        lines.push("--------------------------------------------------");
-        if (buyer) lines.push("Buyer & Destination: " + buyer);
-        lines.push("Target Market & Standard: " + mktEl.options[mktEl.selectedIndex].text);
-        lines.push("Print & Steel Liner Spec: " + stlEl.options[stlEl.selectedIndex].text);
-        lines.push("Packaging Tier: " + pckEl.options[pckEl.selectedIndex].text);
-        lines.push("Incoterm & Settlement: " + incEl.options[incEl.selectedIndex].text);
-        if (win) lines.push("Target Delivery Window: " + win);
-        lines.push("--------------------------------------------------");
-        lines.push("SELECTED SKU & MASTER CARTON BREAKDOWN:");
-      }
+      lines.push("SASUPPLY B2B EXPORT RFQ - PLANT YK-11 VACUUM DRINKWARE BASE");
+      lines.push("Attn: Wade Zuo (Sales Director) | Junhong (Qingdao) International Trading Co., Ltd.");
+      lines.push("--------------------------------------------------");
+      if (buyer) lines.push("Buyer & Destination: " + buyer);
+      lines.push("Target Market & Standard: " + mktEl.options[mktEl.selectedIndex].text);
+      lines.push("Print & Steel Liner Spec: " + stlEl.options[stlEl.selectedIndex].text);
+      lines.push("Packaging Tier: " + pckEl.options[pckEl.selectedIndex].text);
+      lines.push("Incoterm & Settlement: " + incEl.options[incEl.selectedIndex].text);
+      if (win) lines.push("Target Delivery Window: " + win);
+      lines.push("--------------------------------------------------");
+      lines.push("SELECTED SKU & MASTER CARTON BREAKDOWN:");
 
       var totalCtns = 0, totalPcs = 0, totalCbm = 0, totalGw = 0, idx = 1;
       for (var i = 0; i < SKU_CATALOG.length; i++) {
@@ -3198,23 +2806,18 @@
         if (q <= 0) continue;
         var lp = q * s.pcs, lc = q * s.cbm, lg = q * s.gw;
         totalCtns += q; totalPcs += lp; totalCbm += lc; totalGw += lg;
-        lines.push(idx + ". [" + s.sku + "] " + (isZh ? s.nameZh : s.nameEn) + " | " + q + (isZh ? " 箱 (" : " Ctns (") + lp + (isZh ? " 只/套) | " : " Pcs/Sets) | ") + lc.toFixed(2) + " CBM | " + lg.toFixed(1) + " kg");
+        lines.push(idx + ". [" + s.sku + "] " + s.nameEn + " | " + q + " Ctns (" + lp + " Pcs/Sets) | " + lc.toFixed(2) + " CBM | " + lg.toFixed(1) + " kg");
         idx++;
       }
 
       if (idx === 1) {
-        lines.push(isZh ? "(暂未勾选具体 SKU，请发送 YK-11 报价表与花色样册)" : "(No specific SKUs staged yet - requesting YK-11 price list & print catalog)");
+        lines.push("(No specific SKUs staged yet - requesting YK-11 price list & print catalog)");
       }
 
       var pallets = totalCbm > 0 ? Math.max(1, Math.ceil(totalCbm / 1.45)) : 0;
       lines.push("--------------------------------------------------");
-      if (isZh) {
-        lines.push("汇总: 共 " + totalCtns + " 箱 | " + totalPcs + " 只/套 | " + totalCbm.toFixed(2) + " CBM | " + Math.round(totalGw) + " kg | 约 " + pallets + " 托");
-        lines.push("请提供阶梯报价、印花打样周期及宁波/青岛 JZ-13 集拼排期。");
-      } else {
-        lines.push("TOTALS: " + totalCtns + " Cartons | " + totalPcs + " Units/Sets | " + totalCbm.toFixed(2) + " CBM | " + Math.round(totalGw) + " kg G.W. | Est. " + pallets + " Pallet(s)");
-        lines.push("Please provide tiered FOB pricing, 3D UV proof lead time, and Ningbo/Qingdao JZ-13 consolidation schedule.");
-      }
+      lines.push("TOTALS: " + totalCtns + " Cartons | " + totalPcs + " Units/Sets | " + totalCbm.toFixed(2) + " CBM | " + Math.round(totalGw) + " kg G.W. | Est. " + pallets + " Pallet(s)");
+      lines.push("Please provide tiered FOB pricing, 3D UV proof lead time, and Ningbo/Qingdao JZ-13 consolidation schedule.");
 
       var clean = sanitizeNoAsterisk(lines.join("\n"));
       var box = document.getElementById("inquiry-preview-text");
@@ -3229,7 +2832,7 @@
 
     function sendEmailInquiry() {
       var txt = refreshInquiryText();
-      var subj = currentLang === "zh" ? "SASUPPLY YK-11 不锈钢真空饮水具 BOM 询盘单" : "SASUPPLY YK-11 Stainless Vacuum Drinkware BOM RFQ";
+      var subj = "SASUPPLY YK-11 Stainless Vacuum Drinkware BOM RFQ";
       window.location.href = "mailto:wade@sasupply.cn?cc=base@sasupply.cn&subject=" + encodeURIComponent(subj) + "&body=" + encodeURIComponent(txt);
     }
 
@@ -3238,7 +2841,7 @@
       var box = document.getElementById("inquiry-preview-text");
       if (navigator.clipboard && navigator.clipboard.writeText) {
         navigator.clipboard.writeText(txt).then(function () {
-          showToast(currentLang === "zh" ? "已复制无星号纯文本询盘单" : "Copied plain-text BOM inquiry");
+          showToast("Copied plain-text BOM inquiry");
         }).catch(function () { fallbackCopy(box); });
       } else {
         fallbackCopy(box);
@@ -3248,7 +2851,7 @@
     function fallbackCopy(el) {
       if (!el) return;
       el.focus(); el.select();
-      try { document.execCommand("copy"); showToast(currentLang === "zh" ? "已复制纯文本询盘单" : "Copied plain-text inquiry"); } catch (e) {}
+      try { document.execCommand("copy"); showToast("Copied plain-text inquiry"); } catch (e) {}
     }
 
     function warmDecodeOffscreenLayers() {
