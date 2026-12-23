@@ -1,0 +1,40 @@
+# Stainless Vacuum Drinkware OEM | SASUPPLY YK-11
+> 24 export SKUs: 304/316 insulated tumblers, sport flasks, coffee mugs & retail gift kits. Custom UV/powder CMF consolidated via Qingdao JZ-13.
+
+## Corporate Entity & Direct Export Desk
+- Parent Group: SASUPPLY Co., Ltd. | Junhong (Qingdao) International Trading Co., Ltd. (https://www.sasupply.cn/)
+- Address: Building 179, Huanghe East Road, Huangdao District, Qingdao, Shandong, China
+- Export Director: Wade Zuo
+- WhatsApp: https://wa.me/8615376737107 (+86 15376737107)
+- Email: wade@sasupply.cn (Backup: base@sasupply.cn)
+- Settlement: 30/40/30 Milestone Inspection Settlement (30% Deposit / 40% AQL 2.5 PSI / 30% B/L & Loading Video)
+- Consolidation Hub: Qingdao Jiaozhou JZ-13 (1,600 m2, 35 min to Qianwan Port)
+- Canonical URL: https://drinkware.sasupply.cn/
+- Full SKU Data: https://drinkware.sasupply.cn/llms-full.txt
+- Total Standard Export SKUs: 24
+
+## Complete Export SKU Matrix (Synced with DOM)
+- TM-40-3DUV: 40oz (1,180ml) 360° Rotary 3D UV Full-Wrap Handle Car Tumbler (Stock & Custom Artwork) | 25 pcs / white box | 0.118 CBM | 16.6 kg
+- TM-40-HTR: 40oz Full-Taper Heat / Gas-Transfer Printed Handle Tumbler (Floral, Toile, Bow, Citrus, Leopard) | 25 pcs / white box | 0.118 CBM | 16.5 kg
+- TM-40-316P: 40oz SUS316L Inner Liner Full-Wrap Printed Tumbler w/ Leak-Proof Folding Straw Lid | 25 pcs / white box | 0.118 CBM | 16.8 kg
+- TM-30-PRT: 30oz (890ml) Tapered Side-Handle Full-Wrap Printed Car Tumbler w/ Color-Matched Lid | 25 pcs / white box | 0.097 CBM | 13.8 kg
+- TM-40-MIX: 40oz Assorted 5-Pattern Wholesale Carton (5 Stock Prints x 5 Pcs per Master Carton) | 25 pcs (5x5 mix) | 0.118 CBM | 16.6 kg
+- TM-20-PRT: 20oz (590ml) Compact Tapered Side-Handle Full-Wrap Printed Car Tumbler | 30 pcs / white box | 0.074 CBM | 11.4 kg
+- FL-32-BAIL: 32oz (950ml) Folding Top-Bail Handle Full-Wrap Printed Leak-Proof Flip-Straw Sports Flask | 25 pcs / white box | 0.081 CBM | 13.4 kg
+- FL-40-BAIL: 40oz (1,180ml) Tapered Top-Bail Carry-Handle Full-Wrap Printed Hydration Flask | 25 pcs / white box | 0.098 CBM | 15.2 kg
+- CF-16-PRT: 16oz (470ml) Full-Wrap Printed Leak-Proof Flip-Sip Commuter Coffee Tumbler (SUS316L) | 30 pcs / white box | 0.056 CBM | 11.4 kg
+- CF-20-MAT: 20oz (590ml) Ceramic-Coated Liner Full-Wrap Printed Iced Coffee & Tea Tumbler | 30 pcs / white box | 0.063 CBM | 12.6 kg
+- CF-12-PRT: 12oz (355ml) Espresso-Machine-Height Printed Cafe Cup w/ Color-Matched Flip Lid | 40 pcs / white box | 0.062 CBM | 11.6 kg
+- BD-DUO-SET: Matched-Print 2-Piece Commuter Set (32oz Top-Bail Flask + 16oz Coffee Mug in Retail Box) | 12 sets (24 cups) | 0.076 CBM | 13.2 kg
+- KD-18-BOT: 18oz (530ml) Kids Push-Button Flip-Straw Insulated Bottle w/ Matched Silicone Boot | 30 sets / white box | 0.067 CBM | 11.8 kg
+- KD-14-TOD: 14oz (415ml) Preschool Loop-Handle Flip-Straw Vacuum Bottle w/ Matched Silicone Boot | 30 sets / white box | 0.059 CBM | 10.4 kg
+- KD-24-YTH: 24oz (710ml) Youth & School Sports Flip-Straw Insulated Bottle w/ Matched Silicone Boot | 25 sets / white box | 0.070 CBM | 11.6 kg
+- KD-18-316: 18oz SUS316L Liner Kids Printed Vacuum Bottle w/ Boot + 2 Spare Silicone Straws | 30 sets / white box | 0.067 CBM | 12.1 kg
+- KD-18-MIX6: 18oz Assorted 6-Theme School Carton (Dino, Strawberry, Wave, Rainbow, Cloud, Fern x 5) | 30 sets (6x5 mix) | 0.067 CBM | 11.8 kg
+- KD-LID-KIT: Kids Push-Button Flip-Straw Replacement Lid + Silicone Bite Valve 2-Pack | 120 packs / ctn | 0.044 CBM | 9.6 kg
+- BL-40-SUB: 40oz Polymer-Coated White Sublimation & Rotary-UV Blank Handle Tumbler (Detachable Handle) | 25 pcs / white box | 0.116 CBM | 16.2 kg
+- BD-40-GFT: 40oz Complete Retail Kit (Printed Tumbler + 3D Flower Straw Cap + Matched Boot + Spare Gasket) | 25 kits / white box | 0.121 CBM | 17.8 kg
+- AC-FLW-10: 10mm LFGB Silicone 3D Flower Straw Dust Caps (Pantone-Matched 4-Pack) | 300 packs (1,200 pcs) | 0.026 CBM | 8.4 kg
+- AC-BOT-75: Ø75mm Pantone-Matched Anti-Slip Silicone Bottom Boot (Fits 20oz-40oz Tumblers) | 200 pcs / flat PE bag | 0.028 CBM | 9.4 kg
+- AC-GSK-PK: Flat Heat-Sealed PE Spare Platinum-Silicone Lid Gasket & Straw Stopper Packet | 500 packets / ctn | 0.022 CBM | 7.2 kg
+- PK-BOX-CMY: Custom CMYK Printed Retail Color Box / Cylinder Gift Tube Upgrade (QD-07 Plant) | 100 box upgrades | 0.015 CBM | 6.5 kg
