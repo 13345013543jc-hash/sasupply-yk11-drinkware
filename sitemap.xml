@@ -1,9 +1,34 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
     <loc>https://drinkware.sasupply.cn/</loc>
-    <lastmod>2026-12-20</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>1.0</priority>
+    <lastmod>2026-12-25</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://drinkware.sasupply.cn/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://drinkware.sasupply.cn/"/>
+  </url>
+  <url>
+    <loc>https://drinkware.sasupply.cn/insights/</loc>
+    <lastmod>2026-12-25</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://drinkware.sasupply.cn/insights/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://drinkware.sasupply.cn/insights/"/>
+  </url>
+  <url>
+    <loc>https://drinkware.sasupply.cn/insights/sus304-vs-sus316l-3d-uv-vacuum-tumbler-oem-guide/</loc>
+    <lastmod>2026-12-25</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://drinkware.sasupply.cn/insights/sus304-vs-sus316l-3d-uv-vacuum-tumbler-oem-guide/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://drinkware.sasupply.cn/insights/sus304-vs-sus316l-3d-uv-vacuum-tumbler-oem-guide/"/>
+  </url>
+  <url>
+    <loc>https://drinkware.sasupply.cn/insights/cpsia-lead-free-lfgb-vacuum-drinkware-qc-dossier/</loc>
+    <lastmod>2026-12-25</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://drinkware.sasupply.cn/insights/cpsia-lead-free-lfgb-vacuum-drinkware-qc-dossier/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://drinkware.sasupply.cn/insights/cpsia-lead-free-lfgb-vacuum-drinkware-qc-dossier/"/>
+  </url>
+  <url>
+    <loc>https://drinkware.sasupply.cn/insights/vacuum-drinkware-20gp-40hq-fcl-carton-loading-guide/</loc>
+    <lastmod>2026-12-25</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://drinkware.sasupply.cn/insights/vacuum-drinkware-20gp-40hq-fcl-carton-loading-guide/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://drinkware.sasupply.cn/insights/vacuum-drinkware-20gp-40hq-fcl-carton-loading-guide/"/>
   </url>
 </urlset>
